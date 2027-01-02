@@ -1,7 +1,49 @@
 {
  "slug": "logic",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49686",
+   "title": "One Incorrect Guess: Hat-Guessing Games on Arbitrary Linear Orders",
+   "url": "https://arxiv.org/abs/2612.49686",
+   "authors": [
+    "D\\'aniel Heged\\H{u}s"
+   ],
+   "label": "arXiv:2612.49686v1",
+   "primary_category": "math.CO",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "A prisoner stands at each point of a nonempty linearly ordered set.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A prisoner stands at each point of a nonempty linearly ordered set. Each prisoner sees the hats to the right and hears the guesses to the left. Even on $[0,1]$, a fixed strategy can admit several compatible guess sequences for the same hats. We prove that, for any set of at least two colours, the prisoners can choose their rules so that every hat assignment admits a unique compatible guess sequence and at most one guess is incorrect. This settles a conjecture of Heged\\H{u}s and Kov\\'acs for subsets of the real line. If there is a first prisoner, every strategy attaining this bound makes all later prisoners guess correctly. If there is no first prisoner, we can arrange that exactly one guess is incorrect on every assignment and that its possible positions form any prescribed coinitial set. The main ingredient is a linear extension of finite summation whose values on the initial segments of a sequence determine the sequence.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50980",
+   "title": "The exponential connection and Schanuel's conjecture for power series",
+   "url": "https://arxiv.org/abs/2612.50980",
+   "authors": [
+    "Piotr Kowalski"
+   ],
+   "label": "arXiv:2612.50980v1",
+   "primary_category": "math.AG",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "In this expository paper, we give two proofs of Schanuel's conjecture for power series, first proved by Ax in 1971.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this expository paper, we give two proofs of Schanuel's conjecture for power series, first proved by Ax in 1971. Our starting point is the observation that the graph of the exponential function is a horizontal leaf for two different principal connections on $\\mathbb{A}^1\\times\\mathbb{G}_m$. Interchanging the projections changes the structure group from $\\mathbb{G}_m$ to $\\mathbb{G}_a$ while preserving the horizontal leaves. We show that the Ax--Schanuel theorem of Bl\\'azquez-Sanz, Casale, Freitag and Nagloo, even when restricted to trivial principal bundles with vector structure groups, yields both a proof of Schanuel's conjecture for power series and a proof of Ax's analytic intersection theorem. We also announce the two main results of a forthcoming joint paper with Jakub Gogolok, the Displacement Theorem and the Formal Orbit Theorem. Both hold in arbitrary characteristic. A consequence of the latter describes the local image of an algebraic variety in horizontal coordinates and yields our first proof of Ax's theorem for power series.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49287",
    "title": "True Second-order Arithmetic in the Real-Algebraic Structure of Models of Intuitionistic Elementary Analysis (version 2)",
@@ -13,12 +55,12 @@
    "primary_category": "math.LO",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We show that true second-order arithmetic is interpretable over the real-algebraic structure of models of intuitionistic analysis built upon a certain class of complete Heyting algebras.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We show that true second-order arithmetic is interpretable over the real-algebraic structure of models of intuitionistic analysis built upon a certain class of complete Heyting algebras.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We show that true second-order arithmetic is interpretable over the real-algebraic structure of models of intuitionistic analysis built upon a certain class of complete Heyting algebras.",
    "source": "arxiv"
@@ -34,12 +76,12 @@
    "primary_category": "math.LO",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We prove three versions of G\\\"odel's first incompleteness theorem, including Rosser's variant, in a technically much simpler way than in standard proofs.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove three versions of G\\\"odel's first incompleteness theorem, including Rosser's variant, in a technically much simpler way than in standard proofs.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove three versions of G\\\"odel's first incompleteness theorem, including Rosser's variant, in a technically much simpler way than in standard proofs. We establish them first for character strings and then as corollaries for natural numbers. The diagonal lemma becomes almost trivial. The most complicated result needed from number theory is that every divisor of a prime power is a prime power. The only major ingredient left to be proved elsewhere is that Turing machines can compute any partial function whose computation can be described precisely in words. Along the way, we present a remarkably simple proof of a version of Tarski's undefinability theorem for character strings.",
    "source": "arxiv"
@@ -870,48 +912,6 @@
     "why": "The work extends earlier duality axioms for Horn theories used in synthetic computability, and it suggests a structural analogy between synthetic computability and arithmetic. Its relevance to wider logic or computing is not stated in the text, so the significance beyond this framework is unclear."
    },
    "abstract": "We prove a synthetic definability principle that holds in the internal logic of the classifying topos of any coherent theory, generalising the related duality axioms for Horn theories that have seen recent use in synthetic mathematics. In the case of the classifying topos of a coherent theory of arithmetic, the definability principle substantiates a new analogy between synthetic computability and arithmetic. In particular, we show that its generic model $\\mathsf{N}$ in its classifying topos satisfies Church's thesis; we also have a dominance $\\Sigma$ of definable propositions, equivalently $\\mathsf{N}$-semi-decidable propositions, which satisfies the enumerability axiom $\\mathsf{N} \\twoheadrightarrow \\Sigma^{\\mathsf{N}}$ from synthetic computability. This makes $\\Sigma$ a Lawvere fixed-point object, corresponding to G\\\"odel's fixed-point construction. We also prove the second incompleteness theorem for coherent arithmetic via the definability principle, by constructing the internal provability predicate $\\square \\colon \\Sigma \\to \\Sigma$ and showing it has strong L\\\"ob induction.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00624",
-   "title": "Homotopy Type Theory and Elementary $\\infty$-Toposes: Proof of the Internal Language Conjecture",
-   "url": "https://arxiv.org/abs/2612.00624",
-   "authors": [
-    "Yoshihiro Maruyama"
-   ],
-   "label": "arXiv:2612.00624v1",
-   "primary_category": "cs.LO",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Category theory: objects and structure-preserving maps between them, organized as a \"category\".\n- ∞-category: a version where maps can have higher-dimensional \"homotopies\" (ways for two maps to be equal), so equalities themselves carry structure.\n- Topos: a mathematical universe with logic and sets-like behavior, generalizing the category of sets and sheaves on spaces.\n- Elementary ∞-topos: an axiomatic, higher-categorical version of a topos, defined by finite limits, a closure property for dependent products, and a classifier for certain maps.\n- Homotopy type theory: a formal foundation in which types behave like spaces and equality is a path; univalence says equivalent types can be identified.\n- Universe and classifier: a type or object whose elements stand for all small types (or maps) of a given kind.\n- Internal language: the logical language that a categorical structure can interpret, and the correspondence between syntax and semantics.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves an equivalence between elementary ∞-toposes (a higher-categorical generalization of toposes) and models of homotopy type theory with enough univalent universes, via context localization, and extends this to coherent diagrams and to models with a specified universe or classifier.",
-    "plain": "This paper is about two different ways of doing mathematics: one based on geometric-style \"toposes\" and one based on a formal language of types in which equal things can be treated as paths between them. The authors show that these two frameworks correspond exactly, so each can be translated into the other. They also show that this correspondence works for diagrams of such structures and for versions that come with a specified \"universe\" of types.",
-    "why": "The result settles the internal language conjecture, which asks whether the type-theoretic language can fully describe these ∞-toposes, and it links abstract category theory with the foundations used in computer-checked mathematics. The abstract only states the claims, so the reach of the result beyond this specialist setting is something a reader should check in the full paper."
-   },
-   "abstract": "We prove an exact correspondence between elementary $\\infty$-toposes and homotopy type theory with enough univalent universes. We define an elementary $\\infty$-topos as a finitely complete, locally cartesian closed $\\infty$-category in which every morphism belongs to a pullback-stable class $S_p$ that is classified by a univalent morphism $p$, contains the identity of the terminal object and the relative diagonal of $p$, and is closed under composition and dependent products. Specifically, we prove that context localization induces an equivalence between the $\\infty$-category of elementary $\\infty$-toposes and the $\\infty$-category of models of homotopy type theory with enough univalent universes. Every small coherent diagram of elementary $\\infty$-toposes lifts, up to natural equivalence, to the localization of strict models. For an ordinary indexing category, a strict realization on a full sieve extends, up to objectwise weak equivalence, to a strict realization of the whole diagram. The equivalence induced by context localization extends to models with a specified universe and elementary $\\infty$-toposes with a specified closed univalent classifier. The mapping space between such objects is the union of components represented by locally cartesian closed functors that preserve the specified classifier up to equivalence.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01938",
-   "title": "On a fragment of the universal theory of the real exponential field and $x^y$-integer parts of its models",
-   "url": "https://arxiv.org/abs/2612.01938",
-   "authors": [
-    "Konstantin Kovalyov"
-   ],
-   "label": "arXiv:2612.01938v1",
-   "primary_category": "math.LO",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- First-order logic: statements built from variables, quantifiers and symbols; a \"universal\" sentence has only \"for all\" quantifiers.\n- Real closed field: an ordered field of real-number type where every odd-degree polynomial has a root and the field is maximal in this sense; RCF is its axiom system.\n- Exponential field: a real closed field with an added exponential function exp(x) = e^x.\n- Axiomatization: a finite or recursive list of rules from which all true statements of a theory can be proved.\n- Integer part: in a model that is not the standard integers, the \"integer-like\" elements; Shepherdson's theorem describes such parts for models of arithmetic.\n- Open induction (IOpen): the induction principle restricted to quantifier-free formulas.\n- Bernoulli inequality: the bound (1+x)^n >= 1+nx type, generalized here.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that a specific axiom system T2 for real closed exponential fields captures a large fragment of the universal theory of (R, e^x), and proves a Shepherdson-type characterization of the x^y-integer parts of its models.",
-    "plain": "The paper studies a set of logical rules that describe the real numbers together with the exponential function e^x. It shows that these rules prove every true statement of a certain simple form, where the exponential appears only as e^x for one fixed variable x. It also describes which structures can arise as \"integer parts\" for models of these rules, in a form similar to a classical result of Shepherdson.",
-    "why": "The work sharpens what is known about the decidability and axiomatization of the real exponential field, a central topic in mathematical logic. It is not clear from the text whether the full universal theory is covered; the authors state this remains open."
-   },
-   "abstract": "In this paper, we study the theory of exponential fields augmented by the axioms \\[ \\exp(x) \\geq 1 + x + \\dots + \\frac{x^n}{n!} \\] for each odd $n \\in \\mathbb N$, studied in [1], where it is denoted by $\\mathsf{T_2}$. We prove that $\\mathsf{T_2}$ axiomatizes a substantial fragment of the universal theory of the real exponential field $(\\mathbb R, e^x)$. Namely, every true purely universal sentence in which exponentiation occurs only in subterms of the form $\\exp(x)$ for a fixed variable $x$ is provable in $\\mathsf{T_2}$. It remains unknown whether the universal theory of $(\\mathbb R, e^x)$ is provable in $\\mathsf{T_2}$. Based on this result, we establish an analogue of Shepherdson's Theorem for real closed exponential fields satisfying $\\mathsf{T_2}$. Namely, the $x^y$-integer parts (that is, integer parts whose positive parts are closed under $x^y=\\exp(y\\log x)$) of models $\\mathsf{RCF} + \\mathsf{T_2}$ are exactly the models of the theory of quantifier-free induction $\\mathsf{IOpen}$ together with a finite set of natural axioms for $x^y$ and a scheme of generalized Bernoulli inequalities.",
    "source": "arxiv"
   }
  ]

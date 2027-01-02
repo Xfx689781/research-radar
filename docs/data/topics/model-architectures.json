@@ -1,7 +1,55 @@
 {
  "slug": "model-architectures",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49969",
+   "title": "LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study",
+   "url": "https://arxiv.org/abs/2612.49969",
+   "authors": [
+    "Miao Lu",
+    "Zhiding Yu",
+    "Jose Blanchet",
+    "Oreste Villa",
+    "Yaosheng Fu"
+   ],
+   "label": "arXiv:2612.49969v1",
+   "primary_category": "cs.LG",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Long-context modeling enables large language models to process complete documents, code repositories, and extended interaction histories.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Long-context modeling enables large language models to process complete documents, code repositories, and extended interaction histories. However, natural text provides sparse supervision for long-range dependencies, while recent hybrid models further face additional constraints from finite memory capacity. We propose Long-context training Data synthesis via Interleaved Study (LDIS): A teacher generates question--answer (QA) pairs from growing document prefixes, which we then interleave with source text at the corresponding positions. This adds answer targets across the sequence that depend on earlier content, encouraging the recurrent layers to retain and use earlier information. We normalize document and answer losses separately to prevent document tokens from diluting answer supervision. Under matched student training token budgets, LDIS improves long-context performance across model sizes and teacher sources on two tasks: (i) adapting full attention to sliding-window attention, (ii) long context extension, while it largely maintains general capability. Ablations support interleaving and the loss design. We also demonstrate a self-improvement loop without external teacher, using a model trained on unaugmented text to supervise a new student initialized from the same base checkpoint.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49633",
+   "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+   "url": "https://arxiv.org/abs/2612.49633",
+   "authors": [
+    "Hyunwoong Bae",
+    "Jihwan Kwak",
+    "Taesup Moon"
+   ],
+   "label": "arXiv:2612.49633v1",
+   "primary_category": "cs.AI",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchical byte-level models avoid this issue by operating on raw bytes while grouping them into patches for global processing. However, they typically place patch boundaries either from learned parser based on hidden states or heuristic rules based on whitespace. The former requires a neural forward pass to determine boundaries, whereas the latter is brittle under perturbation and undefined without word delimiters. As an alternative, we introduce BPEByte, a byte-level language model that repurposes a pretrained BPE vocabulary solely as a statistical prior for patch boundaries. Its parser, OnlineBPE, walks a byte trie built from this vocabulary and commits boundaries causally with O(1) CPU work per byte. At the 1B-parameter scale, BPEByte exhibits the smallest degradation under diverse byte-level perturbations among its matched counterparts while matching a subword Transformer on standard downstream and retrieval benchmarks. It also applies to Chinese and genomic sequences without handcrafted segmentation rules.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50841",
    "title": "From Calendar Dates to Holiday Phases: A Transformer With Hierarchical Event Memory for Multi-Store Sales Forecasting",
@@ -16,12 +64,12 @@
    "primary_category": "cs.LG",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Multi-store retail demand forecasting degrades sharply during moving lunar holidays and statutory adjusted workdays, when demand surges shift across the solar calendar from year to year and vary widely in amplitude across stores.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Multi-store retail demand forecasting degrades sharply during moving lunar holidays and statutory adjusted workdays, when demand surges shift across the solar calendar from year to year and vary widely in amplitude across stores.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Multi-store retail demand forecasting degrades sharply during moving lunar holidays and statutory adjusted workdays, when demand surges shift across the solar calendar from year to year and vary widely in amplitude across stores. Global deep forecasting models typically rely on fixed lookback windows and contemporaneous calendar indicators, leaving them unable to align cross-year event phases or selectively combine historical trajectories across store hierarchies. We propose the Transformer With Hierarchical Event Memory (THEM), an interpretable probabilistic multi-horizon forecasting architecture that embeds a causal four-level event-phase memory directly into temporal self-attention. THEM uses multi-scale depthwise convolutions to absorb small calendar-shift offsets, coverage-masked cross-attention to weight retrieved store and peer trajectories, and decomposed residual calibration to generate non-crossing predictive quantiles. Evaluated on a multi-year panel of 3,971 Chinese retail stores against statistical regressions, gradient-boosted trees, and modern deep forecasting architectures, THEM substantially improves point, probabilistic, and inventory-aligned accuracy during moving holidays while maintaining equivalent accuracy on ordinary days.",
    "source": "arxiv"
@@ -39,12 +87,12 @@
    "primary_category": "cs.CL",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Hybrid linear-attention models replace most full-attention layers with linear attention to cut decoding KV-cache memory, yet long-context prefill still propagates every prompt token through all layers.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Hybrid linear-attention models replace most full-attention layers with linear attention to cut decoding KV-cache memory, yet long-context prefill still propagates every prompt token through all layers.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Hybrid linear-attention models replace most full-attention layers with linear attention to cut decoding KV-cache memory, yet long-context prefill still propagates every prompt token through all layers. Cross-layer cache sharing enables early-exit prefill at an intermediate layer, but existing designs target only full-attention or sparse-attention models. On hybrid linear-attention backbones, directly sharing their recurrent states degrades quality. Full attention has a bilinear readout whose query and output projections can absorb cross-layer KV differences, whereas a linear-attention state is a lossy compression whose discarded information cannot be recovered at readout. We therefore introduce HyBridge, where full-attention layers share the KV cache and linear-attention layers independently rewrite their states. This allows prefill to exit early at the split point while cutting the KV cache in half. We implement this early-exit prefill engine in SGLang, achieving a 1.95x prefill speedup at 1M context and a 1.83x gain in online serving throughput. Across four model scales from 1B to 9B, HyBridge consistently achieves lower language modeling loss than iso-compute baselines, while matching or outperforming them on general and long-context benchmarks, and further scales to a 32B model with consistent loss and downstream gains.",
    "source": "arxiv"
@@ -972,48 +1020,6 @@
     "why": "Choosing which parts of a model to compress is a practical bottleneck for running models on cheap hardware, and the paper is candid about where its signal stops being reliable. It is best read as a diagnostic with a characterized range of validity, not as a proven general replacement for existing methods; the text itself disclaims being universally dominant or cheaper."
    },
    "abstract": "Selecting layer-wise precision in mixed-precision post-training quantization requires a surrogate for the damage induced by each candidate compression action. We study this problem in the function space of the pretrained network by propagating the \\emph{actual} quantization direction $\\Delta W_{l,a}$ through the logit Jacobian and measuring the first-order response $J_l\\Delta W_{l,a}$ under Euclidean output geometry. This compression-direction sensitivity is label-independent once calibration inputs are fixed, and the retained tangent vectors support both additive scoring and explicit first-order interference analysis. Across three CNNs and a DeiT-Tiny transformer, the scores strongly rank realized compression damage, while the value of tangent interference is architecture-dependent. Exact isolated output-difference vectors show that preserving response direction is useful independently of JVPs, and controlled INT4/INT3/INT2 experiments expose a clear validity boundary: first-order fidelity is high at INT4, remains strong for viable INT3 substitutions, and deteriorates toward INT2. Exact-budget full-validation allocations further show that higher global rank correlation does not imply uniformly better constrained decisions. These results position first-order function-space sensitivity as a reusable diagnostic and allocation signal with an empirically characterized local regime, rather than as a universally dominant or computationally cheaper proxy.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00738",
-   "title": "Cognitive Chunking in Digital Brains? Function-Specific Expert Sets in Mixture of Experts Language Models (Preliminary Report)",
-   "url": "https://arxiv.org/abs/2612.00738",
-   "authors": [
-    "Jei Blanchard"
-   ],
-   "label": "arXiv:2612.00738v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Mixture of Experts (MoE): a model design where a router sends each token to a small subset of sub-networks called experts.\n- Routing: the step that decides which experts handle a given token.\n- Layer output: the result a layer passes onward; here, each expert's contribution is measured by how much it changes that output, not just how often it is picked.\n- Variance explained (48% for function, 37% for domain): the share of differences in expert use accounted for by each factor.\n- Expert caching: keeping frequently needed experts in fast memory so the rest can stay in slower storage.\n- Preliminary report: an early write-up that has not yet been fully checked or peer reviewed.",
-    "difficulty": "research-level",
-    "one_liner": "A preliminary study of Qwen3-30B-A3B, a mixture-of-experts language model, finds that which experts are active depends mainly on the task function (reading, reasoning, writing, tool use) and secondarily on domain (math or code), measured by each expert's contribution to layer output.",
-    "plain": "Large language models are built from many smaller specialist sub-networks, and for each word only a few of them are switched on. This paper asks whether that switching follows the meaning of the text or the kind of job the model is doing. The authors gave the model 400 math and coding problems under four job types (reading, reasoning, writing, tool use), producing 1,600 runs, and tracked which specialists mattered most in each run.",
-    "why": "If the specialists used for a given kind of task are consistent, a system could keep only those in fast memory, which may make these models easier to run outside large data centers. The text only proposes this link as a possibility; the study itself does not test caching or memory use."
-   },
-   "abstract": "Mixture of Experts (MoE) language models route tokens to a subset of experts, but it is not yet clear whether routing follows the meaning of the text or what the model does with it. To investigate this, we identified and tested four common functions a model can perform when working on a problem - reading, reasoning, writing, and tool use - across two domains, mathematics (math) and programming (code). We ran Qwen3-30B-A3B on 400 problems under each of the four functions, generating 1,600 traces. We measured expert use by each expert's contribution to layer output, rather than by frequency of selection. We found that function accounted for 48% of the variation in expert use and domain for 37%; experts used for different functions within the same problem overlapped less than chance would predict, and the difference persisted for identical tokens. Our results suggest that expert use is organized by function and stable enough across items to support expert caching mechanisms, which would reduce the memory needed to serve these models outside high-performance data centers.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02014",
-   "title": "Beyond Reweighting: Architectural Post-Training for Reasoning LLMs",
-   "url": "https://arxiv.org/abs/2612.02014",
-   "authors": [
-    "BoHao Chen"
-   ],
-   "label": "arXiv:2612.02014v1",
-   "primary_category": "cs.AI",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Pretraining: the large initial training run that gives a model its general knowledge.\n- Post-training: further training or tuning after pretraining, such as on task data or human feedback.\n- Chain-of-thought: a model writing out intermediate reasoning steps as text, which costs many tokens.\n- Tokens: the chunks of text a model reads and writes; token count is a proxy for cost and time.\n- Frozen backbone: the pretrained model's weights are kept fixed while only new added parts are trained.\n- Looped or recursive model: a network that reuses the same block of layers several times on its input.\n- Decision head: an added output layer that scores a small set of possible actions.\n- SWE-bench Verified: a public benchmark of software-engineering tasks drawn from real code repositories.",
-    "difficulty": "research-level",
-    "one_liner": "Proposes Architectural Post-Training (APT), which inserts new modules into a frozen pretrained reasoning LLM to change its computation structure rather than only its weights or prompts, and illustrates it with a decision head and a looped middle core.",
-    "plain": "Today, most ways of adapting AI reasoning models either adjust the model's internal numbers on new data or tweak the instructions wrapped around it, without changing how the model actually computes. This paper proposes a third route: keep the trained model's core frozen and wire in new small components that change its processing structure. The authors show two examples: one that makes a model decide quickly over a few options instead of writing long step-by-step reasoning, and one that loops a middle section of the model several times to do more hidden computation.",
-    "why": "It reframes post-training around changing the architecture, which could make it cheaper to give an existing model new capabilities. The text is a position-style proposal with two examples and a planned evaluation protocol, so it does not yet show measured gains in the excerpt provided, and the strength of the claim should be judged once results are available."
-   },
-   "abstract": "Adaptation of reasoning language models is dominated by data-driven post-training: parameter reweighting tunes the values of existing parameters and harness adaptation tunes the surrounding scaffold, but neither changes what the model computes. We propose Architectural Post-Training (APT), a post-training paradigm whose primary free variable is the architecture rather than the data: APT rewires the pretrained computation graph in place, freezes the backbone, and trains only the inserted modules, preserving the world knowledge and behavioral conventions acquired during pretraining and post-training while costing orders of magnitude less data and compute than training a new architecture from scratch. We validate the paradigm on two model families that are otherwise trained from scratch. Attaching a decision head to a long-context reasoning model turns it into an instant decision model that emits explicit probabilities over a small action set in a single step, replacing verbose chain-of-thought generation with committed decisions. Splitting the Transformer into three stages and iterating a frozen middle core a variable number of times turns it into a looped reasoner, trading explicit chain-of-thought tokens for latent computation. These instantiations are evidence for the paradigm, not its definition. We separate the loosely related work that circulates under the \"System One model\" and \"Recursive Language model\" labels, formulate APT as constrained adaptation of new modules, specify an evaluation protocol on a public leaderboard and on SWE-bench Verified in both wall-clock time and token consumption, and provide a reference implementation.",
    "source": "arxiv"
   }
  ]

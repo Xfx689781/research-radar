@@ -1,7 +1,49 @@
 {
  "slug": "theory-of-computation",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49678",
+   "title": "Improved bounds on selecting the $i$-th largest of $n$ elements for $n \\le 32$",
+   "url": "https://arxiv.org/abs/2612.49678",
+   "authors": [
+    "William Pugh"
+   ],
+   "label": "arXiv:2612.49678v1",
+   "primary_category": "cs.DS",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Let $V_i(n)$ be the number of comparisons needed, in the worst case, to find the $i$-th largest of $n$ distinct elements.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $V_i(n)$ be the number of comparisons needed, in the worst case, to find the $i$-th largest of $n$ distinct elements. Of the 210 cells with $n \\le 32$ and $3 \\le i \\le \\lceil n/2 \\rceil$, 58 were already known exactly, and we improve a bound in 149 of the others. In 27 cells we now prove the exact value. Of the other improved cells, 116 have tighter upper and lower bounds, 3 a tighter upper bound only and 3 a tighter lower bound only. For the median the upper bound falls by 8 to 13 comparisons for $n$ from 20 to 30, and from 88 to 65 at $n = 32$. Every improved upper bound comes from a strategy found by a search program. Each strategy is checked by a short verifier in Python, printed in this paper, or by a transliteration of it into Rust when the strategy is too large for Python. Some lower bounds come from an exhaustive search that writes a refutation, checked by a second short verifier. The rest come from rules that relate neighboring cells, among them a rule of Sch\\\"onhage's that Knuth states without proof, which we prove. We also explain why a conjecture of the 1996 paper by Gasarch, Kelly and Pugh, that it is never wrong to compare two elements that have not been compared with anything, is false, and give a weaker form that has no known counterexample. If the weaker form is true, our exhaustive search gives one more lower bound, $V_5(25) \\ge 38$, and with it two more exact values; these are not counted above.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50921",
+   "title": "Better Perpetual Scheduling: 5/4-Approximate Bamboo Garden Trimming and 15/4-Approximate Polyamorous Scheduling",
+   "url": "https://arxiv.org/abs/2612.50921",
+   "authors": [
+    "Sebastian Wild for the Pinwheelhouse Group"
+   ],
+   "label": "arXiv:2612.50921v1",
+   "primary_category": "cs.DS",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We give a polynomial-time $\\frac54$-approximation algorithm for Bamboo Garden Trimming and a polynomial-time $\\frac{15}4$-approximation for Polyamorous Scheduling, its generalization from stars to arbitrary multigraphs.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We give a polynomial-time $\\frac54$-approximation algorithm for Bamboo Garden Trimming and a polynomial-time $\\frac{15}4$-approximation for Polyamorous Scheduling, its generalization from stars to arbitrary multigraphs. The second algorithm is greedy, and its schedules have heat at most $\\frac{15}4\\,G^*$, where $G^*$ is the largest sum of growth rates at a vertex. In the decision version, every instance of local density at most $\\frac4{15}\\approx0.267$ is feasible, and, by a computer-assisted proof, every instance of local density at most $0.2796$. Both approximation guarantees and the bound $\\frac4{15}$ are formally verified in Lean.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50490",
    "title": "Improved Lower Bounds for Three Non-Adaptive Bit Probes",
@@ -16,12 +58,12 @@
    "primary_category": "cs.DS",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We study the lossless compression of a binary string $X\\in\\{0,1\\}^m$ of Hamming weight at most $n$ into a binary string $Y\\in\\{0,1\\}^s$, such that for every $i\\in[m]$, the original bit $X_i$ can be recovered by probing at most three predetermined positions of $Y$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the lossless compression of a binary string $X\\in\\{0,1\\}^m$ of Hamming weight at most $n$ into a binary string $Y\\in\\{0,1\\}^s$, such that for every $i\\in[m]$, the original bit $X_i$ can be recovered by probing at most three predetermined positions of $Y$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the lossless compression of a binary string $X\\in\\{0,1\\}^m$ of Hamming weight at most $n$ into a binary string $Y\\in\\{0,1\\}^s$, such that for every $i\\in[m]$, the original bit $X_i$ can be recovered by probing at most three predetermined positions of $Y$. Alon and Feige (SODA 2009), Radhakrishnan, Shah, and Shannigrahi (ESA 2010), and Garg and Radhakrishnan (STACS 2017) established successive three-probe lower bounds. We treat the exceptional AND--XOR and EXACTLY-ONE decoder classes and, together with published bounds for the other twenty classes, improve the unrestricted lower bound from $\\Omega(\\sqrt m)$ to $\\Omega(m^{6/11})$ for every fixed $n\\ge11$ and to $\\Omega(m^{3/5})$ for every fixed $n\\ge23$.",
    "source": "arxiv"
@@ -37,12 +79,12 @@
    "primary_category": "cs.CC",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We show that the optimal online time for simulating $k$ tapes on $p$ tapes is $\\Theta(T\\log T/\\log\\log T)$ for every fixed $k>p\\ge2$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We show that the optimal online time for simulating $k$ tapes on $p$ tapes is $\\Theta(T\\log T/\\log\\log T)$ for every fixed $k>p\\ge2$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We show that the optimal online time for simulating $k$ tapes on $p$ tapes is $\\Theta(T\\log T/\\log\\log T)$ for every fixed $k>p\\ge2$. This improves the $O(T\\log T)$ upper bound of Hennie and Stearns (1966) and the $\\Omega(T(\\log T)^{1/(p+1)})$ lower bound of Paul for $p+1$ tapes on $p$. Aanderaa had earlier ruled out real-time reduction by one tape. The upper bound is attained with two tapes, using linear space and with no knowledge of the horizon. The simulator predicts head displacements across blocks and charges failed predictions to orthogonal components of the motion. For the lower bound, balanced changes in pop rates make the positions in $p+1$ binary pushdown stores uncertain at every scale. The lower bound holds even if on every fixed input each reply tuple need only be correct with probability $1/2+\\gamma$ for a fixed $\\gamma>0$. For the union of deterministic time classes over all finite tape counts, the upper bound gives $\\mathsf{DTIME}(f)\\subsetneq\\mathsf{DTIME}(g)$ for arbitrary $f(n)\\ge n$ and time-constructible $g$ with $f\\log f/\\log\\log f=o(g)$. The upper and lower bounds and the deterministic time hierarchy are formally verified in Lean.",
    "source": "arxiv"
@@ -905,49 +947,6 @@
     "why": "It gives a precise, tight answer to how much information and randomness can help in an online optimization problem, which matters for the theory of online algorithms. The text does not say how it bears on practical applications, so any wider connection is unclear from the text alone."
    },
    "abstract": "We study online MAX-SAT in the full information model, where the algorithm receives all clauses containing each incoming variable. We prove that no randomized algorithm in this model can beat $3/4$ against an oblivious adversary. Algorithms given less information already achieve this ratio, so our upper bound settles the optimal competitive ratio. The upper bound holds even if the algorithm knows in advance the total clause weight, the order in which the variables will arrive, and that the formula is satisfiable. Our proof introduces an online version of Soto's Maximum Colored Cut problem and reduces it to online EXACT MAX-2-SAT.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.41792",
-   "title": "Circuit complexity of $\\operatorname{CLIQUE}$ with a logarithmic negation budget",
-   "url": "https://arxiv.org/abs/2611.41792",
-   "authors": [
-    "Bruno Andrades"
-   ],
-   "label": "arXiv:2611.41792v1",
-   "primary_category": "cs.CC",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- A Boolean circuit is a network of AND, OR and NOT gates that computes a yes/no function of its inputs.\n- CLIQUE(n,k) asks whether an n-vertex graph contains k vertices that are all pairwise connected; here k is about n/2.\n- \"Polynomial-size\" means the circuit's gate count grows only as a polynomial in n.\n- NOT gates are the negations; counting them measures how far a circuit is from using only negation-free (monotone) logic.\n- Logarithms here are base 2 in the usual convention; O(1) denotes a bounded constant term.\n- \"Optimal up to a constant factor\" means the lower and upper bounds differ only by a fixed multiplicative constant.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that any polynomial-size circuit computing the CLIQUE function on n-vertex graphs with clique size floor(n/2) needs at least about (1/2)log n − log log n − O(1) NOT gates, which matches an earlier upper bound by Fischer up to a constant factor.",
-    "plain": "The paper studies a graph problem: given a network of n nodes, decide whether it contains a fully connected group (a clique) of half its size. It asks how many \"negation\" steps (NOT gates, which flip a yes/no signal) a efficient computing circuit for this problem must use at minimum. The result is a lower bound of roughly half the logarithm of n, and the text says this is tight up to a constant factor because of an earlier result by Fischer.",
-    "why": "Lower bounds on circuit size and on the number of NOT gates are central questions in theoretical computer science, since they measure how much a problem needs beyond simple monotone (negation-free) computation. The text only states the bound and its optimality; it does not say what broader consequences follow, so I cannot say more about its wider impact."
-   },
-   "abstract": "We show that any polynomial-size circuit computing $\\operatorname{CLIQUE}(n,\\lfloor n/2\\rfloor)$ uses at least $\\frac12\\log n-\\log\\log n-O(1)$ $\\operatorname{NOT}$ gates. This is optimal up to a constant factor by a result of Fischer.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02300",
-   "title": "Exponential Lower Bounds on Semidefinite Programming Relaxations for CSPs",
-   "url": "https://arxiv.org/abs/2612.02300",
-   "authors": [
-    "Pravesh K. Kothari",
-    "Andrew D. Lin"
-   ],
-   "label": "arXiv:2612.02300v1",
-   "primary_category": "cs.CC",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- CSP (constraint satisfaction problem): a set of yes/no rules on variables; the goal is to satisfy as many as possible.\n- Max 3-XOR: a CSP where each rule involves three variables and their parity (XOR); approximating it means getting close to the best possible fraction of satisfied rules.\n- Approximation factor: how close a method guarantees to get to the optimum; 2-ε is a specific, slightly-better-than-random guarantee.\n- Semidefinite programming (SDP): a convex optimization technique for relaxing hard combinatorial problems into tractable ones.\n- Extended formulation: a way of encoding an optimization problem as a linear-type problem over a larger, auxiliary structure; its \"size\" is the number of extra variables or constraints.\n- Positive semidefinite rank: a matrix measure that lower-bounds the size of such formulations; the paper improves a lower bound on it.\n- Exp(√n): grows like e raised to the square root of n, far faster than polynomial growth.\n- Fourier moments: a way of decomposing functions on binary strings into parity components, used here as a technical tool.\n- Note on method: the text states the proof was developed with an AI system (GPT \"Astra Pro\") working from the earlier paper's argument, with the authors directing the plan. The text does not give details on how much the human authors verified it.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that semidefinite extended formulations approximating Max 3-XOR within a factor of 2-ε need size exp(√n), improving the earlier exp(log²n/loglog n) bound of [LRS15], and extends the result to CSPs whose predicates support a pairwise uniform distribution.",
-    "plain": "The paper studies how large a computer program must be to solve certain hard puzzle-like optimization problems approximately. It shows that a particular family of such programs, based on semidefinite programming, must grow very large, at least exponentially in the square root of the problem size, which is a stronger limit than was previously known. The authors also say the argument covers a broader class of constraint problems.",
-    "why": "Showing that a widely used family of approximation methods cannot scale beyond a certain size is a useful limit on what such methods can achieve. The text does not say how it bears on practical algorithms or other complexity questions, so its wider significance is uncertain."
-   },
-   "abstract": "We prove that every semidefinite extended formulation that approximates Max 3-XOR to within a factor of $2-\\epsilon$ requires $\\exp(\\sqrt{n})$ size, improving the previous lower bound of $\\exp(\\log^2 n/\\log\\log n)$ [LRS15]. More generally, our lower bound extends to approximating any constraint satisfaction problem to a factor better than a uniformly random assignment whenever the predicate supports a pairwise uniform probability distribution. Our results follow from improving the lower bound of [LRS15] on the positive semidefinite rank of a matrix associated with a CSP instance. The proof was developed by trying to tinker with the argument of [LRS15] with GPT-6 Astra Pro. We asked GPT to factorize the noisy $\\mathrm{T}_\\rho Q$ factor in the positive semidefinite decomposition of the pattern matrix and bound the separating functional in terms of the high-degree Fourier moments of the factor. All technical ideas in executing this plan are due to GPT Astra Pro.",
    "source": "arxiv"
   }
  ]

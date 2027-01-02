@@ -1,7 +1,53 @@
 {
  "slug": "high-energy-astrophysics",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.51083",
+   "title": "Stable time evolution of perturbations of rapidly rotating neutron stars in full general relativity",
+   "url": "https://arxiv.org/abs/2612.51083",
+   "authors": [
+    "C. J. Kr\\\"uger"
+   ],
+   "label": "arXiv:2612.51083v1",
+   "primary_category": "gr-qc",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We present a number of modifications to a previously published set of time evolution equations that govern perturbations of arbitrarily rotating neutron stars in full general relativity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We present a number of modifications to a previously published set of time evolution equations that govern perturbations of arbitrarily rotating neutron stars in full general relativity. These changes remove several sources of instabilities that were inherent to the previous formulation. In the hydrodynamics, an energy functional shows that standard artificial viscosity may inject energy into the system; a suitably weighted alternative is purely dissipative. We further reformulate the fluid equations to eliminate a cancellation error in the outer layers of the star, and adopt fourth-order weighted Kreiss-Oliger dissipation whereby physical modes are much less damped than by second-order viscosity. In the spacetime evolution, we control gauge violations through constraint damping and suppress residual gauge modes by replacing the Hilbert gauge with a damped gauge. With the resulting scheme, perturbations can be evolved stably on rotating neutron star models where this previously failed, allowing a reliable extraction of their mode frequencies.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49178",
+   "title": "Model-Independent Approaches to Gamma-Ray Burst Cosmology: Progress and Prospects",
+   "url": "https://arxiv.org/abs/2612.49178",
+   "authors": [
+    "Wen-Tao Jiang",
+    "Xiu-Juan Li",
+    "Yan-Kun Qu",
+    "Yu-Peng Yang",
+    "Shuang-Xi Yi"
+   ],
+   "label": "arXiv:2612.49178v1",
+   "primary_category": "astro-ph.HE",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Gamma-ray bursts (GRBs) probe the early universe, with a photometric redshift estimate of $z\\simeq9.4$ for GRB 090429B and a spectroscopic measurement of $z\\simeq8.2$ for GRB 090423.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Gamma-ray bursts (GRBs) probe the early universe, with a photometric redshift estimate of $z\\simeq9.4$ for GRB 090429B and a spectroscopic measurement of $z\\simeq8.2$ for GRB 090423. However, GRBs are not natural standard candles, and the calibration of their luminosity correlations has long faced fundamental difficulties due to the \"circularity problem\"---that is, the calculation of the relevant energy variables itself depends on cosmological model assumptions. The review compares three calibration routes: simultaneous fitting, low-redshift calibration with Type Ia supernovae, and calibration with observational $H(z)$ data from cosmic chronometers. It also examines machine learning as a reconstruction tool across these routes. We trace representative cosmological constraints to their burst samples, calibration data, and cosmological assumptions. Published analyses show how GRBs extend the redshift coverage of the Hubble diagram and provide consistency tests with supernovae, baryon acoustic oscillations, and measurements of the expansion rate. In the A118 and X-ray Platinum examples, adding GRBs did not reduce the reported uncertainty in the matter density parameter. Examples based on the Amati and Dainotti relations illustrate how sample selection, intrinsic scatter, and the geometry used in distance calibration shape these tests.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49189",
    "title": "Millisecond-scale structures in stellar winds of massive stars probed by fast radio bursts",
@@ -20,12 +66,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Mass loss through powerful stellar winds is a key process regulating the structure and evolution of massive stars and their interaction with the ambient environment.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Mass loss through powerful stellar winds is a key process regulating the structure and evolution of massive stars and their interaction with the ambient environment.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Mass loss through powerful stellar winds is a key process regulating the structure and evolution of massive stars and their interaction with the ambient environment. Diagnostics of stellar mass-loss rates are strongly affected by wind clumping. Previous spectroscopic and X-ray observations have constrained the characteristic crossing timescales of stellar-wind clumps to the $10$--$10^3$ s range. However, whether clumps exist on even shorter timescales remains unknown. Recent observations support that some repeating fast radio bursts (FRBs) reside in massive binary systems. Here, we report millisecond-timescale clumps revealed through rotation measures (RMs) of repeating FRBs. This finding extends the scale of clumps by five orders of magnitude. Hydrodynamic line-deshadowing instability simulations successfully reproduce the stochastic RM fluctuations of FRBs observed over hourly to daily timescales, but fail to generate structures small enough to account for the fastest variations. These findings motivate a more comprehensive physical model for wind clumping, with implications for estimation of stellar mass-loss rates and, consequently, the evolution of massive stars.",
    "source": "arxiv"
@@ -42,12 +88,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "The internal physics of neutron stars remains poorly understood, particularly the effects of strong magnetic fields and pressure anisotropy.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The internal physics of neutron stars remains poorly understood, particularly the effects of strong magnetic fields and pressure anisotropy.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The internal physics of neutron stars remains poorly understood, particularly the effects of strong magnetic fields and pressure anisotropy. We derive orientation-dependent tidal equations for spherical stellar models, compare different equations of state (EoS), and analyze gravitational wave (GW) from binary neutron stars using Fisher information matrix and second-order Derivative Approximation for Likelihoods (doublet-DALI) methods. For SLy4 models with a magnetic field scale of $B_0=1.44\\times10^{-2}\\,\\mathrm{km^{-1}}$ ($5\\times10^{17}~\\rm G$), root-mean-square (RMS) fractional tidal deformability departures are 31%--35% over 1.2--1.6 solar masses. Across six EoSs, modified stars have lower compactness at fixed tidal deformability; for the representative parameter set $(\\kappa,\\eta,\\gamma,b_0)=(0.35,0.15,1.6,0.5)$, the paired root-mean-square departures are about 10%--12.5% over $100\\le\\Lambda\\le800$. For a fixed EoS, resolving pressure anisotropy and magnetic field effects inside neutron stars may require signal-to-noise ratios (SNRs) of 11--53 for modes dominated by the radial orientation (or 14--88 for those dominated by the transverse orientation). Combining GW observations across different binary masses with independent measure of compactness or radius may help disentangle the effects of internal physics from EoS uncertainties and provide further information about neutron star physics.",
    "source": "arxiv"
@@ -966,54 +1012,6 @@
     "why": "The Hubble constant is a central quantity in cosmology, and current measurements disagree with one another, so an independent route to it is of interest. The result is conditional: the H0 value quoted depends on assuming a value for the energy scale that the paper does not itself determine, and the uncertainties given are statistical only."
    },
    "abstract": "Fast radio bursts (FRBs) are a promising probe of the Hubble constant ($H_0$) and the diffuse baryon density ($\\omega_{\\rm b}f_d$), but the two are fully degenerate in the dispersion measure (DM)-redshift relation. In this work, we show that this degeneracy can be broken by using the characteristic energy $E_*$ of the FRB energy distribution. Jointly modeling the DM and isotropic-equivalent energy distributions of unlocalized FRBs, together with the DM measurements of localized FRBs, allows us to determine the combinations $\\omega_{\\rm b}f_d/h$ and $\\lg E_*+2\\lg h$. Once $E_*$ is calibrated independently of $H_0$, these combinations can be inverted to yield $H_0$ and $\\omega_{\\rm b}f_d$ simultaneously. Applying this framework to 1893 non-repeating FRBs from CHIME/FRB Catalog II and 125 localized FRBs, we measure $\\omega_{\\rm b}f_d/h=0.038\\pm0.004$ and $\\lg E_*+2\\lg h=40.7\\pm0.1$. As an illustration, adopting $\\lg E_*=41.0$ then yields $H_0=68^{+9}_{-8}~\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$ and $\\omega_{\\rm b}f_d=0.026\\pm0.004$ (statistical uncertainties only). Our results demonstrate that, if large numbers of FRBs in the nearby universe become localized, independent distance measurements to their host galaxies may allow $E_*$ to be calibrated in a manner analogous to the absolute magnitude calibration of Type Ia supernovae, and FRBs would then measure $H_0$ and the diffuse baryon density simultaneously.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00621",
-   "title": "Cosmic Rays from High-z Massive Halos",
-   "url": "https://arxiv.org/abs/2612.00621",
-   "authors": [
-    "Zhi-Qiu Huang",
-    "Yutaka Ohira"
-   ],
-   "label": "arXiv:2612.00621v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Cosmic rays: fast-moving charged particles (electrons and protons) accelerated to very high energies.\n- Dark matter halo: a large, invisible clump of dark matter that gravitationally pulls in ordinary gas.\n- Accretion shock: a shock wave formed where infalling gas slams into the halo's hot interior; these shocks can accelerate particles.\n- Redshift about 10: a time when the universe was roughly 500 million years old; higher redshift means earlier.\n- Intergalactic medium (IGM): the thin gas filling space between galaxies.\n- Inverse-Compton scattering: a process where high-energy electrons boost low-energy background microwave photons into X-rays.\n- Cosmic microwave background (CMB): the leftover glow from the early universe, filling all of space.\n- Ionization and heating: knocking electrons off atoms and raising gas temperature.",
-    "difficulty": "research-level",
-    "one_liner": "A theoretical study of how accretion shocks in massive dark matter halos at redshift about 10 may accelerate cosmic-ray electrons and protons, and what X-ray emission and intergalactic heating these cosmic rays could produce.",
-    "plain": "This paper looks at the very early universe, roughly when it was only a few hundred million years old, and asks whether high-energy particles called cosmic rays could have been produced there. The authors consider gas falling into very massive clumps of dark matter, where shock waves may speed particles up. They estimate the highest energies these particles could reach, and the faint X-rays and gas heating that might follow.",
-    "why": "Cosmic rays from the early universe may have changed how the gas between galaxies was heated, ionized, and magnetized, which affects how the first structures formed. The text presents this as a theoretical estimate of a possibly detectable X-ray signal, and it does not claim an observation, so its real-world significance remains uncertain."
-   },
-   "abstract": "The impacts of cosmic rays (CRs) on cosmological evolution at the early universe are still an open question. These first-generation CRs are proposed to heat up and ionize intergalactic medium (IGM) and generate magnetic fields in large scales. In this work, we investigate CR acceleration by accretion shocks in massive dark matter halos at the redshift of $\\sim 10$, where the cooling of shocked thermal gas can be ignored. The maximum accelerated energies of both electrons and protons are discussed. A potential detectable X-ray emission is expected, which is produced by inverse-Compton scattering between CR electrons and cosmic microwave background photons. These X ray could heat the IGM. Only CR protons with energy close to the maximum energy could escape into the IGM, whose cooling timescales due to collision with thermal particles are longer than the age of the universe at high redshift. Although two body scattering with these CRs can hardly heat up IGM, collective processes of CRs in IGM could efficiently heat IGM.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.40309",
-   "title": "Starclashes: X-Ray Bursts from Relativistic Stellar Collisions near Massive Black Holes",
-   "url": "https://arxiv.org/abs/2611.40309",
-   "authors": [
-    "Huan Yang",
-    "Mengqi Yang",
-    "Houyi Sun",
-    "Hong-Xuan Jiang",
-    "Xinyu Li",
-    "Ning Jiang"
-   ],
-   "label": "arXiv:2611.40309v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Supermassive black holes sit at the centers of galaxies and have masses of millions to hundreds of millions of Sun's masses.\n- Quasi-periodic eruptions (QPEs) are repeating X-ray flares from some galaxy centers; one proposed cause is a star passing through a gas disk around the black hole.\n- A gravitational radius is a natural unit of distance near a black hole, set by its mass; \"hundreds\" of them means a fairly close orbit.\n- Relativistic speed here means a sizable fraction of light speed (0.1c is one tenth of light speed).\n- Fokker-Planck models are statistical simulations of how stars in a dense cluster gain or lose energy and move over time.\n- Radiation hydrodynamics simulations track both the flow of gas and the light it emits.\n- Collision rates are quoted per companion per year; the abstract gives about 10^-5 to 10^-4 per year.",
-    "difficulty": "research-level",
-    "one_liner": "Proposes that stars orbiting close to supermassive black holes collide with surrounding stars at relativistic speeds (~0.1c), producing shock-heated fireballs that the authors predict as X-ray bursts lasting hours, with possible optical and radio afterglows.",
-    "plain": "Some galaxies' central black holes flare up in repeated bursts called quasi-periodic eruptions, which may come from a star crashing through a disk of gas. This paper asks whether a companion star near the black hole could also be hit by other stars, and what such crashes would look like. The authors estimate how often these collisions happen using computer models of crowded star clusters, and simulate the resulting hot blast, which they predict would give off X-rays for one to several hours.",
-    "why": "If these collisions occur, they would give a new kind of flash from galactic centers and a way to probe the stars packed closest to supermassive black holes, which are hard to observe directly. The link to the eruption-flare observations is an interpretation the authors propose, not something the text confirms."
-   },
-   "abstract": "The star-disk collision interpretation of quasi-periodic eruptions suggests that some supermassive black holes host stellar companions at orbital separations of order hundreds of gravitational radii. Using time-dependent Fokker-Planck models of nuclear star clusters, we estimate that these companions undergo collisions with surrounding stars at rates of $O(10^{-5}-10^{-4})\\,\\mathrm{yr}^{-1}$ per companion for black hole masses of $10^6-10^8 M_\\odot$. With relative velocities of order $0.1c$, such starclashes generate energetic, shock-heated fireballs. Our three-dimensional radiation hydrodynamics simulations predict luminous X-ray bursts lasting one to several hours. Reprocessing of the fireball radiation by nearby gas clouds and interaction of the ejecta with the gaseous medium may produce optical and radio counterparts, respectively. Subsequent tidal disruption and accretion of the collision debris may power additional emission. These transients may provide an independent probe of stellar populations in the immediate vicinity of supermassive black holes.",
    "source": "arxiv"
   }
  ]

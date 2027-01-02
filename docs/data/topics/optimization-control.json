@@ -1,7 +1,51 @@
 {
  "slug": "optimization-control",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50172",
+   "title": "A survey on bounding techniques for stochastic optimization problems",
+   "url": "https://arxiv.org/abs/2612.50172",
+   "authors": [
+    "Francesca Maggioni",
+    "Andrea Spinelli"
+   ],
+   "label": "arXiv:2612.50172v1",
+   "primary_category": "math.OC",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Stochastic programming is one of the main mathematical optimization frameworks for modeling and solving decision-making problems under uncertainty.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Stochastic programming is one of the main mathematical optimization frameworks for modeling and solving decision-making problems under uncertainty. The computational complexity of such problems, however, often poses significant challenges, particularly when dealing with large-scale instances involving multiple stages and a large number of scenarios. In this context, several approximation techniques have been developed to provide lower and upper bounds on the optimal objective value, thereby enabling the assessment of the quality of approximate solutions without necessarily solving the original problem to optimality. In this paper, we review and discuss the main bounding techniques for stochastic optimization problems, considering both two-stage and multi-stage formulations. We first examine approaches based on functional and distributional approximations, highlighting their connections with the generalized moment problem. We then consider bounding techniques based on scenario grouping, examining their theoretical foundations and practical implementation. The main methods are illustrated through numerical examples and a computational study on a multi-stage stochastic inventory management problem. Finally, we discuss recent methodological developments, including extensions to stochastic programming with decision-dependent uncertainty and multi-horizon stochastic optimization, as well as the integration of bounding techniques with decomposition algorithms.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49940",
+   "title": "Time-Dependent Exponents for Prescribed Convergence and Stabilization of Nonlinear Dynamical Systems",
+   "url": "https://arxiv.org/abs/2612.49940",
+   "authors": [
+    "Victoria Grushkovskaya",
+    "Alexander Zuyev"
+   ],
+   "label": "arXiv:2612.49940v1",
+   "primary_category": "math.OC",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "A logarithmic framework for constructing dynamical systems with prescribed convergence rates of solutions is developed.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A logarithmic framework for constructing dynamical systems with prescribed convergence rates of solutions is developed. The construction is based on a time-dependent exponent (TDE) that determines the convergence rate and generates the corresponding autonomous scalar differential equation. Different choices of this exponent lead to polynomial, stretched-exponential, exponential, hyperexponential, and finite-time convergence. Particular attention is paid to the relation between the growth of the exponent and the asymptotic behavior of solutions. In the context of nonlinear control, the scalar dynamics under consideration are applied to feedback design as a comparison equation for a Lyapunov function or a sliding variable. The construction also allows the reaching times of several sliding variables to be synchronized by an appropriate choice of their scaling parameters. Numerical examples include a controlled Lorenz system, a double integrator, a nonlinear pendulum with matched disturbances, and an underactuated rigid body controlled by two torques.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49337",
    "title": "Convergence of Stationary Markov Perfect Equilibria in Finite-State Ergodic Games",
@@ -14,12 +58,12 @@
    "primary_category": "math.PR",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We study the convergence problem in finite-state ergodic mean-field games.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the convergence problem in finite-state ergodic mean-field games.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the convergence problem in finite-state ergodic mean-field games. Under the Lasry-Lions monotonicity condition, we prove that symmetric stationary Markov perfect equilibria converge to the unique stationary mean-field equilibrium. Although finite-player equilibria need not be unique, we establish a convergence rate of $O(n^{-1/2})$ for both the stationary empirical distribution and the long-run average cost, uniformly over all such equilibria, where $n$ is the number of players. We show by example that both rates are sharp under our assumptions. Our proof is probabilistic and does not rely on the master equation.",
    "source": "arxiv"
@@ -37,12 +81,12 @@
    "primary_category": "math.OC",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We consider the problem of designing the flight trajectory of an uncrewed aerial vehicle (UAV) or a drone so that connectivity with a pair of ground nodes, which might as well be in motion, is maximized.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We consider the problem of designing the flight trajectory of an uncrewed aerial vehicle (UAV) or a drone so that connectivity with a pair of ground nodes, which might as well be in motion, is maximized.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We consider the problem of designing the flight trajectory of an uncrewed aerial vehicle (UAV) or a drone so that connectivity with a pair of ground nodes, which might as well be in motion, is maximized. We introduce a new, nonsmooth function of position and time that associates the network connection level with the second largest distance (which also evolves with time) between the nodes of the network. We present an optimal control model where the $L^1$-norm of the second largest distance is to be minimized subject to the point-mass dynamics of the UAV. The UAV is controlled by its linear and angular velocities, both of which are constrained. By means of a maximum principle for nonsmooth optimal control problems, we write down the necessary conditions of optimality, which in turn lead to bang--bang and singular types of optimal controls. Under certain assumptions, we rule out chattering by checking the generalized Legendre--Clebsch condition and the order of singularity. We discretize the problem, carry out numerical experiments under three scenarios, and illustrate that the necessary conditions of optimality are numerically verified.",
    "source": "arxiv"
@@ -903,51 +947,6 @@
     "why": "Good battery control matters for making small solar microgrids cheaper to run, and the paper gives a way to check how much numerical approximation error affects the answer. The text reports that battery-charge interpolation, the terminal cost, and model assumptions matter more than the quantization error itself, which is useful guidance for where to spend modelling effort; its wider practical reach beyond this setup is not shown in the text."
    },
    "abstract": "We investigate the cost-optimal management of a photovoltaic-based microgrid with battery storage that is connected to the main grid. Photovoltaic production, household demand and electricity price are modelled by Ornstein-Uhlenbeck-type processes with deterministic seasonal components calibrated on real data. The battery state-of-charge (SoC) is described by an ODE with self-discharge and state-dependent efficiencies, for which we derive an exact energy-content time-stepping scheme. The stochastic optimal control problem is discretized in time into a finite-horizon Markov decision process whose Bellman equation is solved by backward recursion. The conditional expectations are approximated by a classical Markov chain scheme and by optimal quantization of the Gaussian noise. We establish invariance and well-posedness of the discrete problem, prove a bound on the total approximation error, and analyse numerically the convergence of the quantization scheme for up to $N_q=1000$ quantization points, using the Markov chain scheme and an independent Monte Carlo evaluation of the computed policies as references. The numerical results describe the value function and the optimal decision rule in winter and summer. They quantify the individual error sources. For $N_q\\ge100$, the value function of quantization is within about 1% of the Markov chain benchmark, and below 0.25% for $N_q=1000$. The policy cost is identical. The interpolation in the battery SoC, the terminal cost and the model assumptions are more important error sources than the quantization error.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00558",
-   "title": "Super- and Quadratic-Hedging Mean-Field Games as Risk Aversion Limits of Portfolio Games",
-   "url": "https://arxiv.org/abs/2612.00558",
-   "authors": [
-    "Dirk Becherer",
-    "Stefanie Hesse",
-    "Ludovic Tangpi"
-   ],
-   "label": "arXiv:2612.00558v1",
-   "primary_category": "q-fin.MF",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Mean-field game: a model where a very large number of agents each optimise while reacting to the average behaviour of the population.\n- Exponential utility: a way of scoring gains and losses that captures risk aversion; a higher risk-aversion parameter means more caution.\n- Hedging: taking positions that offset the risk of a liability or loss.\n- Superhedging: choosing a strategy whose payoff is guaranteed to cover the obligation in every scenario.\n- Backward stochastic differential equation (BSDE): an equation solved backward in time from a future target value, widely used in finance and control.\n- McKean-Vlasov BSDE: a BSDE whose coefficients depend on the distribution of the solution, not just its current value.\n- Supersolution: a bound that stays above the required payoff; a minimal supersolution is the smallest such bound.\n- Equilibrium: a state where no agent can improve their outcome by changing strategy alone.",
-    "difficulty": "research-level",
-    "one_liner": "The paper defines a superhedging mean-field game and a quadratic hedging mean-field game as limiting cases of an exponential-utility portfolio-and-hedging mean-field game, and links their equilibria to McKean-Vlasov and standard backward stochastic differential equations (BSDEs).",
-    "plain": "This paper studies a large population of investors who each choose how to invest and how to hedge a financial obligation, with each investor's choices influenced by the average behaviour of everyone else. The authors look at two extreme limits of how cautious the investors are: when they become infinitely risk-averse, the game becomes a superhedging game, and when risk aversion vanishes, it becomes a quadratic hedging game. For all three versions they prove that a equilibrium exists and is unique, and they show that each equilibrium can be built by solving a simpler single-investor problem.",
-    "why": "The work ties together several models of competitive financial decision-making under one framework, which may help in understanding how large markets of hedging agents behave. The text does not report practical applications or numerical results, so its wider impact is uncertain."
-   },
-   "abstract": "We introduce a novel superhedging mean-field game and show that it arises as an infinite risk aversion limit of a mean-field game of competitive investment and hedging under exponential utility preferences, as relevant mean-field quantities converge. In the opposite regime of vanishing risk aversion, we identify another limiting game, namely a quadratic hedging mean-field game. Moreover, we reveal a further connection between the exponential and quadratic hedging games through an analytic expansion of equilibrium strategies under liability perturbations. For each of the three games, we establish existence and uniqueness of the mean-field equilibrium. Our analysis reveals one-to-one connections between equilibria of the superhedging mean-field game, minimal supersolutions of an associated McKean-Vlasov BSDE, and minimal supersolutions of a corresponding non-McKean-Vlasov BSDE. The latter characterize the solution of an associated single-agent control problem, from which the mean-field equilibrium can be constructed directly. Analogous correspondences and single-agent characterizations are established for the other two mean-field games.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00789",
-   "title": "Optimal control of chaotic systems with state constraints and target objectives: Application to the Lorenz-63 system",
-   "url": "https://arxiv.org/abs/2612.00789",
-   "authors": [
-    "Ihtisham Ul Haq",
-    "Serge Richard"
-   ],
-   "label": "arXiv:2612.00789v1",
-   "primary_category": "math.OC",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Chaotic system: a deterministic system whose long-term behaviour is hard to predict because tiny differences in starting conditions grow quickly.\n- Lorenz-63: a simple three-variable set of equations, introduced to model atmospheric convection, that is a standard test case for chaos.\n- Optimal control: choosing inputs that best achieve a goal (such as following a path) while minimising a cost, here the size of the control effort.\n- State and control constraints: limits on where the system may go and how large the inputs may be.\n- Model predictive control: a method that repeatedly plans future inputs over a short horizon and applies only the first step.\n- Success rate and perturbation magnitude: the fraction of runs that achieve the goal and the size of the nudges used to do so.",
-    "difficulty": "research-level",
-    "one_liner": "The paper applies optimal control with state and control constraints to the chaotic Lorenz-63 system, testing a reference-tracking formulation and two state-constraint variants (zero-triggered and early-triggered) against control simulation experiments and model predictive control.",
-    "plain": "The paper looks at how to steer a chaotic system, a system whose behaviour is very sensitive to small changes, so that it stays in a chosen region or follows a chosen path. The authors use a standard textbook model of such a system and design control rules that push it with only small nudges. They report that an \"early-triggered\" version of their method succeeded more often and needed smaller nudges than the alternatives they compared against.",
-    "why": "Keeping chaotic systems on a desired course with small corrections is a long-standing problem in control, and the comparison with model predictive control gives a concrete benchmark. The text does not show how far the results carry beyond this one simplified model, so applications elsewhere remain an open question."
-   },
-   "abstract": "In this work, we apply optimal control (OPC) theory with state and control constraints to the Lorenz--63 system. Firstly, we develop an OPC framework to guide the system along a reference trajectory while minimizing the control effort. Secondly, we provide an OPC setting with state and control constraints to keep the system within a desired region. We consider two state-constraint functions that correspond to zero-triggered optimal control and early-triggered optimal control. The performance of these methods is examined for different perturbation limits and control-window lengths. We also compare the success rates and perturbation magnitudes of our methods with those of control simulation experiments and model predictive control. The results show that the early-triggered optimal control increases the success rate and reduces the required perturbation magnitude.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,82 @@
 {
  "slug": "exoplanets",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49162",
+   "title": "PROTEUS: simulating the coupled interior-atmosphere evolution of rocky planets through deep time",
+   "url": "https://arxiv.org/abs/2612.49162",
+   "authors": [
+    "Tim Lichtenberg",
+    "Harrison Nicholls",
+    "Mara Attia",
+    "Laurent Soucasse",
+    "Patrick Bos",
+    "Mariana Sastre",
+    "Dan J. Bower",
+    "Robb Calder",
+    "Lorenzo Cesario",
+    "Emeline Decocq",
+    "Marijn R. van Dijk",
+    "Mohammad Farhat",
+    "Mark Hammond",
+    "Leoni Janssen",
+    "Tadahiro Kimura",
+    "Imre Kisv\\'ardai",
+    "Yamila Miguel",
+    "Ioannis Panagiotou",
+    "Flavia C. Pascal",
+    "Raymond T. Pierrehumbert",
+    "Emma Postolec",
+    "Ben Riegler",
+    "Sara Seager",
+    "Oliver Shorttle",
+    "Stef Smeets",
+    "Hanno Spreeuw",
+    "Karen Stuitje",
+    "Shang-Min Tsai",
+    "Anna Grace Ulses"
+   ],
+   "label": "arXiv:2612.49162v1",
+   "primary_category": "astro-ph.IM",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "PROTEUS (https://proteus-framework.org) is an open-source framework that simulates the coupled evolution of the interiors and atmospheres of rocky planets and sub-Neptunes through deep time.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "PROTEUS (https://proteus-framework.org) is an open-source framework that simulates the coupled evolution of the interiors and atmospheres of rocky planets and sub-Neptunes through deep time. A simulation begins in the magma ocean epoch of a young planet and ends with a solid mantle or permanently molten interior, beneath an atmosphere that is outgassed, altered, or lost. Interior structure, mantle energetics, volatile exchange, atmospheric energy balance, escape, the host star, tides, and accretion events are each modelled by a separate module. PROTEUS integrates these modules forward in time, so that each responds to the current state of the others, and derives synthetic spectra and phase curves from the evolved planet. Because the terrestrial planets of the Solar System passed through the same regime, the framework also serves to reconstruct the early Earth, Venus, Mars, and Mercury. PROTEUS is written in Python and configured through a single TOML file.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50200",
+   "title": "Asteroids in full color: a unified SDSS-SkyMapper catalog and taxonomy",
+   "url": "https://arxiv.org/abs/2612.50200",
+   "authors": [
+    "A. Sergeyev",
+    "B. Carry",
+    "F. Tinaut-Ruano",
+    "C. Wolf",
+    "C. Onken",
+    "I. Slyusarev"
+   ],
+   "label": "arXiv:2612.50200v1",
+   "primary_category": "astro-ph.EP",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Broadband colors from wide-field surveys are the main source of taxonomic information for most asteroids.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Broadband colors from wide-field surveys are the main source of taxonomic information for most asteroids. Merging surveys in a common photometric system increases the size and homogeneity of color catalogs. The near-ultraviolet (near-UV) u band helps to separate the primitive complexes. We build a homogeneous catalog of asteroid colors from SDSS DR17, Stripe 82, and SkyMapper DR4, and derive probabilistic taxonomic classifications and phase-color trends. Asteroids were identified with SkyBoT ephemerides, and stationary and spurious sources were removed. The SkyMapper colors were transformed into the SDSS system and averaged with the SDSS colors. We classified the asteroids into ten taxonomic complexes with a Bayesian classifier based on four colors, and tested it by cross-validation against spectroscopic classes. The catalog provides SDSS-system colors for 566,120 asteroids (485,268 from SDSS and 152,070 from SkyMapper, with 71,218 in common). Of the 484,956 asteroids with at least two color indices, 262,346 (54.1%) received a taxonomic label. The S, C, and X complexes account for 86.6% of them. The complexes recover the expected albedo ordering and the radial compositional gradient of the main belt, although the classifier does not use albedo. The u-g color separates the C complex into groups with a flat near-UV continuum and with near-UV absorption consistent with hydrated silicates. The u-g phase slope is steepest for the silicate group and smallest for the primitive group. In g-r the primitive and X groups become bluer with phase angle. At faint magnitudes, members of the narrow complexes are increasingly assigned to broader ones. Individual asteroids with a rare-complex label require spectroscopic confirmation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49222",
    "title": "Gaia DR4 Reveals the Retrograde Orbit and Kozai Libration of the Eccentric Giant Planet HD 4113 Ab",
@@ -15,12 +90,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "High-eccentricity giant planets are natural progenitors of hot Jupiters through migration driven by von Zeipel--Lidov--Kozai (ZLK) cycles.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "High-eccentricity giant planets are natural progenitors of hot Jupiters through migration driven by von Zeipel--Lidov--Kozai (ZLK) cycles.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "High-eccentricity giant planets are natural progenitors of hot Jupiters through migration driven by von Zeipel--Lidov--Kozai (ZLK) cycles. However, testing this formation channel requires measurements of not only eccentricity but also the mutual inclination ($\\Delta I$) between the planet and perturber orbits, which cannot be constrained by radial velocities (RVs) alone. HD 4113 A hosts a highly eccentric giant planet discovered via RVs, HD 4113 Ab ($a\\simeq1.3$ au, $e\\simeq0.90$), and a directly imaged brown dwarf companion, HD 4113 C ($a\\simeq32$ au, $e\\simeq0.54$). We jointly fit the Gaia DR4 epoch astrometry, Hipparcos astrometry, and 22 years of RVs for HD 4113 A, along with the relative astrometry of C. This yields a true mass of $2.5^{+0.5}_{-0.6}\\,M_{\\rm Jup}$ for Ab and the three-dimensional orientations of both orbits. Although the sky-plane inclinations of Ab and C differ by only $\\simeq50^\\circ$, we find that Ab orbits retrograde relative to the brown dwarf, with a mutual inclination of $\\Delta I=113^{+10}_{-7}{}^\\circ$. In most posterior draws, the argument of periastron of Ab relative to the invariable plane librates about $90^\\circ$. HD 4113 Ab is therefore the first exoplanet known to librate in the Kozai resonance. The eccentricity of Ab oscillates between $\\simeq0.76$ and $\\simeq0.92$ and is near its maximum today. Even at peak eccentricity, however, the planet typically comes no closer than $\\simeq0.11$~au to its host star, too far for efficient tidal migration. These results illustrate that even sustained ZLK cycles driving a giant planet to $e\\simeq0.9$ need not lead to the formation of a hot Jupiter.",
    "source": "arxiv"
@@ -60,12 +135,12 @@
    "primary_category": "astro-ph.EP",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "AB Aur hosts a complex protoplanetary disk and an enigmatic signal widely identified as a protoplanet (AB Aur b).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "AB Aur hosts a complex protoplanetary disk and an enigmatic signal widely identified as a protoplanet (AB Aur b).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "AB Aur hosts a complex protoplanetary disk and an enigmatic signal widely identified as a protoplanet (AB Aur b). We present 2024 Subaru/SCExAO+VAMPIRES imaging with simultaneous narrowband H$\\alpha$ and adjacent-continuum (H$\\alpha$_cont) filters, which allows polarimetric and spectral differential imaging (PDI and SDI) on the same data set, with simultaneous SCExAO/CHARIS near-infrared imaging, and re-reduced 2021 VLT/SPHERE/ZIMPOL H$\\alpha$/continuum data. VAMPIRES detected AB Aur b in total intensity in both filters, with no large change in shape and a polarization below $24\\%$. CHARIS also detected it, whereas ZIMPOL did not. Since 2020 its optical flux has varied more than the star's, while its near-infrared brightness remained similar, suggesting they trace different components. Like the HST H$\\alpha$ variability, this is a potential signature of variable accretion. These results and earlier near-infrared and H$\\alpha$ observations are consistent with an accreting object embedded in circumplanetary material. In H$\\alpha$ polarized intensity the $S_2$ spiral, the bridge and the $f_1$ arm are detected. The $f_1$ arm follows a logarithmic spiral of sky pitch angle $67^\\circ \\pm 6^\\circ$ out to an inflection node at $29 \\pm 2$ au, beyond which it flattens to $39^\\circ \\pm 4^\\circ$. After SDI, only $f_1$ retains a likely H$\\alpha$ excess, which coincides with the brightest polarized emission at its radius in both filters and can arise from a local density or illumination enhancement scattering the stellar H$\\alpha$ line or from in-situ H$\\alpha$. The suppression of $S_2$ and the bridge and the stable stellar line-to-continuum ratio suggest that the excess is local to $f_1$ and may include an in-situ component.",
    "source": "arxiv"
@@ -2648,64 +2723,6 @@
     "why": "The orbit catalogue gives the community a large set of candidate planets found by measuring star wobble, a method that can find giant planets on wide, temperate orbits that are hard to detect other ways. The text says it is meant to enable a future census of such planets, but that population study is not yet done here."
    },
    "abstract": "The first Gaia astrometric orbits describing the motions of stars orbited by extrasolar planets were published in Gaia DR3. These had been obtained by processing 34 months of Gaia data with an astrometric `exoplanet pipeline`. Here we present the Gaia DR4 exoplanet pipeline that processed the first 66 months of Gaia data. It produced 150830 orbit solutions that are published across four tables in the Gaia DR4 archive. Those contain mostly single-Keplerian orbits but also the only Gaia DR4 astrometric solutions that identify unresolved triple systems, i.e. single-Keplerian orbits combined with accelerations or a second Keplerian. Roughly 1 % of these solutions correspond to systems with small mass functions compatible with exoplanet companions, which include the astrometric orbits of many stars with known giant exoplanets and new orbit discoveries that form the basis of the Gaia DR4 exoplanet candidate catalogue. With the astrometric time series for all sources published in Gaia DR4, this work lays the foundation for subsequent astrometric orbit exploration by the scientific community that will result in the first comprehensive census and population study of temperate giant exoplanets.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00183",
-   "title": "The Rarity of Accreting Protoplanets in the Full VLT/MUSE H$\\alpha$ Census",
-   "url": "https://arxiv.org/abs/2612.00183",
-   "authors": [
-    "Zhuhai Li",
-    "Ruobing Dong",
-    "Jun Hashimoto",
-    "Chen Xie",
-    "Haochang Jiang",
-    "Myriam Benisty",
-    "H\\'ector C\\'anovas",
-    "Yuhiko Aoyama",
-    "Claudio Caceres",
-    "Julien H. Girard",
-    "Sebastiaan Y. Haffert",
-    "Yasuhiro Hasegawa",
-    "Takayuki Muto",
-    "Ricardo Ramirez",
-    "Soumyadeep C. Sarkar",
-    "Motohide Tamura",
-    "Kevin Wagner"
-   ],
-   "label": "arXiv:2612.00183v1",
-   "primary_category": "astro-ph.EP",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Protoplanets: young planets still forming and gathering gas from their surrounding disk.\n- Protoplanetary disk: a rotating disk of gas and dust around a young star, where planets form.\n- H-alpha (H$\\alpha$): a specific red spectral line of hydrogen; accreting gas emits it, so it can reveal planets that are still growing.\n- MUSE: an instrument on ESO's Very Large Telescope (VLT) that records spectra across a wide field, letting astronomers look for this line.\n- Millimeter-continuum substructures: rings and gaps seen in dust emission, often hinting at unseen planets.\n- Sensitivity limit (5 sigma): the faintest signal that can be detected with high statistical confidence; non-detection only rules out planets brighter than this.\n- au (astronomical unit): the Earth-Sun distance, used to measure separations between a star and a planet.\n- Upper limit / occurrence rate: a bound on how common something is, not a measured value.",
-    "difficulty": "intermediate",
-    "one_liner": "A VLT/MUSE survey of 60 protoplanetary disks searches for H-alpha emission from accreting protoplanets, recovers known companions, reports one new candidate (HD 34282), and gives 14% as a one-sided 95% upper limit on the fraction of disks hosting an H-alpha-bright planet at 40-100 au.",
-    "plain": "Young stars are surrounded by disks of gas and dust, and some baby planets within them pull in gas and glow faintly at a specific red light (H-alpha). This paper reports a large telescope search of 60 such disks for that glow. The team found one new candidate, and the results suggest that planets bright enough to match the known examples are fairly rare, though fainter ones could not be ruled out.",
-    "why": "Direct detections of forming planets are still rare, so a statistical limit on how often they occur helps test planet-formation theory. The authors note that the survey is much less sensitive to fainter accreting planets, so the occurrence of those remains poorly constrained."
-   },
-   "abstract": "Accreting protoplanets embedded in protoplanetary disks provide a direct view of ongoing planet formation. Yet confirmed examples remain rare, and their occurrence rate is poorly constrained. Here we present a systematic VLT/MUSE H$\\alpha$ search for accreting protoplanets in 60 protoplanetary disks, the largest survey of this kind to date. Over 85% of the targets show resolved millimeter-continuum substructures. Using a uniform reduction and sensitivity-estimation framework, we recover all previously reported companions in the usable field of view, identify a new H$\\alpha$ companion candidate around HD 34282, and derive $5\\sigma$ H$\\alpha$ line-luminosity limits for all targets. We use three known H$\\alpha$-emitting protoplanets, PDS 70 b, PDS 70 c, and WISPIT 2b, as empirical benchmarks for interpreting these limits. Twenty observations are sensitive to planets no fainter in H$\\alpha$ than WISPIT 2b throughout projected separations of 40-100 au. No such planet is detected in this sensitivity-selected subsample, yielding a one-sided 95% upper limit of 14% on the fraction of disks hosting at least one such planet. By contrast, only six and two observations reach the H$\\alpha$ luminosities of PDS 70 b and c, respectively, throughout the same interval, leaving the occurrence of these fainter accreting planets poorly constrained. For a fiducial PDS 70 c-like planet, our H$\\alpha$ limits also imply typical planet-to-star accretion-rate ratio upper limits of $\\lesssim 0.01$, assuming negligible local extinction and the adopted H$\\alpha$--accretion relations. These results provide a statistical benchmark for the occurrence and growth of H$\\alpha$-bright giant planets, while highlighting the limited sensitivity to fainter accretors.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00893",
-   "title": "Study of D-region Ionospheric Response to Solar Ionization Using Electron Continuity-Based Modeling and Very Low Frequency Signal Propagation Analysis",
-   "url": "https://arxiv.org/abs/2612.00893",
-   "authors": [
-    "Sayak Chakraborty"
-   ],
-   "label": "arXiv:2612.00893v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Ionosphere: the upper atmosphere, partly ionized by sunlight; the D-region is its lowest part (roughly 60 to 90 km).\n- Solar flare: a sudden burst of X-rays and extreme ultraviolet light from the Sun that ionizes the D-region within minutes.\n- Electron density: how many free electrons are present per unit volume; it controls how radio waves are reflected.\n- Electron continuity equation: a bookkeeping equation that balances how electrons are created, lost, and moved.\n- VLF (very low frequency, about 3 to 30 kHz): long-wave radio signals that bounce between the ground and the D-region, so their strength reveals changes there.\n- Solar zenith angle: how high the Sun sits in the sky; it sets how much radiation reaches a given place.\n- Solar cycle: the roughly 11-year rise and fall of solar activity; the text covers Cycle 24 (2008 to 2019).\n- Wait's parameters and LWPC: standard descriptors of the VLF waveguide and a standard propagation model used to compute the signal.",
-    "difficulty": "research-level",
-    "one_liner": "A thesis that models electron density in Earth's lower ionosphere (the D-region) during solar flares and quiet periods using the electron continuity equation, and links the results to simulated very low frequency (VLF) radio signal propagation, including comparisons with observations over India.",
-    "plain": "This work studies the thin layer of charged particles high in the atmosphere, about 60 to 80 km up, that reflects long-wave radio signals. It uses a physics-based computer model to simulate how that layer responds when intense X-rays from solar flares and ordinary sunlight add ionization, and then checks whether the simulated radio signals match real recordings. The author reports that the model agrees with observations for several flare events and with quiet-time signals across several stations in India.",
-    "why": "Changes in this lower layer affect how radio signals travel and how space weather from the Sun reaches the ground, so a model that reproduces observed signals without tuning to them could be useful for monitoring. The text does not give a broader claim about its impact, and the exoplanet label on the field does not match the content, which is entirely about Earth's atmosphere."
-   },
-   "abstract": "This thesis presents a comprehensive investigation of the Earth's lower ionosphere (D-region) using a physics-based numerical modeling framework. The Electron Continuity Equation (ECE) is solved to simulate electron density (Ne) variations during solar flares, primarily driven by solar X-ray radiation. The effects of solar zenith angle are incorporated to examine the spatio-temporal evolution of Ne across different latitudes and seasons. A key contribution is the characterization of the D-region electron density response time delay (dt), defined as the time lag between peak solar X-ray flux and the corresponding peak in Ne. Annual variations reveal the influence of solar zenith angle and slant radiation effects. Statistical analysis of 455 solar flares shows a weak and dispersed inverse relationship between dt and peak X-ray flux. Altitude-dependent analysis across 60-80 km reveals a non-monotonic variation in dt, with a transition near 74-75 km. The model is further extended to incorporate solar EUV radiation under quiet conditions during Solar Cycle 24 (2008-2019). The resulting electron density profiles exhibit a dual-peak structure during solar maximum, consistent with the Gnevyshev gap, and are validated against the IRI model. An integrated autonomous framework couples the ECE-based model with log-linear extraction of Wait's parameters and the LWPC propagation model to simulate sub-ionospheric VLF signal amplitudes without observational tuning. The simulations show strong agreement with observations for multiple solar flare events and propagation paths. Finally, the framework is applied to quiet-time multi-station VLF observations over India, reproducing diurnal, seasonal, and geographical variations. This work establishes a physics-based approach linking solar forcing, D-region dynamics, and VLF propagation.",
    "source": "arxiv"
   }
  ]

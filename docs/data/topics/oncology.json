@@ -1,7 +1,33 @@
 {
  "slug": "oncology",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.29.26371692",
+   "title": "Prognostic performance of Stratipath Breast: A re-analysis with time to distant recurrence as endpoint",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371692v1",
+   "authors": [
+    "Sharma, A.",
+    "Wang, Y.",
+    "Boissin, C.",
+    "Robertson, S.",
+    "Hartman, J.",
+    "Rantalainen, M."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.29.26371692 v1",
+   "primary_category": "oncology",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Risk stratification of oestrogen receptor positive (ER+)/human epidermal growth factor receptor 2 negative (HER2-) breast cancer patients is central in clinical decision-making relating to adjuvant chemotherapy.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Risk stratification of oestrogen receptor positive (ER+)/human epidermal growth factor receptor 2 negative (HER2-) breast cancer patients is central in clinical decision-making relating to adjuvant chemotherapy. To determine the prognostic performance of the artificial intelligence (AI)-based medical device Stratipath Breast with respect to time to distant recurrence, a re-analysis of a previously described retrospective population-representative study was performed. Time to distant recurrence is a critical endpoint related with breast cancer mortality risk. A total of 2719 breast cancer patients with haematoxylin and eosin stained whole slide images analysed with Stratipath Breast analyses that were included in a multi-site Swedish populationrepresentative validation study, were re-analysed with respect to a different endpoint; distant recurrence-free interval (DRFI), and updated time-to-event data. Survival analyses using the Kaplan- Meier estimator as well as multivariable analyses using the Cox Proportional Hazards model were performed. The Stratipath Breast risk category (high risk vs. low risk) was associated with DRFI in multivariable analysis in the population of all patients (hazard ratio (HR)=2.22, 95% confidence interval (CI)=1.44-3.42, p<0.001), in the ER+/HER2- subgroup (HR=2.10, 95% CI=1.34-3.30, p=0.001), in the LN0/ER+/HER2- subgroup (HR=2.88, 95% CI=1.43-5.79, p=0.003), and in the ER+/HER2-/NHG2 subgroup (HR=2.18, 95% CI=1.27-3.75, p=0.005). This re-analysis of the retrospective validation study of Stratipath Breast confirmed significant independent prognostic value of the Stratipath risk categories with respect to DRFI in both the full population representative cohort and the clinically relevant subgroups considered.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.27.26371343",
    "title": "Prognostic validation of the AI-based Stratipath Breast medical device in a North American case series",
@@ -19,12 +45,12 @@
    "primary_category": "oncology",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Gene expression assays guide adjuvant chemotherapy decisions in oestrogen receptor positive HER2-negative (ER+/HER2-) early breast cancer but are costly and not available to all eligible patients.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Gene expression assays guide adjuvant chemotherapy decisions in oestrogen receptor positive HER2-negative (ER+/HER2-) early breast cancer but are costly and not available to all eligible patients.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Gene expression assays guide adjuvant chemotherapy decisions in oestrogen receptor positive HER2-negative (ER+/HER2-) early breast cancer but are costly and not available to all eligible patients. Stratipath Breast (Stratipath AB, Stockholm, Sweden) is a CE-IVDR marked medical device for AI-based risk stratification from routine hematoxylin and eosin (H&E)-stained histopathology whole slide images (WSIs). In this retrospective study we evaluate the prognostic performance of Stratipath Breast in a US-based breast cancer case series. This retrospective study included 362 patients with ER+/HER2- breast cancer diagnosed at Ohio State University Wexner Medical Center, all tested with Oncotype DX. One H&E whole slide image (WSI) per patient was analysed with Stratipath Breast. The primary endpoint was breast cancer recurrence-free interval (BCRFI): time from diagnosis to locoregional invasive recurrence or distant recurrence. Stratipath Breast risk category (high vs low) and Oncotype DX (RS >25 vs 0-25) were evaluated with the Kaplan Meier estimator and Cox proportional hazards regression adjusted for age, tumour size, lymph node status and histological grade. During a median follow-up of 8.4 years, 58 patients had a recurrence. 154 patients (43%) were classified as Stratipath Breast high risk. BCRFI differed between the risk categories (log-rank p=0.0080). The recurrence free probability at 10 years was 68.7% (95% CI 57.4-77.6) for patients classified as Stratipath Breast high risk and 85.3% (95% CI 77.8-90.4) in the low risk category. The adjusted hazard ratio for Stratipath Breast high risk was 2.25 (95% CI 1.20-4.23, p=0.011) compared to the low risk category. For Oncotype DX it was 1.54 (95% CI 0.78-3.05, p=0.213). In this US case series of ER+/HER2- early breast cancer, Stratipath Breast risk category was associated with recurrence independently of routine clinicopathological factors.",
    "source": "medrxiv"
@@ -1240,53 +1266,6 @@
     "why": "Timing the switch is an open practical question, and the paper reports that a simulation-based prediction could work with only a few early measurements and outperformed waiting for scans to show progression. The real-patient results are more modest: the model distinguished patients who progressed early from those who progressed later, but predicting the low point itself was weak. This is a research-stage modelling study, not a validated clinical tool."
    },
    "abstract": "Therapeutic resistance remains a major source of treatment failure and disease progression in cancer. Evolutionary models can help identify new vulnerabilities created as therapy changes the size and composition of a tumor. Extinction therapy seeks to exploit these vulnerabilities by applying a second treatment after an effective first treatment has reduced the cancer population to a vulnerable state, typically near its nadir. The timing of this second strike critical, but we do not know how best to assay tumor growth to determine when this second strike should occur. Using genetically explicit evolutionary simulations, Approximate Bayesian computation (ABC) for prediction, and analysis of longitudinal data from prostate cancer patients, we examined whether early treatment response can forecast nadir timing and inform treatment switching. From the simulation data, we showed that our ABC prediction can inform when to switch with relatively few assays of tumor cell population size taken early during the course of treatment; this approach outperformed standard practice of performing intermittent scans and switching treatments after observing progression/recurrence. However, the accuracy of the ABC prediction was affected by noise, suggesting that multiple independent measures should be used if possible. Using data from PSA from subjects in MAINSAIL and VENICE prostate cancer clinical trials, we were able to distinguish between patients that would go on to experience early progression from those for whom progression would be more delayed, although prediction of the nadir was weak. This likely reflects the variability among individuals in the trials and the inexact nature of the PSA test. That said, we were successful at predicting whether a subject was likely to progress in the near term. Together these results suggest that early, well timed surveillance of tumors--ideally with multiple assay modalities--can inform when to switch therapeutic agents as part of extinction therapy.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.30.26369337",
-   "title": "Machine-learning inference of alternative lengthening of telomeres (ALT) from tumor sequencing defines the pan-cancer ALT landscape",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369337v1",
-   "authors": [
-    "Sahay, H.",
-    "Koyyalagunta, D.",
-    "Rex, M.",
-    "Zhang, Y.",
-    "Ezekwenna, O.",
-    "Chhabria, S.",
-    "Morales, L.",
-    "Darmofal, M.",
-    "Heredia, J. B.",
-    "Selenica, P.",
-    "Akella, P.",
-    "Rana, S.",
-    "Kundra, R.",
-    "Brannon, A. R.",
-    "Agaram, N.",
-    "Movva, S.",
-    "Tap, W.",
-    "Tabar, V.",
-    "Jee, J.",
-    "Schultz, N.",
-    "Mandelker, D.",
-    "Reis-Filho, J. S.",
-    "Weigelt, B.",
-    "Carrot-Zhang, J.",
-    "Sfeir, A.",
-    "Morris, Q.",
-    "Diplas, B."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.30.26369337 v1",
-   "primary_category": "oncology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Telomeres: protective caps at the ends of chromosomes that shorten as cells divide.\n- Telomerase: the usual enzyme that maintains telomeres; most cancers use it.\n- ALT: a telomerase-independent route that lengthens telomeres through DNA recombination; found in roughly 10-15% of cancers, per the abstract.\n- C-circle assay: a lab test that detects the circular DNA fragments characteristic of ALT; used here as the training reference.\n- ATRX/DAXX: genes whose loss is commonly used as a stand-in marker for ALT, which the paper argues is unreliable.\n- Off-target reads: DNA fragments captured by a sequencing panel that were not aimed at the genes of interest; the authors use these as the model's input.\n- Machine-learning classifier: a model trained on labeled examples to predict a category for new samples.",
-    "difficulty": "research-level",
-    "one_liner": "A machine-learning classifier trained on C-circle assay results and applied to off-target reads from the MSK-IMPACT clinical sequencing panel maps ALT (alternative lengthening of telomeres) across 78,709 tumors in 81 cancer types, and relates ALT to ATRX/DAXX status, RB1 loss, genomic instability, metastasis and outcome.",
-    "plain": "Some cancer cells keep their chromosome ends (telomeres) from wearing down by using a backup copying method called ALT, rather than the enzyme telomerase. Doctors currently have no routine, reliable test for this, so the authors built a computer model that spots ALT from genetic data already collected by a standard tumor sequencing panel. Applied to tens of thousands of tumors, they report that ALT prevalence differs widely between cancer types and that the common genetic markers ATRX and DAXX often miss ALT.",
-    "why": "If validated, this could let routine tumor sequencing flag which patients might respond to ALT-targeted treatments, without a separate assay. The text does not report how well the classifier performs on independent samples or whether it has been tested clinically, so the practical value remains to be shown."
-   },
-   "abstract": "Alternative lengthening of telomeres (ALT) sustains replicative immortality in 10-15% of cancers, yet clinical detection remains limited by the lack of scalable assays and unreliable ATRX/DAXX genetic surrogates. We developed a machine learning classifier using off-target reads from the FDA-authorized MSK-IMPACT sequencing panel, trained against C-circle measurements, and mapped ALT across 78,709 tumors representing 81 cancer types. Predicted ALT prevalence varied by more than 40-fold across lineages, revealing previously unrecognized ALT-positive subsets in cancers traditionally considered ALT-negative. ATRX/DAXX genotype misclassified ALT in both directions, while ATRX helicase-domain missense variants emerged as an ALT-permissive class beyond truncation mutations. ALT was associated with RB1 loss, genomic instability, and lineage-specific patterns of metastasis and clinical outcome. This pan-cancer atlas establishes a scalable approach to identify ALT in routine tumor sequencing, enabling patient stratification for ALT-targeted therapies while providing a resource to study the genetic determinants and biology of this telomere maintenance mechanism.",
    "source": "medrxiv"
   }
  ]

@@ -1,7 +1,49 @@
 {
  "slug": "math-physics",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50151",
+   "title": "Wall-crossing in $\\mathcal{N}=2$ gauge theories and coproducts on shifted loop quantum group",
+   "url": "https://arxiv.org/abs/2612.50151",
+   "authors": [
+    "Yegor Zenkevich"
+   ],
+   "label": "arXiv:2612.50151v1",
+   "primary_category": "hep-th",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We describe a family of coproducts on shifted loop quantum group $U_v^b(L\\mathfrak{sl}_2)$ which includes coproducts of both Drinfeld and Drinfeld-Jimbo type.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We describe a family of coproducts on shifted loop quantum group $U_v^b(L\\mathfrak{sl}_2)$ which includes coproducts of both Drinfeld and Drinfeld-Jimbo type. The coproducts are naturally parametrised by a moduli space partitioned into chambers by codimension one walls associated to Drinfeld twist transformations. This structure gives a universal in $N_c$ and $N_f$ description of wall-crossing in $4d$ $\\mathcal{N}=2$ $SU(N_c)$ gauge theories with $N_f \\leq 2N_c$ fundamental hypermultiplets at weak coupling. We also prove the trace formula for Schur indices of these theories.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49761",
+   "title": "Ruijsenaars-Schneider model and defects in 5d $\\mathcal{N}=1^*$ theory",
+   "url": "https://arxiv.org/abs/2612.49761",
+   "authors": [
+    "Norton Lee"
+   ],
+   "label": "arXiv:2612.49761v1",
+   "primary_category": "hep-th",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We study codimension-two Grukov-Witten type monodromy defects in 5d $\\mathcal{N}=1^*$ supersymmetric gauge theory compactified on a circle.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study codimension-two Grukov-Witten type monodromy defects in 5d $\\mathcal{N}=1^*$ supersymmetric gauge theory compactified on a circle. Mathematically, the vacuum expectation value (vev) of the monodromy defect is the generating function of the equivariant Chern polynomial integrals over the moduli space of instantons on the orbifold space $\\mathbb{C}_1\\times \\mathbb{C}_2/(\\mathbb{Z}/p\\mathbb{Z})$, a.k.a affine Laumon space. We show that the vev of the regular monodromy defect in 5d $\\mathcal{N}=1^*$ supersymmetric gauge theory is the eigenfunction of the elliptic Ruijsenaars-Schneider model in the Nekrasov-Shatashvili limit.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50467",
    "title": "Local geometric structures in Leibniz gauge theories",
@@ -13,12 +55,12 @@
    "primary_category": "math-ph",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "In this paper, we introduce a generalization of local gauge-theoretic structures associated to Leibniz gauge theories, in which the gauge field takes a value in a Leibniz algebra.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In this paper, we introduce a generalization of local gauge-theoretic structures associated to Leibniz gauge theories, in which the gauge field takes a value in a Leibniz algebra.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In this paper, we introduce a generalization of local gauge-theoretic structures associated to Leibniz gauge theories, in which the gauge field takes a value in a Leibniz algebra. We use the datum of an embedding tensor and its local integrated object in the theory of Lie group-rack triples to formulate the local geometric structures in Leibniz gauge theories. We formulate a Leibniz version of a local Maurer-Cartan form and a Maurer-Cartan equation. We construct a local gauge transformation determined by a local Lie rack valued function. Moreover, we construct the Leibniz analog of a local parallel transport as a prefunctor between two local Lie rackoids.",
    "source": "arxiv"
@@ -34,12 +76,12 @@
    "primary_category": "hep-th",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "In Yang-Mills-Higgs theory a vacuum only selects which subalgebra of one fixed Lie algebra remains unbroken, so two vacua with all gauge bosons massless carry the same algebra.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In Yang-Mills-Higgs theory a vacuum only selects which subalgebra of one fixed Lie algebra remains unbroken, so two vacua with all gauge bosons massless carry the same algebra.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In Yang-Mills-Higgs theory a vacuum only selects which subalgebra of one fixed Lie algebra remains unbroken, so two vacua with all gauge bosons massless carry the same algebra. We show that this rigidity is not a law of gauge theory: a curved Yang-Mills-Higgs theory of three gauge fields and six real scalars can have a vacuum with Maxwell fields and another one with an SU(2) Yang-Mills triplet, near each of which it is exactly a textbook theory. In between, the gauge bosons acquire mass and their self-coupling rises from zero to its Yang-Mills value across an energy-minimizing domain wall.",
    "source": "arxiv"
@@ -884,49 +926,6 @@
     "why": "The result confirms a physical expectation about finite correlation length that was stated in the physics literature (Diehl, 1986), giving it rigorous footing. It builds on Fröhlich and Pfister's 1980s work on this same model; the text does not claim wider applications."
    },
    "abstract": "Consider the ferromagnetic Ising model on the semi-infinite lattice $\\mathbb{Z}^{d-1}\\times\\mathbb{Z}_{\\ge0}$ in dimensions $d\\ge3$, with coupling constant $J$ between neighbouring spins in the boundary layer and coupling constant $K$ on all other edges. In the 1980s, Fr\\\"ohlich and Pfister studied various aspects of this model in a series of two papers [Comm. Math. Phys., (1987a) (1987b)]. In this work, we prove the sharpness of the surface phase transition and show that truncated correlations decay exponentially for all $J,K>0$, away from the bulk critical line $K=K_c(d)$ and the surface transition curve $J=J_c(K)$, where $K_c(d)$ denotes the critical coupling constant for the Ising model on $\\mathbb Z^d$, and $J_c(K)$ is the critical surface coupling constant for fixed $K$. This confirms the physical expectation that the correlation length is finite throughout the off-critical phases [Diehl, Phase Transitions and Critical Phenomena, (1986)]. We also prove that $K\\mapsto J_c(K)$ is locally bi-Lipschitz on $(0,K_c(d))$ and that $J_c(K)=K_c(d-1)-K^3+O(K^4)$ as $K\\downarrow 0$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00271",
-   "title": "The single-trace BPS cohomology in 4d and 3d",
-   "url": "https://arxiv.org/abs/2612.00271",
-   "authors": [
-    "Connor Behan",
-    "Davide Gaiotto"
-   ],
-   "label": "arXiv:2612.00271v1",
-   "primary_category": "hep-th",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Gauge theory: a quantum field theory whose particles interact through symmetry-based forces, as in the Standard Model.\n- Supersymmetry (N=1, N=2): an extra symmetry relating particles of different spin; the number indicates how many such symmetry generators there are.\n- BPS states: special states whose energy is fixed by their charges, so they stay put as couplings change; they act as a protected census.\n- Single-trace operators: gauge-invariant combinations of fields built from a single closed loop of matrix indices.\n- Large N and tree level: a limit with many colors and no quantum loop corrections, where the counting simplifies.\n- Holography / B-model: a correspondence that relates a field theory to a string theory on a related geometry; the B-model is one specific version of the string side.\n- Superpotential and Chern-Simons couplings: terms in the theory's action that the authors match to deformations of the string background.",
-    "difficulty": "research-level",
-    "one_liner": "The paper uses ideas from twisted holography to organize and simplify counting BPS states (protected, minimal-energy operators) in several 4d N=1 and 3d N=2 supersymmetric gauge theories, matching them to closed strings in a B-model.",
-    "plain": "The paper looks at a family of quantum field theories that have extra symmetry, and asks which of their basic building blocks sit at the lowest possible energy, where they are protected from change. Counting these states is usually a long calculation, so the authors use a geometric correspondence to organize it. At large numbers of particles and at the simplest level of approximation, they report that the counts match the string-theory description of the same systems.",
-    "why": "The approach offers a shortcut for a counting problem that is otherwise laborious, and the text says the results agree with known supergravity spectra for three specific theories (Leigh-Strassler, conifold and ABJM). Its wider significance beyond these checks is not established in the text."
-   },
-   "abstract": "We apply ideas from twisted holography to organize and simplify the calculation of spaces of BPS states in several 4d ${\\cal N}=1$ and 3d ${\\cal N}=2$ gauge theories. At large $N$ and tree level, single-trace BPS operators match B-model closed strings, and superpotential and Chern-Simons couplings match deformations of the B-model background. Our results agree with the supergravity BPS spectra of the Leigh-Strassler, conifold and ABJM theories.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01398",
-   "title": "Anomaly cancellation and the existence of gauge-invariant Weyl measures on the lattice",
-   "url": "https://arxiv.org/abs/2612.01398",
-   "authors": [
-    "Xing-Bo Yuan"
-   ],
-   "label": "arXiv:2612.01398v1",
-   "primary_category": "hep-lat",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Weyl fermion: a particle with a definite handedness (chirality), the basic building block of the Standard Model's matter.\n- Gauge theory: a theory of forces (such as electromagnetism) built on a symmetry group; here a compact connected gauge group.\n- Lattice: discretising spacetime onto a grid so calculations can be done numerically; a torus is a grid with periodic edges.\n- Anomaly: a quantum inconsistency that appears when a symmetry is applied to chiral particles; if it does not cancel, the theory is inconsistent.\n- Cubic and mixed anomalies: the anomaly conditions involving three gauge charges, including mixed terms across the whole Lie algebra.\n- Witten's SU(2) anomaly: a global anomaly of SU(2) gauge theories with an odd number of Weyl doublets.\n- Overlap fermions, Wilson parameter, kernel mass: specific lattice formulations of fermions; here they are fixed at value one.\n- Integration measure: the rule that weights field configurations in the path integral.\n- Locality and integrability: the measure must depend only on nearby field values and be well-defined when summed over configurations.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that, on rectangular lattice four-tori with Wilson and kernel mass set to one, a smooth, local, gauge-invariant integration measure for overlap Weyl fermions exists exactly when the cubic anomaly (including mixed terms) and Witten's SU(2) anomaly on the long-root SU(2) of each simple factor cancel, extending Craig's construction to all such spectra.",
-    "plain": "Physicists want to put \"chiral\" particles, which have a built-in handedness, onto a computer lattice, a grid-based stand-in for spacetime, without breaking the gauge symmetry that governs their forces. The key missing ingredient is a rule for weighting the possible field configurations, called a measure. This paper finds exactly when such a rule can be built on a lattice torus: it can be built precisely when the relevant anomalies (quantum inconsistencies in the symmetry) cancel, and the authors construct it explicitly.",
-    "why": "It gives a precise, checkable condition for when lattice chiral gauge theories can be defined, and it covers the Standard Model and a single 16 of Spin(10) directly. The text does not say how this bears on physical predictions, and the lattice result is restricted to specific lattices, so its broader reach is unclear from this text alone."
-   },
-   "abstract": "Overlap Weyl fermions define chiral gauge theories on the lattice once a smooth, local and gauge-invariant integration measure is found. L\\\"uscher constructed such a measure for anomaly-free abelian theories, under an additional odd-charge multiplicity assumption in sectors with magnetic flux. We show that, for every compact connected gauge group, on rectangular lattice four-tori at Wilson parameter and kernel mass one and for sufficiently smooth gauge fields, such a measure exists if and only if two anomalies cancel: the cubic anomaly on the whole Lie algebra, including its mixed terms, and Witten's $\\mathrm{SU}(2)$ anomaly on the long-root $\\mathrm{SU}(2)$ of every simple factor. The proof constructs the current explicitly, and its key steps do not depend on the representation: ordered colour traces control locality, and a reduction of five-dimensional histories to long-root subgroups controls integrability. Every spectrum that is anomaly-free in the continuum thus admits the lattice measure, but the converse fails: lattice tori do not detect the mixed gauge-gravitational anomaly and, when the torsion of the fundamental group is not cyclic, certain further global anomalies; for example, a trifundamental Weyl fermion admits a lattice measure on every lattice torus but is anomalous on other spacetimes. The result extends Craig's recent construction to every spectrum satisfying the two anomaly-cancellation conditions. In particular, it treats the Standard Model directly and establishes the existence of a local measure for a single $\\mathbf{16}$ of $\\mathrm{Spin}(10)$.",
    "source": "arxiv"
   }
  ]

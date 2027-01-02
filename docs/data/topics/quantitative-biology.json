@@ -1,7 +1,51 @@
 {
  "slug": "quantitative-biology",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49439",
+   "title": "Modeling behaviorally mediated biological control of potentially toxic invasive pests",
+   "url": "https://arxiv.org/abs/2612.49439",
+   "authors": [
+    "Daniel Str\\\"{o}mbom",
+    "Jacqueline Brochu",
+    "Leah Rudolph"
+   ],
+   "label": "arXiv:2612.49439v1",
+   "primary_category": "q-bio.PE",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "The emergence of predator responses to novel or potentially toxic prey is a challenge in understanding and managing biological invasions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The emergence of predator responses to novel or potentially toxic prey is a challenge in understanding and managing biological invasions. Native predators often fail to exploit an invader upon first contact, and classical predator-prey models provide little insight into how such feeding behaviors originate or spread. Behavioral processes, including individual learning, social transmission, and avoidance of toxic prey, may therefore play an important role in determining whether effective biological control can arise. The spotted lanternfly (Lycorma delicatula) provides a recent representative example. Although management efforts in newly invaded regions have relied heavily on non-biological controls, a growing number of native predators have been observed attacking lanternflies, and recent theoretical work shows that social learning in birds can, under certain conditions, produce a collective feeding response capable of suppressing the pest. Predator species, however, differ widely in sociality and sensitivity to prey toxicity, and it remains unclear how these factors interact to shape the likelihood, speed, and extent of control. Here we develop a general behavioral framework encompassing all combinations of predator sociality and toxicity sensitivity. The models describe how predators adopt a novel prey type through spontaneous innovation, direct experience, and social observation, and each admits explicit solutions. We identify conditions under which different predator types may generate collective control, quantify their relative rates of behavioral adoption, and characterize how toxicity and information transmission determine long-term outcomes. Although motivated by the lanternfly system, the framework applies broadly to invasive prey whose consumption must be learned or socially transmitted, and may reduce risks associated with traditional biocontrol programs.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50854",
+   "title": "How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans",
+   "url": "https://arxiv.org/abs/2612.50854",
+   "authors": [
+    "Frank E. Bobe III"
+   ],
+   "label": "arXiv:2612.50854v1",
+   "primary_category": "q-bio.NC",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "The roundworm C.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The roundworm C. elegans has 302 neurons and a published wiring map. We ask how much inborn behavior a simulated worm gets from that map. We wired a 302-neuron network from the adult connectome, put it in a two-dimensional body on a simulated plate, and scored it on 20 inborn abilities against marks that we set ourselves. In this model the wiring alone gives almost none of the behavior: the worm gets almost nowhere and meets 1 or 2 of the 15 marks we tested. With 42 connections that we added by hand, which we call lines and which supply 79 to 95% of the drive to the five command cell types, 15 abilities meet their marks on at least 17 of 20 fresh random seeds. The measures averaged over the seeds meet 17 marks. A single seed meets 15 to 17, and 6 seeds meet all 17. These scores belong to a fixed mix of eight closely related parameter sets: one of them, the weakest, did clearly worse alone. The lines do much of this by themselves. With every mapped connection between neurons set to zero, 10 of the 17 abilities still pass on at least four of five seeds, among them most answers to a single stimulus. Four of the ten need no net forward movement. What this worm loses is forward crawling, and with it its speed, proper back-ups, turns and reaching food by smell. Those take the wiring and the lines together. Even with both, the worm crawls about twice as fast as a real one, and signals do not spread through the model as they do in recordings of real worm brains. That agreement is lost as soon as the map is run as a network of our simple neurons, before any line is added. We report a worm that behaves on a simulated plate, not a faithful brain, and make no claim about wiring in general.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50318",
    "title": "Transposons-endowed chromosome-naive initiation networks delineate transcriptomic identity signatures of development, aging, and aging-associated disorders across 21 human brain regions",
@@ -13,12 +57,12 @@
    "primary_category": "q-bio.BM",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Gene expression markers of adult brain regions were examined for region to region identity among 1122 HAP constituents.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Gene expression markers of adult brain regions were examined for region to region identity among 1122 HAP constituents.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Gene expression markers of adult brain regions were examined for region to region identity among 1122 HAP constituents. During the human embryo developmental sequence from 1 cell embryo through multilineage-marker-expressing cells, embryonic stem cells and neural stem cells, 72%, 90% and 95% of HAP constituents, respectively, were retained in the next embryonic development state. Transcriptomic identity profiles of hNSC and hESC shared 99% of HAP constituents. In an atlas of hNSC non-coding regulatory elements linked to down-stream target-genes, 85.2% expressed HAP constituents were identified, compared with 58.1% linked genes overall. Cerebral cortex-expressed HAP constituents showed high identity overlaps with individual six cortical lobes (95% identity in the cortex-referenced comparison), while overall identity patterns appear arranged in descending neuroanatomy-aligned order toward the caudal brain regions. Telencephalic nuclei occupied intermediate positions in this alignment with claustrum aligned more closely to cortical regions. These observations revealed a structured continuous anterior-posterior neuroaxis of HAP constituents molecular identity consisting of 2 brain hubs (cortical and brainstem) linked via the bridge of telencephalic nuclei. Cortical and claustral HAP constituents manifest age-stratified pattern of down-regulated gene signatures with the peak identity at ages 60-69 years. Gene expression signatures defined by experimental LTR.HERV perturbations recapitulate expression downregulation during the aging of human brain and blood vessels, reaching 55% resemblance in the oldest age groups. These findings identify regional alteration patterns of PPI networks, constituents of which were implicated in a multitude of aging-associated human diseases. A combination of candidate therapeutic modalities is nominated for human health span extension interventions.",
    "source": "arxiv"
@@ -38,12 +82,12 @@
    "primary_category": "q-bio.PE",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Phytoplankton and zooplankton are essential to marine ecosystems, regulating primary productivity and carbon cycling.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Phytoplankton and zooplankton are essential to marine ecosystems, regulating primary productivity and carbon cycling.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Phytoplankton and zooplankton are essential to marine ecosystems, regulating primary productivity and carbon cycling. Climate-driven temperature changes affect their growth, mortality, and interactions, highlighting the need for temperature-dependent mathematical models to understand plankton dynamics and ecosystem sustainability. In this study, we developed a three-compartment model coupling surface water temperature with phytoplankton and zooplankton populations. The model incorporates a smooth bump function for phytoplankton growth, an exponential function for temperature-induced zooplankton mortality, and a biological carbon pump cooling feedback linking plankton abundance to surface temperature. Mathematical analysis addresses positivity, boundedness, and permanence of solutions, along with the existence and stability of feasible equilibria. The system exhibits Hopf bifurcation with respect to the zooplankton ingestion half-saturation constant and transcritical bifurcation with respect to zooplankton assimilation efficiency. Numerical simulations illustrate temperature-dependent variations in phytoplankton growth and zooplankton mortality. Time series and phase portraits show that higher half-saturation constants induce stable coexistence. Two-parameter bifurcation diagrams reveal that strong grazing, anthropogenic warming, and higher thermal sensitivity of zooplankton mortality destabilize coexistence, whereas enhanced biothermal cooling promotes stability. Furthermore, thermal thresholds for the coexistence equilibrium and fold bifurcation conditions are investigated, offering insights into potential hysteresis under climate change. Overall, this study highlights the role of reciprocal thermal-plankton interactions in ecosystem stability, resilience, and regime shifts under global warming.",
    "source": "arxiv"
@@ -944,59 +988,6 @@
     "why": "It is a early test of whether language models could steer or reprogram other AI models by editing their internals without gradient training, which could matter for controllable biological models. The paper's own results show the edits did not beat a simple baseline, so its practical value is currently unproven."
    },
    "abstract": "Weight-space programming asks a large language model (LLM) to change a network by writing its weights, with no gradients or training. Unlike traditional weight updates through optimizers and stochastic gradient descent, weight-space programming provides the potential to make directed edits to neural network weights that achieve targeted objectives such as improved performance or steerable generation. Biological domains such as transcriptomics are prime examples of where controllable generation can benefit model behavior and performance, controlling class predictions or improving performance by editing weight dependence on certain inputs. In this work, we conduct an initial study of the ability of the LLM GPT-6 Astra to perform weight-space edits on transcriptomic foundation models, specifically Cell2Sentence (C2S). Natural killer (NK), B and dendritic cells were held out of the fine-tuning of a small 14M C2S model, whose base model had seen their expression but never their names, and in this model GPT-6 Astra was able to change 256 to 768 weights, which raised recall on those unseen labels from 0 before the edit to a median over 3 sessions of 0.787 for NK cells (range 0.043 to 0.931), 0.336 for B cells (0.076 to 0.393) and 0.495 for dendritic cells (0.248 to 0.581). A marker gene list written by the same LLM, with no model at all, recovers more of these cells than the edits do: set to give the label to as many other cells as each edit did, its median recall is 0.967 for NK, 0.927 for B and 0.866 for dendritic. These results represent an initial demonstration of zero-shot behavior induced in biological foundation models through weight-space editing, and raise an interesting direction of language-guided weight-space editing for targeted behaviors, while showing that in these tests the edits did not exceed a simple marker-list baseline.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00120",
-   "title": "What's in a contact? Limited contact time reshapes epidemics on networks",
-   "url": "https://arxiv.org/abs/2612.00120",
-   "authors": [
-    "Akshara Aravinda",
-    "Ari S. Freedman",
-    "Ulrik Hvid",
-    "Kim Sneppen",
-    "Bjarke Frost Nielsen"
-   ],
-   "label": "arXiv:2612.00120v1",
-   "primary_category": "q-bio.PE",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Contact network: a map where people are points and links are contacts between them.\n- Degree: the number of contacts a person has.\n- Scale-free network: a network where a few people have very many contacts and most have few.\n- Epidemic threshold: the level of transmissibility below which an outbreak dies out instead of spreading widely.\n- Edge-based framework: a modelling method that tracks the links (contacts) between people rather than the people themselves.\n- Degree-time relation (τ_k): how total contact time with a person grows as their number of contacts grows.\n- Transmission tree: the record of who infected whom during an outbreak.\n- Epidemic curve: the graph of new cases over time.",
-    "difficulty": "research-level",
-    "one_liner": "Using contact-time data, the authors show that for social (scale-free) contact networks total contact time does not scale with the number of contacts, so an epidemic threshold survives, whereas sexual networks stay threshold-free, with a degree-time relation governing degree bias, transmission trees and epidemic curves.",
-    "plain": "Standard models of how diseases spread through networks of people assume that the total time spent with a person grows in step with how many people they know. This paper checks that assumption against social and sexual contact data and finds it holds for sexual contacts but is strongly violated for social contacts. The authors then show that this difference changes the outcome: social contact networks still have a tipping point for spread, while sexual networks do not.",
-    "why": "The classic result that epidemics on scale-free networks have no threshold is a well-known idea in network epidemiology, so showing it can fail under realistic contact-time limits matters for how outbreak risk is modelled. The text does not say how far these findings extend beyond the datasets examined, so the wider implications are uncertain."
-   },
-   "abstract": "Models of epidemics on networks generally assume total contact time scales with degree. Examining social and sexual contact data, we find this holds for sexual networks but is strongly violated for social contact. Using an edge-based framework, we show that (scale-free) social contact networks retain an epidemic threshold - contradicting the classic result that thresholds vanish - while sexual networks remain threshold-free. The degree-time relation $\\tau_k$ emerges as the central object governing degree bias, transmission tree topology and epidemic curve shape.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.41630",
-   "title": "Vortex-Like Patterns in Coupled-Oscillator Networks and Neuronal Networks",
-   "url": "https://arxiv.org/abs/2611.41630",
-   "authors": [
-    "Ram\\'{o}n Nartallo-Kaluarachchi",
-    "David Beers",
-    "Elvira G. Guzm\\'{a}n",
-    "Gustavo Deco",
-    "Morten L. Kringelbach",
-    "Renaud Lambiotte",
-    "Alain Goriely",
-    "Mason A. Porter"
-   ],
-   "label": "arXiv:2611.41630v1",
-   "primary_category": "q-bio.NC",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Coupled phase oscillators: units whose timing (phase) influences their neighbors; used as simple models of neural rhythms.\n- XY model: a standard physics model of such oscillators on a lattice; Monte Carlo simulation means estimating behavior by random sampling of configurations.\n- Vortex (in this context): a point around which phases rotate, like water swirling around a drain; vorticity measures how much such rotation there is.\n- Discrete Hodge theory: a mathematical framework that decomposes flows on networks into rotating (curl-like), gradient, and harmonic parts, extending ideas from calculus to graphs.\n- Hodge Laplacian: a matrix operator whose eigenmodes (characteristic patterns) are used here to describe the dynamics and measure complexity.\n- Structural vs. functional brain data: structural networks show physical connections; functional data show activity over time, here compared between task and rest.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces \"Hodge vorticity,\" a vortex measure based on discrete Hodge theory that works on general undirected networks, and applies it to XY-model simulations, structural brain networks, and task versus resting-state functional neuroimaging data.",
-    "plain": "Researchers studying the brain often look for swirling, vortex-like patterns in activity, but existing methods assume the brain is a regular grid of squares. This paper offers a way to measure swirling activity on any network of connected regions, not just a grid. The authors report that activity recorded during tasks shows higher vorticity than resting-state activity, and that task-driven swirling dynamics are more complex.",
-    "why": "Brain activity is usually modeled as a network rather than a grid, so a vortex measure that works directly on networks could make these analyses more faithful to the brain's structure. The task-versus-rest finding is suggestive, but the text alone does not show how robust it is or how it relates to cognition."
-   },
-   "abstract": "The dynamics of brain networks include complex and coordinated spatiotemporal patterns, and it is thus common to model brain dynamics using coupled phase oscillators on networks. They provide an important lens to study vortex-like dynamics in the human brain. Approaches to identify vortices in neuronal dynamics have relied on a geometric picture of the brain, and they have approximated the cortex as a regular grid of plaquettes (i.e., the small regions of a regular lattice), rather than as a network of interconnected regions. The reason for this is that traditional approaches to identify vortices rely on a regular organization of plaquettes. In this paper, we introduce a framework that is based on discrete Hodge theory to identify and quantify the amount of vortex-like dynamics on networks with general undirected topologies. We evaluate our approach, in which we calculate a generalized notion of vorticity that we call \\emph{Hodge vorticity}, using Monte-Carlo (MC) simulations of the XY model on a two-dimensional square lattice, MC simulations on structural brain networks of different sizes, and comparisons of} our results with a traditional vortex-identification approach. We then apply our vortex-identification approach to human functional neuroimaging data and provide evidence that task-activated dynamics have higher vorticities than the resting state. Finally, we expand the neuroimaging data in eigenmodes of a normalized Hodge Laplacian, and we use them to calculate a measure of the complexity of the dynamics. We thereby illustrate that task-activated vortex-like neuronal dynamics are more complex than resting-state neuronal dynamics.",
    "source": "arxiv"
   }
  ]

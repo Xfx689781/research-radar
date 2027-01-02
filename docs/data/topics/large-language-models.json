@@ -1,7 +1,54 @@
 {
  "slug": "large-language-models",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49844",
+   "title": "Emergent Abstract Word Order Preferences in Language Models and Humans",
+   "url": "https://arxiv.org/abs/2612.49844",
+   "authors": [
+    "Zachary Nicholas Houghton",
+    "Kenji Sagae",
+    "Emily Morgan"
+   ],
+   "label": "arXiv:2612.49844v1",
+   "primary_category": "cs.CL",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "The rise in usage of large language models has brought with it many questions regarding how human-like their abilities are.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The rise in usage of large language models has brought with it many questions regarding how human-like their abilities are. One question is to what extent they're actually learning anything aside from surface-level probabilities of their training data. In the present study we examine their abilities to learn abstract ordering preferences of binomials in English (e.g., cats and dogs vs. dogs and cats). In Experiment 1, we extract the ordering preferences of 20 language models across five families on 444 binomials that are unattested in Dolma, the Pile, and BabyLM, and demonstrate that most of the models' ordering preferences for novel binomials are driven by abstract preferences, though the preferences rest almost entirely on two of the ten constraints. In Experiment 2, we compare these preferences to human judgments for the same items and demonstrate that while language models show systematic preferences, they are quite different from humans at the level of individual constraints. Finally, in Experiment 3, we track these preferences across training for seven models that publish intermediate checkpoints.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50090",
+   "title": "Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation",
+   "url": "https://arxiv.org/abs/2612.50090",
+   "authors": [
+    "Chengliang Liu",
+    "Liang-Bo Ning",
+    "Wenqi Fan",
+    "Qing Li"
+   ],
+   "label": "arXiv:2612.50090v1",
+   "primary_category": "cs.CL",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Retrieval-Augmented Generation (RAG) enables reasoning language models to answer knowledge-intensive queries, but it also introduces an inference-cost attack surface in which a single injected passage induces excessively long chains of thought.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Retrieval-Augmented Generation (RAG) enables reasoning language models to answer knowledge-intensive queries, but it also introduces an inference-cost attack surface in which a single injected passage induces excessively long chains of thought. Existing stealthy cost attacks optimize passages by decoding full responses during reward evaluation, coupling training time directly to output length. We investigate whether signals of extended reasoning can instead be read from prefill activations before decoding begins. From length-matched factual-contradiction and deliberative-style contrasts on an open-weight proxy model, we extract two nearly orthogonal Conflict-Induced Hesitation (CIH) directions. Positive steering along these directions expands response length on held-out reasoning queries, and their prefill projections correlate with clean-relative output-length shifts across five unseen frontier target models without length supervision. Our attack method, Hesitation-Aware RAG Poisoning (HARP), uses this prefill signal as a surrogate reward, accelerating reward scoring by 106.6x and full reinforcement learning by 5.69x while matching a decoded-reward baseline in cost amplification and answer accuracy. Our defense, CIH-Shield, applies the same frozen directions with benign-calibrated thresholds to screen retrieved contexts in 95 ms and isolate flagged passages. It reduces excess output cost by 23%-46% under overt cost and answer-poisoning attacks, and by 5.6%-10.4% under covert RL attacks.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50431",
    "title": "TARJMAN: An Algerian Dialect to Modern Standard Arabic Translation Corpus and Models",
@@ -17,12 +64,12 @@
    "primary_category": "cs.CL",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Algerian Arabic (Darija) is widely spoken but has few parallel resources linking it to Modern Standard Arabic (MSA), which limits machine translation and access to formal content for its speakers.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Algerian Arabic (Darija) is widely spoken but has few parallel resources linking it to Modern Standard Arabic (MSA), which limits machine translation and access to formal content for its speakers.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Algerian Arabic (Darija) is widely spoken but has few parallel resources linking it to Modern Standard Arabic (MSA), which limits machine translation and access to formal content for its speakers. We present TARJMAN, a parallel corpus of 35,287 Darija-MSA sentence pairs (206,670 Darija and 214,617 MSA whitespace tokens, with short sentences of about six tokens on average). The pairs come from a crowdsourcing platform, public online text, existing academic resources, and translations produced by the authors; about 90% of them are human-translated. Because Darija is often written in Arabizi, we transliterate it into Arabic script and normalize the text, and we examine the effect of two normalization steps on a 5,000-pair subset. We fine-tune four models for Darija-to-MSA translation on an 80/10/10 split: AraT5, Adab, Qwen2-7B-Instruct, and Llama-3.2-3B-Instruct. AraT5 obtains the highest scores on the test set (BLEU 18.07, ChrF 40.31, ChrF++ 37.95), and Adab is very close (BLEU 17.81, ChrF 40.18, ChrF++ 37.94), while the two general-purpose LLMs score much lower (BLEU 3.35 and 4.37). The corpus is publicly released under the CC BY-NC 4.0 license at https://huggingface.co/datasets/TarjmanTeam/Tarjman_corpus.",
    "source": "arxiv"
@@ -44,12 +91,12 @@
    "primary_category": "cs.CL",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Which parts of reasoning in large language models (LLMs) depend on the question they are asked?",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Which parts of reasoning in large language models (LLMs) depend on the question they are asked?",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Which parts of reasoning in large language models (LLMs) depend on the question they are asked? This process involves both drawing inferences from a text and turning them into an answer. Using rule-application tasks, we apply causal interventions to the hidden states of four open-weight LLMs to trace where the question takes effect. Editing a single rule or case flips one inference while holding any other inference and the question fixed, whereas varying the question controls when it appears, which inference matters, and whether it asks for \\emph{yes} or \\emph{no}. We find that LLMs draw inferences from the premises before seeing the question, and keep them distinct from the answer in most settings even when the question comes first. When an upfront question makes another inference irrelevant, LLMs still encode whether that unrequested rule holds. Instead, the question governs downstream use. Inverting the question reverses the effect of the same premise intervention, and switching the target shifts causal control to the requested inference even when two inferences support the same answer. Downstream interventions further point to selecting an inference before turning it into an answer. In these tasks, the question determines which inference is used and how it becomes an answer without being required to draw it.",
    "source": "arxiv"
@@ -1191,52 +1238,6 @@
     "why": "The authors report that the fine-tuned small model did best on most subtasks, and that a few-shot large model lagged behind, which suggests that task-specific training can still matter more than model size for specialized text. The text is a competition system report, so its results apply to this shared task and are not a general verdict on large language models."
    },
    "abstract": "Detecting harmful content in social media is crucial for maintaining safe online spaces but remains challenging due to the nuanced nature of abusive language. This paper describes our submission to the GermEval 2026 Shared Task on Harmful Content Detection in Social Media, addressing all four subtasks. We explore and compare three approaches: classical machine learning classifiers, the modern transformer-based model ModernGBERT-134M, and a large language model approach using Qwen2.5-14B in a few-shot prompting setup. Additionally, we evaluate an ensemble utilizing a majority vote of all three methods. Our results show that the fine-tuned ModernGBERT appears to consistently perform better than the other standalone approaches, achieving the highest macro f1 scores in C2A ($0.8436$), DBO ($0.5975$) and DEF ($0.7467$). While the few-shot large language model (LLM) approach lags behind, the majority vote ensemble successfully improves robustness on the most challenging subtask, Violence Detection, reaching an f1 score of $0.3831$. Our findings highlight the continued competitiveness of domain-specific fine-tuned transformers over broader few-shot LLMs for highly specialized German text classification.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01982",
-   "title": "Evaluating Sparse, Dense, and Hybrid Retrieval-Augmented Generation for Sinhala Question Answering",
-   "url": "https://arxiv.org/abs/2612.01982",
-   "authors": [
-    "Aneegha Thithiesha Mahabaduge",
-    "Nisansa de Silva"
-   ],
-   "label": "arXiv:2612.01982v1",
-   "primary_category": "cs.CL",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Question answering: a system reads a question and produces an answer.\n- Retrieval-augmented generation (RAG): before answering, the system searches a collection of texts and gives the best matches to a language model.\n- Sparse retrieval (BM25): ranks documents by matching the exact words in the question.\n- Dense retrieval (BGE-M3): converts text into numerical vectors so that passages with similar meaning can be found even with different wording.\n- Hybrid retrieval: combines the two kinds of search.\n- Oracle condition: the system is given the known correct passage, showing the best case if retrieval were perfect.\n- Paired bootstrap test: a statistical method for judging whether one system's score advantage is likely real rather than chance.\n- Lexical metrics: scores that count overlapping words between a system's answer and a reference answer; the paper says these can miss answer quality in Sinhala.",
-    "difficulty": "intermediate",
-    "one_liner": "A controlled comparison of sparse (BM25), dense (BGE-M3), and hybrid retrieval for retrieval-augmented question answering in Sinhala, across three datasets and three language models, with paired bootstrap significance testing and human evaluation of answers.",
-    "plain": "Language models often answer questions better when they first look up relevant passages from a document collection, a method called retrieval-augmented generation. This paper asks whether that works well for Sinhala, a language with far fewer digital resources than English. The authors tested three ways of finding passages across three Sinhala question-answering datasets and found that combining search methods generally worked best.",
-    "why": "Most retrieval-augmented systems are developed and tested on English, so results for lower-resource languages like Sinhala are useful for checking whether the same design choices carry over. The paper also reports that retrieval mistakes remain a major limit, which matters for anyone building question-answering tools for such languages; the text does not indicate broader impact beyond these experiments."
-   },
-   "abstract": "Retrieval-Augmented Generation (RAG) can improve question answering by providing language models with relevant external context, but its effectiveness for Sinhala remains underexplored. This study evaluates sparse, dense, and hybrid retrieval strategies for Sinhala question answering across three datasets: SQAD, SiQuAD, and SinhalaMMLU. We compare BM25, dense retrieval using BGE-M3, and hybrid retrieval, alongside no-retrieval and oracle conditions where applicable, and evaluate downstream generation using three language models. On SQAD and SiQuAD, BGE-M3 substantially outperformed BM25, while hybrid retrieval achieved the strongest overall retrieval performance. Hybrid retrieval also generally achieved the best non-oracle generation performance across all three datasets. Paired bootstrap analysis found that 87 of 126 generation-level comparisons were statistically significant, with hybrid retrieval outperforming the no-retrieval baseline in all 27 comparisons. Oracle retrieval significantly outperformed hybrid retrieval in 16 of 18 comparisons where available, indicating that retrieval errors remain an important limitation. Human evaluation further highlighted the limitations of automatic lexical metrics for Sinhala answers. These findings demonstrate the importance of retrieval quality for Sinhala RAG.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00801",
-   "title": "Tree-Constrained Adaptive Coverage Search for Knowledge Extraction Attacks against Retrieval-Augmented Generation",
-   "url": "https://arxiv.org/abs/2612.00801",
-   "authors": [
-    "Wenyun Li",
-    "Guiping Cao",
-    "Xiangyuan Lan",
-    "Zheng Zhang"
-   ],
-   "label": "arXiv:2612.00801v1",
-   "primary_category": "cs.CL",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Retrieval-augmented generation (RAG): an AI model fetches passages from an external document store before writing an answer.\n- Knowledge extraction attack: repeatedly querying a system to reconstruct the documents it holds, without seeing them directly.\n- Black-box: the attacker sees only inputs and outputs, not the model's internals.\n- Chunk Recovery Rate: the share of the private document pieces (chunks) that the attack successfully recovers.\n- Shadow response: a comparison answer generated without retrieval, used to spot where the target's answer reveals retrieved content.\n- Query budget: the limited number of questions an attacker can send.\n- Long-tail knowledge: rare or less common content that is hard to reach by generic questions.",
-    "difficulty": "intermediate",
-    "one_liner": "TCACS is a black-box attack that uses a topic tree and feedback-driven frontier search to extract more corpus chunks from retrieval-augmented generation (RAG) systems under a limited query budget, and the paper also tests how well defenses at different RAG stages hold up.",
-    "plain": "Many AI chatbots look up documents in a private database before they answer. This paper studies how someone could abuse that lookup step by asking many carefully chosen questions and piecing together the private text that comes back. The authors propose a method that explores a general topic tree, checks which branches seem to touch the hidden data, and focuses effort on promising areas, and they report it recovers more content than prior approaches across three datasets and three commercial systems.",
-    "why": "The work points to a practical privacy risk: leakage can build up gradually through ordinary-looking questions, and the authors report that defenses at different stages did not easily stop it. It matters for anyone deploying RAG systems on sensitive documents, though the text does not show how it would fare against all real-world safeguards."
-   },
-   "abstract": "Retrieval-augmented generation (RAG) enhances the reliability of large language models by grounding their outputs in external knowledge bases. However, the same retrieval interface can be exploited by knowledge extraction attacks (KEAs) to systematically recover sensitive corpus content. Existing KEAs often assume prior knowledge of corpus topics and lack an effective mechanism for balancing broad exploration with focused exploitation, leaving long-tail knowledge poorly covered under limited query budgets. To address these limitations, we propose Tree-Constrained Adaptive Coverage Search (TCACS), a black-box extraction framework that probes a dataset-agnostic taxonomy and uses semantic discrepancies between target and retrieval-free shadow responses to identify corpus-relevant branches. TCACS then performs feedback-aware frontier search, combining structural priors with novelty--redundancy signals to prioritize promising regions and progressively refine saturated nodes. Experiments across three datasets and three commercial RAG backbones show that TCACS achieves the best or tied-best results in 24 of 27 settings, improving the Chunk Recovery Rate by up to 12.07% over the strongest baseline. Its resilience to defenses at different RAG stages further exposes the difficulty of preventing cumulative leakage through natural interactions, highlighting practical privacy risks in deployed RAG systems.",
    "source": "arxiv"
   }
  ]

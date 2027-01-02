@@ -1,7 +1,53 @@
 {
  "slug": "cosmology",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50140",
+   "title": "Photometric Selection and the Color Dependence of the Cosmic Quasar Dipole",
+   "url": "https://arxiv.org/abs/2612.50140",
+   "authors": [
+    "Ananya Mukherjee",
+    "Sayantan Bhattacharya"
+   ],
+   "label": "arXiv:2612.50140v1",
+   "primary_category": "astro-ph.CO",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Quasar counts from CatWISE2020 show a dipole roughly twice as large as expected from Solar System motion relative to the cosmic microwave background, and this dipole changes with infrared color, $W1-W2$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Quasar counts from CatWISE2020 show a dipole roughly twice as large as expected from Solar System motion relative to the cosmic microwave background, and this dipole changes with infrared color, $W1-W2$. On 132,349 shared DESI quasars, the CatWISE2020 (C) minus Legacy Surveys (L) red-fraction dipole ($W1-W2 \\geq 1.10$) differs by $+3.86 \\pm 0.69$ percentage points ($\\mathrm{pp}$) along the color-trend axis, with $+2.00 \\pm 0.44\\,\\mathrm{pp}$ along the Galactic anticenter after excluding DESI quasar matches from shared infrared candidates. The dipole predicted from DESI quasar photometric offsets lies $45^\\circ \\pm 15^\\circ$ from the observed excess but projects to $+0.96 \\pm 0.21\\,\\mathrm{pp}$ along it, close to the measured $0.95 \\pm 0.27\\%$. Directly reselecting the optically matched infrared sample across $14{,}461\\,\\mathrm{deg}^2$, however, gives a $\\mathrm{C}-\\mathrm{L}$ projection along the excess of only $+0.07 \\pm 0.14\\,\\mathrm{pp}$ ($+1.69 \\pm 0.34\\%$ versus $+1.62 \\pm 0.38\\%$; $+0.82 \\pm 0.46\\%$ and $+0.64 \\pm 0.49\\%$ with foreground and depth templates). Making $W1$ fainter by $10\\,\\mathrm{mmag}$ raises infrared counts by $1.28 \\pm 0.02\\%$ but lowers DESI quasar counts by $0.40 \\pm 0.04\\%$, so spectroscopic calibrations can give the wrong sign. Switching WISE reductions alters color dipoles without removing the baseline excess, motivating independent calibration with deeper space-based infrared surveys.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49812",
+   "title": "Self-Similar Particle Dynamics in Dark Matter Microhalos: From Prompt Cusps to NFW-like Profiles",
+   "url": "https://arxiv.org/abs/2612.49812",
+   "authors": [
+    "Abineet Parichha",
+    "Stephane Colombi",
+    "Shohei Saga",
+    "Atsushi Taruya"
+   ],
+   "label": "arXiv:2612.49812v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We use three-dimensional \\(N\\)-body simulations to study the monolithic growth of cold dark matter microhalos.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We use three-dimensional \\(N\\)-body simulations to study the monolithic growth of cold dark matter microhalos. The simulated halos form prompt cusps $\\rho \\propto r^{-\\alpha_{\\rho}}$ with \\( \\alpha_{\\rho} \\in [1.44, 1.61]\\) before major mergers, consistent with the characteristic \\(-1.5\\) slope found in previous work. The pseudo-phase-space density exhibits two approximate power-law regimes, \\(\\rho/\\sigma^3\\propto r^{-2.25}\\) in the interior and \\(\\rho/\\sigma^3\\propto r^{-1.875}\\) farther out. The measured velocity anisotropy, \\(\\beta_V \\equiv 1-\\sigma_t^2/(2\\sigma_r^2)\\), is weak in the cusp (\\(0\\lesssim\\beta_V\\lesssim0.2\\)), indicating substantial isotropization with a small residual radial bias, and rises to \\(0.6\\lesssim\\beta_V\\lesssim1\\) in the outer halo, where infall is predominantly radial. After collapse and relaxation, particle trajectories approach self-similar behaviour, with nearly constant apoapsis radii \\(r_{\\rm a}\\) and orbital frequencies \\(\\nu\\) over time. In the cusp region, these quantities scale with the initial Lagrangian distance \\(q\\) as \\(r_{\\rm a}\\propto q^2\\) and \\(\\nu\\propto q^{-3/2}\\). We reconstruct the halo density profiles by combining these orbital scalings with an ellipsoidal model of the Lagrangian mass distribution and mass deposition kernels that weight each orbit by the fraction of time it spends inside a given radius. The shell-confined (\\(\\beta_V\\to-\\infty\\)) and purely radial (\\(\\beta_V\\to1\\)) limits yield inner density slopes of \\(-1.5\\) and \\(-2\\), respectively. The measured profiles typically lie between these limits. A Keplerian kernel that accounts for the incomplete velocity isotropization via finite periapses improves the agreement. Beyond the cusp, the logarithmic slope of \\(r_{\\rm a}(q)\\) varies with \\(q\\), yielding Navarro--Frenk--White-like outer density profiles in the reconstructions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50622",
    "title": "Reconstructing the Unseen Cosmic Web for Precision Gravitational-Wave Cosmology",
@@ -14,12 +60,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We introduce \"cosmic-web sirens,\" a new class of standard sirens that take redshifts from the three-dimensional cosmic web.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We introduce \"cosmic-web sirens,\" a new class of standard sirens that take redshifts from the three-dimensional cosmic web.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We introduce \"cosmic-web sirens,\" a new class of standard sirens that take redshifts from the three-dimensional cosmic web. Standard dark-siren analyses model uncataloged galaxies as a uniform background, losing this structure. We recover it by Wiener filtering the observed galaxies. With 302 GWTC-6.0 dark sirens and GLADE+, DES-Y6, and DESI DR1, we measure $H_0$ to 14%, 11% tighter than the LVK dark-siren baseline and 6% tighter than uniform completion of these catalogs. Paired with Stage-IV galaxy surveys, post-O5 GW detectors can reach below 2% on $H_0$, enough to arbitrate the Hubble tension.",
    "source": "arxiv"
@@ -37,12 +83,12 @@
    "primary_category": "astro-ph.CO",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We present a non-parametric test of the cosmic distance duality relation (DDR) by using artificial neural network (ANN) reconstructions of luminosity distance from type Ia supernovae (SNe Ia) with the Dark Energy Survey (DES) Dovekie, gamma-ray bursts (GRBs) with 15 years of the Fermi-GBM compilatio…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present a non-parametric test of the cosmic distance duality relation (DDR) by using artificial neural network (ANN) reconstructions of luminosity distance from type Ia supernovae (SNe Ia) with the Dark Energy Survey (DES) Dovekie, gamma-ray bursts (GRBs) with 15 years of the Fermi-GBM compilatio…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present a non-parametric test of the cosmic distance duality relation (DDR) by using artificial neural network (ANN) reconstructions of luminosity distance from type Ia supernovae (SNe Ia) with the Dark Energy Survey (DES) Dovekie, gamma-ray bursts (GRBs) with 15 years of the Fermi-GBM compilation at high-redshift up to $z \\sim 8$ and angular diameter distances from baryon acoustic oscillation (BAO) samples with the Sloan Digital Sky Survey (SDSS) and the Dark Energy Spectroscopy Instrument (DESI) DR2 measurements. We use the loss combines a chi-square term based on the observational covariance Kullback--Leibler (KL) divergence to obtain mean reconstructions and pointwise predicted uncertainty bands in both distance sectors. We find significant DDR deviation within $3\\sigma$ over the redshift range at $1.3\\lesssim z\\lesssim 2.5$ with DES+Fermi+DESI; whereas no significant DDR deviation within $3\\sigma$ over the redshift range with DES+Fermi+SDSS. These features motivate a careful treatment of reconstruction uncertainty and sparse angular diameter distance data when applying neural networks to model-independent DDR tests.",
    "source": "arxiv"
@@ -1055,53 +1101,6 @@
     "why": "Getting the right fibers onto the right targets directly limits how much galaxy and quasar data the survey collects, which in turn affects its measurements of dark energy. The text states the algorithm is meant to be survey-independent, but it does not say how it compares with other tools or what it might be used for beyond DESI."
    },
    "abstract": "We present fiberassign, the fiber-to-target assignment algorithm developed for the Dark Energy Spectroscopic Instrument (DESI). fiberassign is designed to quickly, efficiently and deterministically assign a focal plane of fibers to a subset of all potentially observable targets. fiberassign reliably handles an evolving focal plane model to generate reproducible fiber assignments for given survey and observation parameters. In this work we detail the fiberassign algorithm, which is designed to be survey-independent, and outline its use by the DESI collaboration during Run 1a. We analyze the results of this survey's fiber assignment over the course of this survey to demonstrate the effectiveness and completeness of the fiberassign algorithm, specifically in regards to the DESI science case.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02032",
-   "title": "Studies on clustering of dynamical dark energy",
-   "url": "https://arxiv.org/abs/2612.02032",
-   "authors": [
-    "Yunliang Ren",
-    "Hoernisa Iminniyaz",
-    "Xiaofeng Yang",
-    "Xuwei Zhang",
-    "Jianfeng Meng"
-   ],
-   "label": "arXiv:2612.02032v1",
-   "primary_category": "astro-ph.CO",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "A cosmology study testing whether dynamical dark energy (with a CPL equation of state and PPF perturbation framework) clusters, using priors on the rest-frame sound speed and a range of CMB, lensing, supernova, BAO and growth data.",
-    "plain": "Dark energy is the unknown cause of the universe's accelerating expansion, and recent DESI measurements hint that it may change over time. This paper asks whether dark energy also clumps under gravity, a property set by its \"sound speed,\" and tests this against several combined datasets. The authors find the clustering properties are only weakly constrained, with no clear sound speed and no strong sign that dark energy clumps.",
-    "why": "If dark energy clustered noticeably, it would change how cosmologists interpret galaxy surveys and the growth of cosmic structure, so the question matters for the dark energy picture. The text reports that the gain over standard ΛCDM comes mainly from letting the equation of state evolve, not from the sound speed, so the result is a limit on the current data rather than a discovery.</why>\n<parameter name=\"background\">- Dark energy: the unknown component driving cosmic acceleration; standard ΛCDM treats it as a constant.\n- Equation of state w: the ratio of dark energy's pressure to its energy density; the CPL form lets it vary as w0 + wa(1−a).\n- Sound speed c_s²: sets how dark energy's density fluctuations spread; a low value means it can clump, a high value means it stays smooth.\n- PPF (parameterized post-Friedmann): an approximate way to compute dark energy perturbations in cosmological codes.\n- Data sets: Planck and ACT CMB measurements, CMB lensing, supernova compilations (PantheonPlus, DES-Dovekie), DESI baryon acoustic oscillations (galaxy-clustering ruler), and cosmic chronometers (ages of galaxies from their expansion).\n- Bayesian model comparison: judging which model the data favour, accounting for extra parameters.</background>\n<parameter name=\"difficulty\">research-level"
-   },
-   "abstract": "Recent results from the Dark Energy Spectroscopic Instrument (DESI) suggest that the dark energy equation of state may evolve, motivating a test of its clustering properties. We use the Chevallier--Polarski--Linder (CPL) parametrization and the parameterized post-Friedmann (PPF) framework for dark energy perturbations, exploring the rest-frame sound speed with uniform priors on $c_s^2$ and $\\log_{10}c_s^2$ and considering the limiting case $c_s^2=0$. The main data combination includes Planck primary cosmic microwave background (CMB) data, the joint CMB lensing likelihood from the Atacama Cosmology Telescope (ACT) DR6 and Planck PR4, PantheonPlus supernovae, DESI DR2 baryon acoustic oscillation (BAO) data, and Weyl potential measurements. Alternative combinations include DES-Dovekie supernovae and a late-time combination with cosmic chronometer (CC) data. For the full data combination, the uniform $c_s^2$ prior gives an almost featureless posterior, while the logarithmic prior yields a broad non-Gaussian distribution with greater weight at larger $c_s^2$, although small values remain allowed. Model comparison indicates that the improvement over the standard $\\Lambda$ cold dark matter ($\\Lambda$CDM) model arises mainly from allowing the CPL equation of state to evolve, whereas introducing the sound speed as an additional free parameter provides no consistent advantage over smooth $w_0w_a$CDM. Overall, current observations leave the clustering properties of dynamical dark energy only weakly constrained, with no clear determination of a characteristic sound speed and no statistically compelling indication of substantial dark energy clustering.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02366",
-   "title": "Charged-lepton asymmetries reshape neutrino flavor evolution in the early Universe",
-   "url": "https://arxiv.org/abs/2612.02366",
-   "authors": [
-    "Julien Froustey",
-    "Cyril Pitrou"
-   ],
-   "label": "arXiv:2612.02366v1",
-   "primary_category": "hep-ph",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Lepton asymmetry: an excess of particles over antiparticles for a lepton type (electron, muon, tau, or their neutrinos), possibly much larger than the matter excess in the universe.\n- Neutrino oscillation: neutrinos change between three flavors (electron, muon, tau) as they travel; in dense early-universe plasma this is modified by a \"mean-field\" effect, an average push from the surrounding particles.\n- Big-bang nucleosynthesis (BBN): the formation of light elements like helium and deuterium in the first few minutes; its predictions depend on neutrino content.\n- Cosmic microwave background (CMB): the leftover radiation from about 380,000 years after the Big Bang, used to measure cosmic conditions.\n- MeV era: the period, around a second after the Big Bang, when neutrinos were still coupled to the plasma and it was hot enough for these effects to matter.\n- Multi-momentum treatment: tracking neutrinos across a range of energies rather than using one representative energy.",
-    "difficulty": "research-level",
-    "one_liner": "The paper argues that charged-lepton asymmetries, previously neglected, give a mean-field contribution to neutrino oscillations that substantially changes how flavor-dependent neutrino asymmetries evolve before big-bang nucleosynthesis, and it introduces a multi-momentum treatment of this epoch.",
-    "plain": "In the first seconds after the Big Bang, the early universe contained more of some kinds of leptons (particles like electrons and neutrinos) than of their antiparticles, and neutrinos swap between types as they oscillate. This paper says that earlier studies left out a small imbalance in the charged leptons, and that this imbalance changes how the neutrino imbalances get redistributed. The authors build a more detailed model that tracks neutrinos at many different energies and report that the resulting evolution is noticeably different.",
-    "why": "These early lepton imbalances affect predicted light-element abundances and cosmic microwave background patterns, so getting their evolution right matters for turning those measurements into constraints on physics. The text does not quantify how large the effect is on observables, so its practical impact remains to be checked against the full paper."
-   },
-   "abstract": "Primordial lepton asymmetries, possibly orders of magnitude larger than the baryon asymmetry, are key properties of particle physics in the early Universe. However, connecting them to cosmological observables, such as light-element abundances or cosmic microwave background anisotropies, requires an accurate treatment of their redistribution by neutrino oscillations prior to big-bang nucleosynthesis. We show that this evolution is dramatically altered when one includes the effect of charged-lepton asymmetries, which were prematurely neglected in previous studies. Indeed, even if small, they have a mean-field contribution to neutrino oscillations that strongly delays and eventually alters flavor conversions in the MeV era. We introduce a consistent, multi-momentum treatment of lepton asymmetries throughout this epoch, obtaining new preferred directions in the parameter space of flavor-dependent asymmetries.",
    "source": "arxiv"
   }
  ]

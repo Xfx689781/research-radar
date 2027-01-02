@@ -1,7 +1,57 @@
 {
  "slug": "materials-science",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49177",
+   "title": "Low-rank tensor decomposition of the electron-phonon vertex in the Wannier representation",
+   "url": "https://arxiv.org/abs/2612.49177",
+   "authors": [
+    "Davide Patricelli",
+    "Samuel Recker",
+    "Cesare Franchini"
+   ],
+   "label": "arXiv:2612.49177v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "First-principles calculations of electron-phonon interactions rely on interpolating the electron-phonon vertex from coarse to fine momentum grids in the Wannier representation, a step whose memory and cost limit the calculation of transport, superconductivity and polarons.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "First-principles calculations of electron-phonon interactions rely on interpolating the electron-phonon vertex from coarse to fine momentum grids in the Wannier representation, a step whose memory and cost limit the calculation of transport, superconductivity and polarons. In this representation the vertex has an intrinsic low-rank structure, rooted in the localization of the Wannier functions and of the deformation potential, which allows it to be compressed and its interpolation to be accelerated. Existing schemes based on the singular value decomposition (SVD) exploit this structure separately for each triplet of orbitals and atomic displacement, treating the tensor as a collection of independent matrices. Here we introduce a tensor representation in real space, based on the Tucker decomposition, in which a single pair of lattice-vector bases is shared by all orbitals and displacements and the coupling is carried by a small core tensor. The factorization is deterministic, has an exactly known reconstruction error, and replaces the vertex in standard interpolation workflows without further changes. For silicon, lead and magnesium diboride, at fixed reconstruction error it requires 2-7 times less memory and, for momenta evaluated on demand, interpolates 1.6-3.6 times faster than the SVD, with comparable accuracy for the superconducting properties and a lower one for the hole mobility of silicon; at equal cost, it is equally or more accurate for all the observables considered. In a diagrammatic Monte Carlo calculation of the electron polaron in LiF, at fixed reconstruction error the Tucker representation increases the on-demand sampling rate by a factor of 3.3 over the SVD and uses a quarter of the memory for the short-range factors, and both reproduce the polaron energy of the uncompressed vertex within 1%.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50732",
+   "title": "Anisotropic high and low-frequency Raman polar response in group IV Metal Monochalcogenide Germanium Selenide",
+   "url": "https://arxiv.org/abs/2612.50732",
+   "authors": [
+    "Jenaina Ribeiro-Soares",
+    "Diego S. Santos",
+    "Leandro M. Malard",
+    "Bernardo. R. A. Neves",
+    "Dattatray J. Late",
+    "Ado Jorio",
+    "Raphael Longuinhos"
+   ],
+   "label": "arXiv:2612.50732v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Germanium selenide (GeSe) is a low-symmetry layered semiconductor whose anisotropic optical and vibrational properties are governed by its puckered orthorhombic crystal structure.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Germanium selenide (GeSe) is a low-symmetry layered semiconductor whose anisotropic optical and vibrational properties are governed by its puckered orthorhombic crystal structure. Here we investigate the anisotropic Raman response of bulk GeSe by using polarization-dependent Raman spectroscopy for both high- and low-frequency vibrational modes (< 100 cm$^{-1}$), theoretical modelling, and first-principles computational simulations. Our results show that the calculated wavenumbers for the non-degenerate $A_{g}$ and $B_{3g}$ Raman-active modes are in good agreement with the experimentally obtained data, allowing the assignment of all Raman-active modes accessible in the backscattering geometry. We demonstrate that the low-frequency interlayer shear modes exhibit polarization-dependent behavior and provide direct signatures of the anisotropic interlayer coupling in GeSe. Furthermore, the intensity angular dependences agree with the semiclassical modelling based on the Raman tensors with imaginary components for the $A_{g}$ modes, revealing the important role of absorption and anisotropy effects in the anisotropic optical response of this material under 633 nm excitation. The present results establish a comprehensive Raman fingerprint for bulk GeSe and provide a practical framework for future investigations of strain, structural perturbations, dimensionality-dependent phenomena, and interlayer interactions in orthorhombic layered semiconductors.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49634",
    "title": "Strong anharmonic effects of four-phonon scattering on thermal conductivity of 3R-MoS2",
@@ -15,12 +65,12 @@
    "primary_category": "cond-mat.mes-hall",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "3R-MoS2 has attracted considerable attention as a promising layered semiconductor for electronic and optoelectronic applications.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "3R-MoS2 has attracted considerable attention as a promising layered semiconductor for electronic and optoelectronic applications.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "3R-MoS2 has attracted considerable attention as a promising layered semiconductor for electronic and optoelectronic applications. However, the influence of four-phonon scattering on its thermal conductivity remains unclear. In this letter, we use first-principles calculations to investigate lattice thermal transport in bulk 3R-MoS2. With both three- and four-phonon scattering included, the in-plane and cross-plane thermal conductivities at 300 K are 52.18 and 1.79 W m-1 K-1, respectively. In the three-phonon calculation, phonons below about 2 THz account for 86.7% of the cross-plane thermal conductivity but only 37.5% of the in-plane thermal conductivity. Four-phonon scattering reduces their contribution by more than 95% in both directions. The ratio of in-plane to cross-plane thermal conductivity thus increases from 11.95 for three-phonon scattering alone to 29.21. Our work may help to elucidate the thermal transport mechanism in 3R-MoS2.",
    "source": "arxiv"
@@ -40,12 +90,12 @@
    "primary_category": "cond-mat.mtrl-sci",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Autonomous laboratories must determine the crystal structure of new materials from characterization data.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Autonomous laboratories must determine the crystal structure of new materials from characterization data.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Autonomous laboratories must determine the crystal structure of new materials from characterization data. We introduce CharacterizationBench, which pairs crystal structures with eight types of simulated measurements spanning diffraction, microscopy and spectroscopy, and we fine-tune 14 language and vision-language models, from 270 million to 14 billion parameters, to generate complete structures. Across 528 fine-tuning runs, we establish that knowing the space group raises the fraction of correctly predicted structures by a median of 17 percentage points, more than five times the gain from any measurement, among which X-ray diffraction and electron microscopy help most. Larger models reconstruct structures more accurately, and measurements given as images or as text perform alike. These results identify which measurements most constrain structure generation and set baselines for autonomous structure determination.",
    "source": "arxiv"
@@ -1041,61 +1091,6 @@
     "why": "Materials that can shift laser light into the deep ultraviolet are scarce and hard to make, so a stable candidate with good predicted properties is worth noting. The results are only calculated, though, and the paper itself says the compound is predicted, not synthesized, so practical value remains unproven."
    },
    "abstract": "We combine evolutionary crystal structure prediction with first-principles calculations to determine the ground-state structure of the equiatomic Li-P-N-O-F composition and identify LiPNOF, a mixed-anion compound that is predicted to be dynamically and thermodynamically stable and to exhibit promising NLO properties. LiPNOF crystallizes in the noncentrosymmetric monoclinic space group Cc (No. 9) and forms a three-dimensional framework of PN$_2$OF and LiO$_2$FN tetrahedra that share anions and alternate throughout the structure. HSE06 calculations yield an indirect band gap of 7.0 eV and a nearly equal direct gap, corresponding to a band-gap-derived cutoff wavelength of approximately 177 nm. The largest second-harmonic generation coefficient, $|d_{33}|$ = 1.61-1.66 pm V$^{-1}$, is about three times the value obtained for KDP within the same computational scheme, and the maximum birefringence reaches $\\Delta n$ = 0.105 at 1064 nm. The calculated refractive-index dispersion further indicates that phase matching is possible at a fundamental wavelength of 378.9 nm, corresponding to second-harmonic generation at 189.5 nm in the DUV region. Relative to a broad NLO dataset, LiPNOF lies on the three-dimensional Pareto front of cutoff edge, birefringence, and SHG coefficient --- three mutually competing figures of merit, so that no compound in the dataset is simultaneously better in all of them, and data-driven models predict it to be synthesizable. These results indicate that phosphorus-centered P-N-O-F units may serve as building blocks for Be-free non-$\\pi$-conjugated DUV NLO materials.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01441",
-   "title": "Guided wave spectral monitoring for defect detection in moving wires",
-   "url": "https://arxiv.org/abs/2612.01441",
-   "authors": [
-    "Georg Watzl",
-    "Wolfgang Haderer",
-    "Klarissa Meirer",
-    "Edgar Scherleitner",
-    "Dominik Katzler",
-    "Johannes Kronsteiner",
-    "Clemens Gr\\\"unsteidl"
-   ],
-   "label": "arXiv:2612.01441v1",
-   "primary_category": "physics.class-ph",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Guided waves: ultrasonic waves that travel along a thin structure such as a wire, confined by its boundaries.\n- Wavenumber: how many wave cycles fit per unit length; the spatial counterpart of frequency.\n- Space-time data: a recording of signal versus both position and time.\n- Two-dimensional Fourier transform: a mathematical breakdown of such data into its component wave patterns, here applied to a short window at a time.\n- Scattering: the reflection or redirection of a wave when it meets a flaw.\n- Laser ultrasound: generating and detecting ultrasonic waves with pulsed lasers, without contacting the wire.\n- Defect localization and classification: finding where a flaw is and what type it is.",
-    "difficulty": "research-level",
-    "one_liner": "A laser-ultrasound study showing that the motion of an aluminum wire can act as a natural scan, so that a local 2D Fourier transform of guided-wave data reveals defect-scattering branches whose wavenumber sums or differences depend on defect position.",
-    "plain": "Wires are often pulled through several drawing stages, and hidden flaws inside them can cause breaks and halt production. This paper proposes checking a moving wire with sound waves sent along it: as a flaw drifts past fixed sensors, the echoes change in a recognizable pattern. Tests on aluminum wires with artificial defects showed that analyzing these patterns in a local frequency-style breakdown makes weak defect signals easier to see than the raw recording.",
-    "why": "Catching flaws between drawing stages, rather than after a break, could reduce interruptions in wire manufacturing. The text also suggests the signatures might help locate and classify defects, and that the principle is not tied to laser ultrasound, but these points are only proposed and not tested in the text."
-   },
-   "abstract": "Wire manufacturing commonly relies on multi-stage drawing, during which embedded defects may cause wire breakage and production interruptions. This motivates non-destructive inspection methods capable of detecting defects in moving wires between drawing stages. We present an ultrasonic guided-wave monitoring approach that exploits the inherent motion of the wire as a scanning mechanism. As a defect moves relative to fixed excitation and detection positions, the changing propagation paths of incident and scattered waves produce characteristic position-dependent structures in the measured space-time data. A local two-dimensional Fourier transform yields a spatiotemporal spectrum whose scattering-related branches correspond to sums or differences of the incident and scattered modal wavenumbers, depending on the relative defect position. Laser-ultrasonic measurements on aluminum wires containing artificial defects demonstrate the formation and position-dependent evolution of these spectral signatures. The results show that local spectral analysis can improve the visibility of weak defect-scattered signals compared with the original space-time representation. The finite spatial analysis window enables continuously updated spectral evaluation, providing a basis for future in-line monitoring applications. Beyond defect detection, the resulting spectral signatures may also provide information for defect localization and classification. The underlying monitoring principle is not restricted to laser ultrasound.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01579",
-   "title": "Influence of the reduction temperature of TiO2rGO nanotubes on the structural defects studied by Raman spectroscopy",
-   "url": "https://arxiv.org/abs/2612.01579",
-   "authors": [
-    "T. S. Pinheiro",
-    "W. Rondan",
-    "M. F. Malateaux",
-    "M. Lozada",
-    "I. Y. Abe",
-    "R. M. N. de Assun\\c{c}ao",
-    "K. F. Albertin",
-    "A. Champi"
-   ],
-   "label": "arXiv:2612.01579v1",
-   "primary_category": "cond-mat.mes-hall",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Photocatalyst: a material that speeds up chemical reactions, such as breaking down pollutants, when light hits it.\n- Band gap: the energy a material needs before it absorbs light; titanium dioxide's larger gap (3.2 eV) means it mainly absorbs ultraviolet light.\n- Graphene oxide (GO): a carbon sheet carrying oxygen-containing groups; heating can partly remove these groups, producing \"reduced\" graphene oxide (rGO).\n- Dip-coating: dipping a material into a liquid and withdrawing it to leave a thin layer.\n- Raman spectroscopy: shining laser light on a sample and reading the scattered light to identify chemical structure and defects. Key readouts here are the D and G bands, their ratio (ID/IG), and the defect spacing (LD).\n- Nanotubes: hollow tubes only nanometers across.",
-    "difficulty": "intermediate",
-    "one_liner": "Study of how the heat-treatment temperature (optimum reported at 420 °C) used to reduce graphene oxide on TiO2 nanotubes changes the defects measured by Raman spectroscopy.",
-    "plain": "Titanium dioxide is a material that can help break down pollutants when exposed to ultraviolet light, but it only responds to UV. This paper coats tiny titanium dioxide tubes with graphene oxide, a carbon-based sheet material, and then heats them to different temperatures. The authors report that about 420 °C gave the best balance, with fewer defects in the carbon layer, as judged by a light-scattering measurement called Raman spectroscopy.",
-    "why": "Making titanium dioxide work with more of the light spectrum is a long-standing goal in pollution cleanup, and this paper links a specific heating step to material quality. The text itself does not test pollutant degradation or CO2 storage, so the claimed applications remain possibilities rather than demonstrated results."
-   },
-   "abstract": "Titanium oxide (TiO2) is an excellent photocatalyst, under ultraviolet light irradiation, for the degradation of various organic pollutants. However, TiO2 is limited by its high band gap value (3.2 eV). To overcome this limitation, graphene oxide (GO) and its derivatives, with their high specific surface area and excellent light absorption properties, can enhance the efficiency of the photocatalytic properties of TiO2 nanotubes. In this study, a material with potential use in photocatalysis was prepared by thermally incorporating GO into titanium oxide nanotubes (TiO2NTs) using dip-coating deposition. The samples were characterized by Raman spectroscopy, field emission gun scanning electron microscopy (FEG-SEM), Fourier transform infrared spectroscopy (FTIR), Thermogravimetric analysis/differential scanning calorimetry/differential thermogravimetry and UV Vis spectroscopy. These techniques allowed for the observation of the effect of thermal treatment on the nanocomposite. It was determined that the optimum temperature for the thermal treatment of the TiO2NTs/GO nanocomposite is 420 {\\deg}C, evidenced by the analyzed Raman parameters (G-band, FWHM, ID/IG, distance between defects - LD and G-band position), which are consistent with a material that has few defects (increased LD). Furthermore, the characterizations demonstrated the satisfactory formation of a reduction of functional groups for the formation of uniform TiO2/rGO nanotubes, decrease in the edge defects of GO, tuning of the diameter TiO2 and confirming the efficiency of the synthesis process of these nanostructures. Finally, the results are promising for potential applications in devices for photocatalysis and CO2 storage.",
    "source": "arxiv"
   }
  ]

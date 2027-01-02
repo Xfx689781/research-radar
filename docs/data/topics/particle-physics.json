@@ -1,7 +1,54 @@
 {
  "slug": "particle-physics",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50925",
+   "title": "Nucleon scalar charges from lattice QCD at the physical point in the continuum limit",
+   "url": "https://arxiv.org/abs/2612.50925",
+   "authors": [
+    "C. Alexandrou",
+    "C. Iona",
+    "G. Koutsou",
+    "Y. Li",
+    "S. Paul",
+    "G. Spanoudes"
+   ],
+   "label": "arXiv:2612.50925v1",
+   "primary_category": "hep-lat",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We present the scalar charges of the nucleon in lattice QCD with $N_f=2+1+1$ twisted-mass clover-improved fermions at the physical pion mass.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We present the scalar charges of the nucleon in lattice QCD with $N_f=2+1+1$ twisted-mass clover-improved fermions at the physical pion mass. We use four ensembles with lattice spacings between 0.080 and 0.049 fm and spatial extents of 5.1-5.5 fm to obtain the isovector, isoscalar light, strange and charm scalar charges, $g_S^{u-d}$, $g_S^{u+d}$, $g_S^{s}$ and $g_S^{c}$, respectively, evaluating both connected and disconnected contributions to the nucleon three-point functions. The excited state analysis and continuum limit is taken in one global fit of all four gauge ensembles. The scalar currents are renormalized nonperturbatively in the RI'-MOM scheme and converted to $\\overline{\\rm MS}$ at 2 GeV. We obtain $g_S^{u-d}=1.04(20)(3)$, $g_S^{u+d}=14.8(2.1)(0.7)$, $g_S^{s}=0.59(17)(3)$ and $g_S^{c}=0.057(75)(21)$, where the first error is statistical and the second systematic. We also extract the strangeness content $y\\equiv 2g_S^{s}/g_S^{u+d}=0.080(24)$ and the strong contribution to the neutron-proton mass difference, $(m_n-m_p)_{\\rm QCD}=2.7(5)$ MeV.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49394",
+   "title": "Collider Searches for Physics Beyond the Standard Model",
+   "url": "https://arxiv.org/abs/2612.49394",
+   "authors": [
+    "Alexander Belyaev"
+   ],
+   "label": "arXiv:2612.49394v1",
+   "primary_category": "hep-ph",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "The discovery of the Higgs boson at the CERN Large Hadron Collider (LHC) completed the particle content of the Standard Model (SM).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The discovery of the Higgs boson at the CERN Large Hadron Collider (LHC) completed the particle content of the Standard Model (SM). Yet the nature of dark matter, the origin of neutrino masses and the matter--antimatter asymmetry of the Universe remain unexplained. This contribution reviews the experimental and theoretical motivations for physics beyond the SM, the collider phenomenology of representative models and the strategies employed in the search for new particles and interactions. We discuss the limits and anomalies from the LHC Run~2 searches, what they imply for these models, and the discovery potential of the High-Luminosity LHC and future hadron, electron--positron and muon colliders. Particular attention is paid to the inverse problem of identifying the underlying theory from experimental data. Since quite different theories can give rise to very similar signatures, a signal in a single channel is not sufficient to identify its origin. We present a strategy for decoding the underlying theory, in which the correlated predictions of competing models in different channels are confronted with collider data, precision measurements, astrophysics and cosmology. The strategy combines a common database of models and signatures with the recasting of experimental searches, global likelihoods and machine learning.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50169",
    "title": "High-energy xenon recoils from thermal Majorana dark matter in the muon portal",
@@ -15,12 +62,12 @@
    "primary_category": "hep-ph",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "The LUX-ZEPLIN experiment has reported a nuclear recoil candidate at 248 keV.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The LUX-ZEPLIN experiment has reported a nuclear recoil candidate at 248 keV.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The LUX-ZEPLIN experiment has reported a nuclear recoil candidate at 248 keV. We show that thermal Majorana dark matter coupled to muons can account for it while producing very few recoils at low energies. Two Majorana fermions interact with the photon through loops of a muon and a charged scalar. They couple to muons with equal strength and form a pseudo-Dirac state, so that an approximate dark charge protects their small mass splitting of about 300 keV. Elastic scattering through one photon is weak, because a Majorana fermion has only an anapole moment. The transition to the heavier fermion has a charge radius that couples to the whole nucleus, and the energy it requires shifts the recoils to high energies. A scalar close in mass to the dark matter enhances the transition, which compensates for the small number of sufficiently fast halo particles. We find that two-photon exchange dominates elastic scattering if the charged scalar is heavier than the dark matter by less than about 2 GeV, and that its interplay with the transition determines the viable mass gaps. With the coupling fixed by the relic abundance and the nuclear charge distribution measured in electron scattering, the model accounts for the candidate at all dark matter masses considered, from 0.5 to 5 TeV. The recoils from the transition are expected mainly between 100 and 300 keV, a pattern that larger xenon exposures can test.",
    "source": "arxiv"
@@ -38,12 +85,12 @@
    "primary_category": "hep-ph",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "A confining dark sector can carry an exactly conserved topological `Skyrme' current which measures dark baryon number.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A confining dark sector can carry an exactly conserved topological `Skyrme' current which measures dark baryon number.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A confining dark sector can carry an exactly conserved topological `Skyrme' current which measures dark baryon number. Gauging the Skyrme current gives rise to the topological portal, and the dark sector can be connected to the Standard Model via kinetic mixing of the $Z'$ with the hypercharge gauge boson, leading to a mass dimension seven portal operator of the form $Z'\\partial \\chi\\partial \\chi\\partial \\chi$. We highlight that such an operator construction is ideal for realizing a high-dimensional UV freeze-in scenario, which we call topological freeze-in. If the mass of the $Z'$ mediator is sufficiently large compared to the highest temperature of the Standard Model thermal bath ($m_{Z'}\\gg T_{\\rm Max}$) that the mediator can be integrated out, this presents a compelling example of a dimension nine freeze-in operator. Notably, if reheating is not instantaneous, then the dark matter abundance produced via such high-dimensional operators can be significantly enhanced compared to the instantaneous approximation. Another desirable feature of this topological portal is that the dark matter is automatically stabilised by the unbroken dark flavour symmetry without the need for ad hoc stabilizing symmetries. Topological freeze-in therefore provides a unified framework in which the portal, dark matter stability, and the interactions responsible for freeze-in all originate from the same underlying confining gauge theory.",
    "source": "arxiv"
@@ -1062,50 +1109,6 @@
     "why": "The text suggests that a dark matter candidate could be produced directly from the inflationary field, and that the allowed particle masses (from 0.1 eV to 0.1 GeV, for inflation scales of 10^10 to 10^13 GeV) are consistent with the cosmic microwave background measurements. Whether this is a realistic account of dark matter is not established by the text; it is a theoretical model without experimental tests described here."
    },
    "abstract": "In single field inflation, a pseudoscalar inflaton field can couple to a new vector gauge boson through the Chern-Simons coupling. This can lead to tachyonic production of one of the transverse modes of the vector field during inflation, and assuming that it is stable or long-lived enough, can make up the entirety of dark matter. We revisit the previous work by considering $\\alpha$-attractor inflationary potentials and show that the production of the vector field is sensitive to the evolution of Hubble scale as well as the evolution of the inflaton field velocity. We further show that the production continues after inflation, in particular, both transverse modes can experience tachyonic production during the oscillatory periods of the inflaton field after inflation. Considering the parameter space which reproduces the Cosmic Microwave Background observables and where backreaction of vector production on inflationary dynamics is negligible, we show that viable dark matter mass can range from 0.1 eV to 0.1 GeV for inflationary Hubble scale of $10^{10}$ GeV to $10^{13}$ GeV.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00994",
-   "title": "Fermionic Dark Matter Absorption: Supernova Bounds and the Geochemical Ceiling",
-   "url": "https://arxiv.org/abs/2612.00994",
-   "authors": [
-    "Nicole F. Bell",
-    "Jayden L. Newstead",
-    "Michael B. G. Verde"
-   ],
-   "label": "arXiv:2612.00994v1",
-   "primary_category": "hep-ph",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Dark matter: unseen matter that makes up most of the mass of galaxies; its particle identity is unknown.\n- Fermion: a class of particles (like electrons and neutrinos) that obey the Pauli exclusion principle.\n- Charged current interaction: a process where a particle converts one particle into another by exchanging a charged W boson; neutrinos do this in beta decay.\n- Nucleon: a proton or neutron.\n- Dimension-six operator: a standard way of writing the simplest effective interaction at a given energy scale; it is a model-independent shorthand, not a specific theory.\n- Supernova 1987A: a nearby star collapse whose neutrino burst was observed; energy loss in it constrains new particles that could escape the star.\n- Geochemical detection: looking for traces of rare nuclear transformations accumulated in old rock over geological time.",
-    "difficulty": "research-level",
-    "one_liner": "A proposed light fermionic dark matter particle coupled to nucleons and electrons via a dimension-six charged current operator is constrained using supernova 1987A and projected sensitivity from a geochemical detection method using LOREX.",
-    "plain": "This paper looks at a hypothetical type of dark matter, a light particle that might interact with protons, neutrons and electrons in a way similar to neutrinos. It uses the 1987 supernova, a star that collapsed and was observed on Earth, as a natural laboratory: if such particles were produced in the collapse, the supernova's behaviour limits how strongly they can couple to matter. The authors also suggest detecting the particles through changes in long-lived elements in ancient minerals.",
-    "why": "The authors claim the supernova limits are much stronger than existing bounds and reach lower dark matter masses, which would narrow the search space for light dark matter. Whether the claims hold depends on the detailed calculations, which the summary text does not show, and the geochemical idea is a new proposal rather than a demonstrated measurement."
-   },
-   "abstract": "Fermionic dark matter absorption on nucleons through the charged current operator permits processes which mimic neutrino-induced beta decay. These processes can result in the transmutation of long lived elements in detectors and ancient terrestrial minerals. However, the same operator permits the production of dark matter through electron capture in supernovae. In this work, we use supernova 1987A to derive stringent constraints on dimension-six charged current operators which couple nucleons, electrons, and a new dark fermion. These constraints are much stronger, and extend to much lower dark matter masses, when compared to existing bounds. We also propose a new detection method based on the geochemical detection of dark matter and provide sensitivity projections using the solar neutrino experiment LOREX. Together, the supernova constraints and LOREX projections provide sensitivity to a large region of previously inaccessible parameter space of light dark matter.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01000",
-   "title": "Supernova 1987A strongly constrains light dark matter-nucleon scattering",
-   "url": "https://arxiv.org/abs/2612.01000",
-   "authors": [
-    "Jayden L. Newstead"
-   ],
-   "label": "arXiv:2612.01000v1",
-   "primary_category": "hep-ph",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Dark matter: unseen matter that makes up most of the mass of galaxies; its particle nature is unknown.\n- Nucleon: a proton or neutron, the building blocks of atomic nuclei.\n- Cross section: a measure of how likely two particles are to interact when they meet; smaller means weaker interaction.\n- Spin-independent scattering: a type of interaction whose strength does not depend on the particles' spin orientation, which is the usual target of direct-detection searches.\n- Proto-neutron star: the very hot, dense newborn neutron star formed right after a core-collapse supernova, which cools by emitting particles.\n- Light particle emission: if a new particle is light enough, the hot core can produce pairs of it that stream out and carry away energy, speeding cooling.\n- Mediator: a hypothetical intermediate particle that carries the force between dark matter and ordinary matter; a heavy scalar here.\n- Trapping: at high cross sections, particles scatter many times inside the star and cannot escape, so the cooling bound no longer applies.\n- Freeze-in: a production mechanism in which dark matter is made slowly in the early universe from very weak couplings.\n- Kaon decays: an independent laboratory constraint from particle decays, cited as complementary.",
-    "difficulty": "research-level",
-    "one_liner": "The paper argues that the cooling of the proto-neutron star left by SN1987A can be used to exclude light dark matter (MeV mass) with spin-independent nucleon scattering cross sections down to about 4×10^-48 cm², for Dirac-fermion dark matter with a heavy scalar mediator, via emission of dark matter pairs.",
-    "plain": "In 1987 a star exploded as supernova SN1987A, and the hot dense core left behind cooled in a way that matches what physicists expect from known particle physics. This paper asks whether that cooling would be noticeably faster if a hypothetical light dark matter particle were being produced inside the core and escaping. The authors find that, under their assumptions, the cooling record rules out dark matter that interacts with ordinary nuclear matter more strongly than a very small threshold.",
-    "why": "Dark matter that is very light and interacts only weakly is hard to test with standard detectors, so a constraint from a real astrophysical event in this range is useful for models such as freeze-in production. The text does not show how robust the astrophysical modelling is, so the strength of the bound should be checked against the full paper."
-   },
-   "abstract": "The cooling rate of SN1987A provides a sensitive probe of new light particles coupled to the Standard Model. If dark matter scatters from nucleons, then the proto-neutron star could radiate light dark matter pairs. Using the leading production channel, we show that this mechanism can place strong constraints on the spin-independent dark matter-nucleon cross section at MeV masses. We find that cross sections down to $\\sigma_{\\chi N} \\simeq 4 \\times 10^{-48}~{\\rm cm^2}$ can be probed for Dirac-fermion dark matter with $m_\\chi \\sim 1~{\\rm MeV}$, coupled via a heavy scalar mediator. This is far below the reach of future direct-detection experiments and complements bounds from kaon decays, which exclude larger cross sections where trapping precludes the supernova bound. This mechanism can be used to constrain models of dark matter produced by freeze-in, which are otherwise difficult to test.",
    "source": "arxiv"
   }
  ]

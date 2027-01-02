@@ -1,7 +1,55 @@
 {
  "slug": "mental-health",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.31.26371823",
+   "title": "Adolescent psychological distress, diagnosis and subsequent help-seeking in early adulthood: a UK population-based cohort study",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.31.26371823v1",
+   "authors": [
+    "Liu, F.",
+    "Li, Y."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.31.26371823 v1",
+   "primary_category": "psychiatry and clinical psychology",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Background: Some adolescents with high distress are diagnosed and others are not.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Some adolescents with high distress are diagnosed and others are not. Whether diagnosis or distress in adolescence relates to later help seeking is unclear. Aims\" To examine how diagnosis and distress at age 17 relate to high distress at age 23, and whether, among young adults with high distress, help seeking differs by earlier diagnosis, sex and ethnicity. Method: We used the UK Millennium Cohort Study. At 17, participants reported any doctor diagnosis of depression or serious anxiety, treatment, and distress (Kessler 6). High distress was a score of 13 or more. Among those with high distress at 23, we estimated risk ratios for not having sought help in the past year, adjusted for distress at 17 and 23 and sociodemographic factors. Results: Of 7963 participants, 1724 had high distress at 23 (weighted 20.8%). Among adolescents without a reported diagnosis, the risk of high distress at 23 rose from 10.5% at K6 scores of 0 to 7 to 26.1% at 8 to 12 and 41.4% at 13 or above. However, among young adults with high distress, adolescent K6 scores showed little association with not seeking help (adjusted risk ratio 1.00 per point, 95% CI 0.98 - 1.01). Those diagnosed by 17 were less likely to have gone without seeking help than those without a diagnosis (25.4% v. 46.7%; adjusted risk ratio 0.64, 0.49 - 0.84), an adjusted difference of 15.4 percentage points (6.8 - 24.0). The lowest proportion was observed among those receiving treatment at 17. Conclusions: Adolescent distress was associated with later psychological distress even below the usual screening threshold. Among young adults with high distress, earlier diagnosis, particularly among those receiving treatment at 17, was associated with greater help seeking, whereas adolescent symptom severity showed little association. Adolescents with substantial distress but no diagnosis may benefit from follow up and guidance on how to seek help.",
+   "source": "medrxiv"
+  },
+  {
+   "uid": "medrxiv:10.64898/2026.12.29.26369962",
+   "title": "The implantation effect predicts response to deep brain stimulation in epilepsy",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26369962v1",
+   "authors": [
+    "Warren, A. E. L.",
+    "Dalic, L. J.",
+    "Ginevra, M.",
+    "Bulluss, K.",
+    "Rolston, J. D.",
+    "Archer, J. S."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.29.26369962 v1",
+   "primary_category": "neurology",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Seizures often decrease after deep brain stimulation (DBS) electrode implantation, before stimulation begins.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Seizures often decrease after deep brain stimulation (DBS) electrode implantation, before stimulation begins. We tested whether this implantation effect depends on electrode location and predicts stimulation outcomes in a randomized trial of centromedian thalamic DBS for Lennox-Gastaut syndrome (n=19). Seizures fell by a median of 22% during 3 months without stimulation. This reduction persisted during the randomized phase only when stimulation was on. Trajectories through the ventral lateral posterior nucleus, anterolateral to the centromedian target, showed greater implantation effects and predicted responders to stimulation in cross-validation (AUC=0.80). The implantation effect may be an early, location-specific marker of DBS response.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.29.26371682",
    "title": "Mapping Local Field Potentials of Bipolar Subthalamic Recordings",
@@ -20,12 +68,12 @@
    "primary_category": "neurology",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Bipolar recordings of subcortical local field potentials (LFP) provide a unique spatial insight into electrophysiological states of deep brain nuclei.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Bipolar recordings of subcortical local field potentials (LFP) provide a unique spatial insight into electrophysiological states of deep brain nuclei.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Bipolar recordings of subcortical local field potentials (LFP) provide a unique spatial insight into electrophysiological states of deep brain nuclei. We developed a spatial mapping approach that explicitly accounts for the bipolar configuration of recordings and validated it using synthetic data. Next, we applied it to LFP recordings conducted in 57 Parkinson's disease patients treated with deep brain stimulation of the subthalamic nucleus (STN). Specifically, chronic state power was acquired in theta, alpha, beta and high-gamma frequency bands and spatially mapped, with the accuracy evaluated at both group and lead levels. The bipolar mapping approach outperformed the monopolar approximation across the frequency bands. Beta power localized to the dorsolateral STN, while other bands peaked elsewhere. Spatial correlation profiles across leads also enabled detection of virtual misplacements. The presented approach allows a clear spatial interpretation of bipolar LFPs, with potential applications in lead localization, adaptive programming and subcortical surgical targeting.",
    "source": "medrxiv"
@@ -42,12 +90,12 @@
    "primary_category": "neurology",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Background.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background. Classification of cognitive impairment and prediction of decline depend on how test scores are normed, which tests are combined, and how impairment is defined. We examined these factors in the Alzheimer's Disease Neuroimaging Initiative (ADNI) and National Alzheimer's Coordinating Center (NACC) cohorts, emphasizing the Montreal Cognitive Assessment (MoCA) and premorbid verbal ability estimated with the American National Adult Reading Test (ANART). Methods. In 1,970 ADNI participants who were cognitively normal (CN) or had mild cognitive impairment (MCI) or dementia, we fit MoCA norms using age, education, and gender (AEG), then added race/ethnicity and ANART (C-norms); impairment was defined as a z-score below -1.5. We compared the MoCA with neuropsychological composites as predictors of progression from MCI to dementia and conversion from CN in ADNI and NACC (4,542 MCI and 9,046 CN participants), compared clinical diagnoses with actuarial neuropsychological classification (based on multiple low test scores), and tested how well the MoCA and Mini-Mental State Examination (MMSE) detected low composite performance among CN participants. Results. A MoCA score below 26 classified 39.5% of CN ADNI participants as impaired. AEG norms reduced this to 8.3% but flagged the lowest ANART quartile 9.2 times as often as the highest and Black participants 3.7 times as often as White participants. C-norms reduced these ratios to 1.5 and 1.2 with similar CN-MCI discrimination (area under the curve [AUC] 0.74 vs. 0.75). At a matched 7% CN flag rate, C-norms raised detection of MCI in the highest ANART quartile from 15% to 26% for the MoCA. At a given MoCA or composite score, higher ANART scores predicted faster progression from MCI to dementia (hazard ratio [HR] = 1.30 and 1.38 per SD). Composites predicted progression from MCI to dementia better than the MoCA in ADNI (Harrell's C = 0.78 vs. 0.72) and NACC (C = 0.69 vs. 0.66), and conversion from CN better in NACC (C = 0.71 vs. 0.67). Among CN participants, unadjusted MoCA scores predicted conversion better than AEG-corrected scores (difference in C 0.025 in NACC and 0.036 in ADNI). Including age as a separate predictor largely removed the difference (0.004 and 0.012). Among CN participants in NACC, the MoCA detected the lowest 7% of composite performance (AEG-corrected AUC 0.84) better than low memory performance (0.76). In ADNI, the MoCA detected low composite performance less accurately (0.74), and the MMSE less accurately still (0.60). Among participants with clinical MCI, 48% in ADNI and 37% in NACC performed normally on actuarial criteria; they progressed less often and reverted to CN more often. In NACC, actuarial criteria classified 14% to 26% of robust controls as impaired, depending on the number and redundancy of component measures. Conclusions. Adding premorbid verbal ability and race/ethnicity to normative models substantially reduced classification disparities while preserving most diagnostic and prognostic discrimination. The prognostic advantage of neuropsychological assessment depended on the selection and weighting of measures, and the stringency and prognostic value of actuarial criteria depended on the number and statistical dependence of their components.",
    "source": "medrxiv"
@@ -1947,57 +1995,6 @@
     "why": "It suggests that gut bacteria can be a hidden factor in how drugs are absorbed, which could matter for dosing and for drug interactions more broadly. The text does not show how far these findings extend beyond this drug and this group of patients, so the clinical relevance remains to be tested."
    },
    "abstract": "Despite the clinical implications of drug-drug interactions (DDIs), their ability to be influenced by the gut microbiome remains unknown. Here, we describe a microbiome-dependent pathway by which the antibiotic rifaximin reduces levodopa (L-dopa) bioavailability, a cornerstone of Parkinsons disease (PD) treatment. Rifaximin altered the gut microbiota in PD patients and the 6-hydroxydopamine PD mouse model. Rifaximin ameliorated L-dopa-induced dyskinesias, consistent with a microbiota-dependent decrease in circulating L-dopa. Metagenomic and fasting experiments suggest that rifaximin enhances microbial amino acid biosynthesis, thereby increasing amino acids that compete with L-dopa for absorption. Microbial amino acid biosynthesis genes and amino acid levels correspond with increased patient L-dopa dosage. These results link antibiotic-induced shifts in microbial amino acid metabolism to drug absorption, highlighting the microbiome as a consideration in DDIs.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.30.26369257",
-   "title": "Incremental value of routine blood markers for cognitive screening in Parkinson's disease: a cross-cohort evaluation",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369257v1",
-   "authors": [
-    "Wang, J.",
-    "Chen, Y.",
-    "Xia, K."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.30.26369257 v1",
-   "primary_category": "neurology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Parkinson's disease: a brain disorder that often involves movement problems and, in some patients, cognitive (thinking and memory) impairment.\n- Cognitive screening: a quick test to flag people who may need fuller assessment. Here positivity was defined by a low Montreal Cognitive Assessment score (below 26) or a non-zero score on the cognitive item of the MDS-UPDRS rating scale.\n- Prediction model: a statistical or machine-learning rule that estimates the chance a person is positive from their measured data.\n- Training, internal test and external validation sets: the model is fit on one group, tuned, checked on held-out data from the same source, and finally checked on a different cohort.\n- AUROC (area under the ROC curve): a 0.5 score means chance-level discrimination and 1.0 means perfect ranking of positives above negatives.\n- Brier error: a measure of how far predicted probabilities are from actual outcomes; lower is better.\n- Calibration: whether predicted probabilities match observed frequencies (for example, a predicted 30% should occur about 30% of the time). Slope values far from 1 signal miscalibration.\n- Bootstrap intervals: resampling of participants to estimate how uncertain a difference between two models is.",
-    "difficulty": "research-level",
-    "one_liner": "A cross-cohort evaluation finds that adding routine blood markers to basic clinical predictors does not consistently improve discrimination for flagging cognitive impairment in Parkinson's disease across six machine-learning algorithms, with external calibration varying widely.",
-    "plain": "Researchers asked whether cheap, routine blood tests could help doctors spot thinking and memory problems in people with Parkinson's disease. They built prediction models on one group of patients, tested them internally, and then checked them on a separate hospital cohort in China. Across six modelling methods, the blood tests did not reliably improve accuracy over basic information, and in the outside cohort the blood-including models often did worse.",
-    "why": "Simple blood tests would be an attractive, low-cost way to screen for cognitive decline in Parkinson's, so a careful negative or mixed result matters for avoiding overstated claims. The paper's own conclusion is cautious: it calls for within-method comparisons and calibration checks before blood markers are treated as useful for screening."
-   },
-   "abstract": "Background: Routine blood markers are accessible candidates for cognitive screening in Parkinson's disease (PD), but their added value beyond basic information may depend on algorithm and cohort. Methods: Models used 969 Parkinson's Progression Markers Initiative training participants, 416 internal-test participants, and 197 Luoyang PD cohort external-validation participants. Positivity required Montreal Cognitive Assessment <26 or Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale (MDS-UPDRS) I cognitive-impairment item score [&ge;]1, with both observed. Six algorithms were crossed with age alone (Age-only set), five basic predictors (Basic set), and 21 basic and blood predictors (Full set), yielding 18 strategies. Each used 100 training-only tree-structured Parzen estimator trials. Full set minus Basic set differences used 2,000 paired outcome-stratified participant bootstrap samples. Results: Internally, area under the receiver operating characteristic curve (AUROC) across algorithms was 0.540-0.560 for Age-only set, 0.549-0.588 for Basic set, and 0.513-0.581 for Full set, with all internal Full set minus Basic set intervals including zero. Externally, Full set had lower AUROC point estimates (0.607-0.687) than Basic set (0.701-0.728) and Age-only set (0.693-0.724) across all six algorithms. Difference intervals excluded zero for logistic regression (LR; -0.064, 95% confidence interval -0.124 to -0.004), support vector machine, XGBoost, and neural network. External Brier error decreased in LR, random forest, and CatBoost, increased in XGBoost and neural network, and was uncertain in support vector machine. External probability calibration was uneven across strategies, with LR slopes of 1.193-4.181 and compressed XGBoost probabilities. Conclusions: The routine blood panel showed no consistent discrimination increment beyond basic information across six algorithms, while probability-error changes were algorithm-dependent and external calibration varied widely. Within-algorithm predictor-set comparisons and calibration assessment are needed before inferring screening value from routine-marker models.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.28.26369194",
-   "title": "Does Nucleus Basalis-Network Functional Connectivity Explain Cognition in Parkinson's Disease Beyond Structural and Free-Water Imaging?",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.28.26369194v1",
-   "authors": [
-    "Negida, A.",
-    "Zaman, A.",
-    "Wyman-Chick, K. A.",
-    "Miller-Patterson, C.",
-    "Berman, B. D.",
-    "Ofori, E.",
-    "Bohnen, N. I.",
-    "Barrett, M. J."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.28.26369194 v1",
-   "primary_category": "neurology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Parkinson's disease: a neurological condition mainly known for movement problems, but often with thinking difficulties.\n- Nucleus basalis of Meynert (Ch4): a deep forebrain cluster of cells that sends acetylcholine, a chemical messenger, to the cortex; loss of these cells is linked to cognitive decline.\n- Gray-matter density: a structural MRI measure of how much nerve-cell tissue is present.\n- Free water: an MRI measure of fluid-like tissue spaces, often read as a sign of tissue damage.\n- Functional connectivity: how synchronised activity in brain regions is over time, measured from resting-state fMRI.\n- Salience network: brain areas that help detect and switch attention to important events.\n- Cross-sectional: data collected at one point in time, so it cannot establish what causes what.",
-    "difficulty": "research-level",
-    "one_liner": "In 81 people with Parkinson's disease, lower functional connectivity between the nucleus basalis of Meynert (Ch4) and the salience network was associated with poorer global cognition, adding explanatory value beyond Ch4 gray-matter density and free-water measures.",
-    "plain": "Parkinson's disease can affect thinking and memory, and a small brain region called the nucleus basalis of Meynert, which supplies chemical messengers to much of the cortex, is thought to be involved. This cross-sectional study used brain scans from 81 people with Parkinson's, grouped by cognitive status, and 16 healthy controls for reference. The researchers found that how strongly this region's activity is linked to the salience network (a set of brain areas involved in noticing and prioritising important signals) was tied to better overall cognition, and this link added information beyond the region's tissue density and free-water measures.",
-    "why": "It suggests that functional brain-scan measures may capture cognitive change in Parkinson's that structural scans miss, which could matter for tracking or characterising impairment. The study is cross-sectional, so it shows association rather than cause, and the dementia group was small (10 people)."
-   },
-   "abstract": "Background: The nucleus basalis of Meynert (Ch4) supplies most cortical cholinergic innervation, including regions supporting attention and executive functions. Previous studies linked lower Ch4 gray-matter density (GMD) and higher free water (FW) to cognitive impairment in Parkinson's disease (PD), but the added value of Ch4 functional connectivity (FC) remains unclear. Objectives: To map Ch4 FC across PD cognitive groups and test whether FC adds to Ch4 GMD and FW in explaining differences in global cognition. Methods: This cross-sectional study included 81 PD participants (37 with normal cognition, 34 with mild cognitive impairment, 10 with dementia); 16 healthy controls served as a descriptive reference. We averaged Ch4 seed-to-voxel FC within 12 brain networks. We tested FC trends across cognitive groups using linear regression with robust standard errors, adjusted for age, sex, and head motion. Models of FC and global cognition (one per network) were further adjusted for education, Ch4 GMD, and Ch4 FW. Results: Ch4 FC with the salience, action-mode, and language networks was lower across the PD cognitive spectrum (q <= 0.034). Higher Ch4-salience FC was associated with better global cognition after adjustment for Ch4 GMD and FW (0.30 per SD; 95% CI 0.13 to 0.47; p < 0.001) and explained 9.2 percentage points more variance (R-squared 0.385 to 0.477; 9.5 points in cross-validation). Conclusions: Ch4-salience FC complemented Ch4 GMD and FW in explaining global cognition. Combining Ch4 functional and structural MRI may better characterize cognitive impairment in PD than structure alone.",
    "source": "medrxiv"
   }
  ]

@@ -1,7 +1,58 @@
 {
  "slug": "fluids-plasma",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50387",
+   "title": "Transitions from high to low transport and spontaneous imbalance in interchange-driven Alfv\\'enic turbulence",
+   "url": "https://arxiv.org/abs/2612.50387",
+   "authors": [
+    "William A. Clarke",
+    "Alexander A. Schekochihin",
+    "Toby Adkins",
+    "Plamen G. Ivanov",
+    "Michael A. Barnes",
+    "David N. Hosking",
+    "Jonathan Squire"
+   ],
+   "label": "arXiv:2612.50387v1",
+   "primary_category": "physics.plasm-ph",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We study a fluid model of the buoyancy-driven dynamics of an unstably stratified, magnetised plasma, which describes both a magnetically confined $Z$-pinch and a magnetically threaded atmosphere under gravity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study a fluid model of the buoyancy-driven dynamics of an unstably stratified, magnetised plasma, which describes both a magnetically confined $Z$-pinch and a magnetically threaded atmosphere under gravity. We derive its equations for both systems from magnetohydrodynamics and, for the fusion system, also as a collisional limit of gyrokinetics with strong electron- or ion-temperature-gradient drive. The model has a single dimensionless parameter, $\\Lambda$: for the atmosphere, the ratio of the Brunt-V\\\"ais\\\"al\\\"a frequency to the Alfv\\'en frequency; for the $Z$-pinch, the normalised pressure gradient. At large $\\Lambda$, energy is injected both into 2D interchange modes and directly into 3D fluctuations near the parallel outer scale, and is transferred to small scales via an Alfv\\'enic turbulent cascade. The leading coherent channel for nonlocal energy transfer out of the 2D modes is a secondary Kelvin-Helmholtz-type instability that persists at finite parallel wavenumbers. Below a critical value of $\\Lambda$, the dynamics collapse into a 2D, electrostatic state: zonal flows suppress turbulence in high-shear regions, while the pressure gradient flattens where the shear is weak, forming a \"staircase\" profile. Heat transport in this regime is highly sensitive to the form of the dissipation: Laplacian viscosity leads to predator-prey oscillations between turbulent bursts and zonal-flow suppression, while higher-order dissipation allows robust transport barriers to persist indefinitely. Finally, if the 2D motions are artificially suppressed (a simple model of line-tying), the system can undergo a subcritical transition to sustained turbulence, which we argue is enabled by fast magnetic reconnection. This state spontaneously breaks the symmetry of the Alfv\\'en waves' propagation direction, giving rise to imbalanced Alfv\\'enic turbulence; we develop a scaling theory for its heat flux.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49807",
+   "title": "Discriminator-based inner-layer forcing model for wall turbulence",
+   "url": "https://arxiv.org/abs/2612.49807",
+   "authors": [
+    "Ming Liu",
+    "Zhuchen Liu",
+    "Chisachi Kato",
+    "Yosuke Hasegawa"
+   ],
+   "label": "arXiv:2612.49807v1",
+   "primary_category": "physics.flu-dyn",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "High-fidelity numerical simulations of wall-bounded turbulent flows are limited by the prohibitive computational cost of resolving fine-scale dynamics in the near-wall region.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "High-fidelity numerical simulations of wall-bounded turbulent flows are limited by the prohibitive computational cost of resolving fine-scale dynamics in the near-wall region. To overcome this limitation, we propose a novel discriminator-based inner-layer forcing model that accurately reproduces near-wall turbulence on coarse grids. A neural-network discriminator is first trained to distinguish instantaneous fluctuating velocity fields at a certain wall-parallel plane obtained from fine and coarse direct numerical simulations. The discriminator is used to construct a target fluctuation field, from which an artificial body forcing is determined and imposed in \\textit{a posteriori} simulations on coarse grids. The model is applied to fully developed turbulent channel flows over $Re_b = 4600$--$40000$ ($Re_\\tau = 150$--$1000$). Although the forcing is applied only to the fluctuating velocity component at the single wall-parallel plane near each wall, it substantially improves the mean and fluctuating velocities throughout the channel. The optimal forcing location is found to be $y^+ = 20$, where the mean relative error in the skin-friction coefficient is reduced from 29.53\\% to 7.19\\% when averaged over cases with different Reynolds numbers and discrimination-region sizes. The model remains effective at higher Reynolds numbers, and a discriminator trained at low $Re_\\tau$ can also be transferred to high-$Re_\\tau$ flows. Furthermore, accurate predictions are successfully achieved even when utilizing a local discrimination region of $l_x^+\\times l_z^+ = 300\\times150$, opening up the possibility of developing a localized forcing model suitable for large-scale LES of wall-bounded flows.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50381",
    "title": "A closed-form solution for the maximum spreading of an impacting drop",
@@ -15,12 +66,12 @@
    "primary_category": "physics.flu-dyn",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "A new concise expression for the maximum spreading factor of an impacting drop is derived from a reduced-order model that accounts for inertia, viscous friction and Taylor-Culick retraction.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A new concise expression for the maximum spreading factor of an impacting drop is derived from a reduced-order model that accounts for inertia, viscous friction and Taylor-Culick retraction.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A new concise expression for the maximum spreading factor of an impacting drop is derived from a reduced-order model that accounts for inertia, viscous friction and Taylor-Culick retraction. The formula recovers the expected asymptotic limits, and its two empirical coefficients are calibrated against Navier-Stokes simulations.",
    "source": "arxiv"
@@ -39,12 +90,12 @@
    "primary_category": "physics.flu-dyn",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We present spatio-temporal energy spectra of drops in homogeneous isotropic turbulence, computed from an ensemble of hundreds of direct numerical simulations of the Cahn--Hilliard--Navier--Stokes equations across Weber numbers $\\mathrm{We}\\in\\{0.73,\\,1.82,\\,2.91,\\,3.64\\}$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present spatio-temporal energy spectra of drops in homogeneous isotropic turbulence, computed from an ensemble of hundreds of direct numerical simulations of the Cahn--Hilliard--Navier--Stokes equations across Weber numbers $\\mathrm{We}\\in\\{0.73,\\,1.82,\\,2.91,\\,3.64\\}$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present spatio-temporal energy spectra of drops in homogeneous isotropic turbulence, computed from an ensemble of hundreds of direct numerical simulations of the Cahn--Hilliard--Navier--Stokes equations across Weber numbers $\\mathrm{We}\\in\\{0.73,\\,1.82,\\,2.91,\\,3.64\\}$. Simulations are analysed during the stage of dynamic equilibrium between the drop and the surrounding turbulence, before breakup occurs. We compute spatio-temporal spectra of the turbulent kinetic energy, the interfacial force exerted on the fluid, and the interfacial area of the drops. The force spectrum confirms that drops act as a spectral shortcut: absorbing kinetic energy from large, slow eddies and returning it to small, fast eddies, with a crossover near the drop diameter and inertial timescale. The interfacial area spectrum reveals that deformation energy is concentrated at the drop-diameter length scale and at slow oscillation frequencies.",
    "source": "arxiv"
@@ -965,55 +1016,6 @@
     "why": "Being able to isolate weaker, closely spaced wave modes matters for predicting how fast ions are lost or redistributed in future fusion devices. The text claims the approach captures both discrete modes and continuum-linked quasimodes in one framework that handles damping consistently, but its broader impact beyond the presented cases is not established in the text."
    },
    "abstract": "Coherent Alfv\\'en modes can resonate with fast ions in fusion plasmas and affect their transport. Physical-time initial-value simulations favour the branch with the largest net growth rate, making it difficult to separate subdominant modes with similar mode numbers. Here we construct an alternative discrete evolution in which a selected weaker mode can dominate within a few steps while retaining the complex spatial amplitude excited by the original perturbation. Compared with classical frequency-domain eigenvalue calculations, this alternative initial-value method recovers both discrete eigenmodes and quasimodes associated with the continuum within a single formulation that accounts for damping consistently. Our code KIMEX (Kinetic Initial-value Mode EXtraction) accepts arbitrary tabulated fast-ion distributions and is robust to the levels of numerical noise. We demonstrate the method on a toroidicity-induced Alfv\\'en eigenmode benchmark, a strongly Landau-damped ion-acoustic wave, and a realistic tokamak equilibrium with strong neutral beam injection. In the tokamak case, the method resolves both the dominant beta-induced Alfv\\'en eigenmodes and a candidate subdominant low-frequency mode.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02030",
-   "title": "A Variational Lattice Boltzmann Approach to Quantum Computational Fluid Dynamics: Platform, Error Budget, and Verification",
-   "url": "https://arxiv.org/abs/2612.02030",
-   "authors": [
-    "Madhava Syamlal",
-    "Carter Copen",
-    "Prakash Saini",
-    "Sankaran Sundaresan",
-    "Benjamin P. Hall"
-   ],
-   "label": "arXiv:2612.02030v1",
-   "primary_category": "quant-ph",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Lattice Boltzmann Method (LBM): a way to simulate fluid flow by tracking particle-like distributions on a grid, using simple local steps.\n- Qubit: the basic unit of quantum information; n qubits can encode 2^n values in a quantum state.\n- Hybrid quantum-classical computation: part of the work runs on a quantum circuit and part on a normal computer.\n- Shots: the number of repeated measurements on a quantum circuit; each measurement gives only a random sample, so fewer shots means noisier estimates.\n- Representation error and device noise: errors from encoding the data in quantum states and from imperfect real hardware, respectively.\n- Plane Couette flow: a simple benchmark flow between two parallel plates, one moving relative to the other.\n- Quantum advantage: a practical speed or cost gain over the best classical method, which this paper does not claim.",
-    "difficulty": "research-level",
-    "one_liner": "The paper presents QubitFlux, a platform for a variational quantum lattice Boltzmann fluid solver, a nine-level error budget for separating quantum-specific errors, and a verification on plane Couette flow on a 4x4 lattice using simulated quantum backends.",
-    "plain": "Computers that simulate how fluids flow usually need huge amounts of memory. This paper tests whether a quantum computer, which can store a flow field on N grid points using only about log2 N quantum bits, could help. The authors built a software platform and a method for tracking each source of error, then ran a small, simple flow case on simulated quantum computers.",
-    "why": "It is a careful, self-critical status report: it shows that the quantum formulation can match classical results when errors are removed, and that finite measurement sampling (shots) and simulated device noise degrade the answer quickly. The authors explicitly claim no quantum advantage, so its value is as a verified baseline and a way to measure progress, not as evidence that quantum fluid solvers are faster."
-   },
-   "abstract": "High-fidelity Computational Fluid Dynamics (CFD) on classical computers is limited by memory and data movement. Quantum computers offer a different trade: a flow field on N grid points can be held in log_2 N qubits. Whether this compact representation can yield a faster solver is an open question. This paper reports the status of one approach, Variational Quantum Computational Fluid Dynamics (VQCFD), which casts the Lattice Boltzmann Method (LBM) as a hybrid quantum-classical computation. We describe QubitFlux, a platform that hosts VQCFD solvers and runs an OpenFOAM-compatible case on classical, simulated-quantum, and quantum-hardware backends. The solver studied here holds each distribution function as M cosine modes and needs no optimizer. We also introduce a nine-level error budget that lets the errors of a quantum CFD solution be switched on one at a time, and apply it to plane Couette flow on a 4x4 lattice on simulated-quantum backends. For this case, the reformulation reproduces classical LBM to machine precision, and with an exact state preparation the representation error is at round-off. In contrast, the sampling error from a finite number of repetitions (shots) per circuit accumulates along the trajectory: at 10^5 shots per circuit, the velocity error after 100 steps is about 10%. Simulated device noise adds a bias that takes the solution past a pre-specified acceptance threshold within five steps. For this case the solver also has a cheap classical counterpart, so the case is a testbed, not a route to advantage. Quantum advantage is realizable only if both errors are under control, the mode count grows slowly enough with N, the quantities of interest stay few as N grows, and the representation has no classical counterpart of similar cost. We claim none here. The results establish a verified baseline, a platform, and a method for measuring progress toward advantage.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01322",
-   "title": "Hidden wave turbulence of a fragmenting fluid interface",
-   "url": "https://arxiv.org/abs/2612.01322",
-   "authors": [
-    "Saini Jatin Rao",
-    "Akhil Aravind",
-    "Akarsh Choudhary",
-    "Saptarshi Basu"
-   ],
-   "label": "arXiv:2612.01322v1",
-   "primary_category": "physics.flu-dyn",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Liquid interface: the boundary between a liquid and surrounding gas, here a jet's edge.\n- Blast wave: a sudden pressure shock in air that pushes on the liquid.\n- Weber number (We ~ 10^3–10^5): ratio of aerodynamic inertia to surface tension; large values mean violent forcing.\n- Wavenumber spectrum: a breakdown of how much ripple energy sits at each spatial scale; k^-2 and k^-15/4 are power-law slopes.\n- Capillary waves: small ripples whose restoring force is surface tension.\n- Wave turbulence: a statistical state where many interacting waves exchange energy across scales, described by Kolmogorov–Zakharov spectra.\n- Intermittency: energy concentrated in rare, strong events rather than spread evenly; Burgers-like refers to shock-forming behavior.\n- Gaussian: here, a statistically \"ordinary\" random signal without rare large excursions.",
-    "difficulty": "research-level",
-    "one_liner": "The paper reports that the edge of liquid jets fragmented by blast waves contains both sparse shock-like jumps (giving k^-2 spectra and Burgers-like intermittency) and a nearly Gaussian background that appears to follow the capillary Kolmogorov–Zakharov spectrum k^-15/4, suggesting capillary wave turbulence may persist during catastrophic fragmentation.",
-    "plain": "When a blast wave hits a liquid jet, the liquid surface breaks into droplets, and this paper asks whether the rippling surface before breakup behaves like turbulence. The authors describe two components on the jet edge: rare sharp, shock-like jumps formed as the surface steepens and folds, and a calmer, more random background between them. They report that this background seems to follow a known statistical pattern for small ripples driven by surface tension, which suggests this kind of wave turbulence may continue even under violent breakup.",
-    "why": "Violent fragmentation is central to spray, atomization and blast-related engineering, and the text suggests that orderly small-scale wave turbulence may coexist with it rather than being replaced. The connection to practical breakup models is not established in the text, so its implications for those models remain unclear."
-   },
-   "abstract": "Whether a liquid interface fragmenting under strong aerodynamic forcing is turbulent remains unclear. The edge of liquid jets fragmented by blast waves (Weber number $We \\sim 10^{3}-10^{5}$) reveals two components. Sparse shock-like jumps, formed by interface steepening and folding, set $k^{-2}$ wavenumber spectra and Burgers-like intermittency. Between them, the interface is nearly Gaussian and relaxes toward the capillary Kolmogorov--Zakharov spectrum $k^{-15/4}$, with intrinsic frequency spectra that follow capillary dispersion. Capillary wave turbulence may therefore persist beneath catastrophic fragmentation.",
    "source": "arxiv"
   }
  ]

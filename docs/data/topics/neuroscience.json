@@ -1,7 +1,55 @@
 {
  "slug": "neuroscience",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.27.776283",
+   "title": "Dynamic Neural Plasticity and Brain Network Reorganization in Music and Braille Training Using Graph Theoretical Analysis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776283v1",
+   "authors": [
+    "Chu, C.",
+    "Honari, H.",
+    "Hong, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.27.776283 v1",
+   "primary_category": "neuroscience",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "The brain is known to reorganize its networks in response to stimuli such as training-based learning.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The brain is known to reorganize its networks in response to stimuli such as training-based learning. However, the impacts of specific learning modalities on whole-brain topology are less widely understood. In this study, we present a novel longitudinal analysis of fMRI data from the LEARNING BRAIN dataset (Olszewska et al. 2026a) across three training conditions: cross-modal Braille reading (n = 16), within-modality piano training (n = 24), and Control with no targeted training (n = 17). Functional connectivity matrices were calculated using the Schaefer 456 atlas to create networks at various densities based on proportional thresholds. Global measures of network topology and regional nodal betweenness were calculated. We conducted longitudinal comparisons between the groups from the baseline time point to the end of training. Our findings revealed that, relative to the Control group, piano training was associated with lower normalized clustering and small-worldness, and longer characteristic and normalized path length in the network topological change analysis. However, these effects were not detected by the primary linear mixed model. Comparatively, Braille training did not differ from the Control group on global measures. However, a significant difference emerged between the Music and Braille groups in characteristic and normalized path length. These results suggest that within-modality sensorimotor training may be associated with less locally segregated and more widespread network organization, while cross-modal Braille learning may be associated with more localized changes. At the regional level, no nodes survived correction, though several nominal nodes emerged. We performed an exploratory brain-behavior analysis which nominally linked regional reorganization to Braille reading performance. Thus, graph theoretical analysis applied in this context offers a valuable, task-independent approach to examine learning-induced plasticity in different types of skills. By distinguishing how distinct learning modalities reorganize brain networks, this approach may, in the long term, help inform how training-based interventions are matched to different patterns of reorganization.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.30.777524",
+   "title": "Topological Inference of Gamma Oscillation Mechanisms",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777524v1",
+   "authors": [
+    "Akingbade, S. W.",
+    "Bueno-Junior, L. S.",
+    "Hartner, J.",
+    "Watson, B. O.",
+    "Forger, D. B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.30.777524 v1",
+   "primary_category": "neuroscience",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Distinct physiological mechanisms can give rise to qualitatively similar neural dynamics, making their origin difficult to infer.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Distinct physiological mechanisms can give rise to qualitatively similar neural dynamics, making their origin difficult to infer. This raises the question of whether the geometric organization of neural dynamics can provide information about their underlying mechanisms. We investigate this question using persistent homology rank functions and supervised machine learning, with pyramidal interneuron network gamma (PING) and interneuron network gamma (ING) as mechanistically distinct test cases. Simulated local field potentials are paired to closely match overall amplitude and dominant gamma frequency, then represented through delay coordinate reconstruction, one-dimensional persistent homology, and rank functions. Classification using support vector machines demonstrates that rank functions outperform the evaluated waveform, spectral, and persistence image comparators. Direct analysis of the rank functions identifies reproducible differences in the organization of persistent loops across filtration scales. The distinction remains informative under measurement and simulation perturbations. Application to sustained hippocampal gamma bursts in rats and mice reveals both PING-like and ING-like topological signatures, with the former predominating across animals and sleep-wake states. These findings establish rank functions as an interpretable representation of mechanistically distinct simulated gamma dynamics and illustrate their potential for relating experimental neural activity to mechanistically defined reference systems.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.29.777369",
    "title": "Mapping the geometry of neuron function in primary visual cortex using computational barcodes",
@@ -15,12 +63,12 @@
    "primary_category": "neuroscience",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "The visual system processes stimuli using large neural populations spread across many cortical areas, making it difficult to determine the role of any given neuron in such distributed computations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The visual system processes stimuli using large neural populations spread across many cortical areas, making it difficult to determine the role of any given neuron in such distributed computations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The visual system processes stimuli using large neural populations spread across many cortical areas, making it difficult to determine the role of any given neuron in such distributed computations. Most descriptions of visual neuron function are based on the concept of feature detection, where a neuron's activity signals the presence of its preferred feature(s). We instead propose basing a description of neuron function directly on the visual computation that it performs, using computational barcoding. This approach leverages the success of large data-driven Deep Neural Networks (DNN) in predicting responses of large populations of neurons to arbitrary stimuli: thus, collectively capturing all their computations. The individual units within the DNN thus can be thought of as a nonlinear computational basis that spans all the computations of a given area, and a given neuron's barcode corresponds to its specific linear weights over this shared basis. Here, we first demonstrate and validate this approach against synthetic data from a simulated V1 spiking network model that provides fully observable ground truth. We find that, with an appropriate choice of metric, barcodes reveal the true functional geometry of the neural population, with the DNN architecture playing a substantial role in shaping this geometry. We then apply this approach on real V1 data, which reveals relationships between neurons relating to computational hierarchy. These results thus demonstrate a more robust, general means to characterize neural function and attach the anatomy and physiology of neurons in the visual cortex to their role in global visual function.",
    "source": "biorxiv"
@@ -36,12 +84,12 @@
    "primary_category": "neuroscience",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Evidence from invasive and non-invasive brain stimulation studies suggests that electric fields can modulate neural activity and behavioral performance in cognitive tasks.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Evidence from invasive and non-invasive brain stimulation studies suggests that electric fields can modulate neural activity and behavioral performance in cognitive tasks.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Evidence from invasive and non-invasive brain stimulation studies suggests that electric fields can modulate neural activity and behavioral performance in cognitive tasks. Weak electric fields have been found to influence brain dynamics like subthreshold oscillations and spike timing. tACS, TMS and similar techniques have been shown to improve sensory discrimination, alter perceptual outcomes and working memory function. The presence of external electric fields seems to help synchronisation and neural population entrainment. Here we ask whether endogenous electric fields might also affect neural gain and excitability. We analyzed LFP data from the monkey visual cortex during passive fixation on a grating stimulus with varying contrast. We constructed a model that jointly characterises the extracellular electric field in the vicinity of a cortical patch and the neural activity that gives rise to this field. We found some evidence that endogenous fields can change neural gain. We observed a monotonic increase in the coupling between neural activity and the extracellular electric field with increasing contrast. Furthermore, ephaptic coupling strength exhibited distinct relationships with neural gain, suggesting that field to neuron interactions may be linked to the regulation of neural responsiveness. These findings are consistent with a potential role for ephaptic coupling in sensory processing. Rather than merely reflecting nonspecific changes in neural excitability, endogenous electric fields may optimize neural gain to achieve homeostasis in accord with the cytoelectric coupling hypothesis.",
    "source": "biorxiv"
@@ -1589,77 +1637,6 @@
     "why": "It challenges the simple idea that anesthesia just silences cortical communication, and it links population-level signals to the slow brain rhythms studied in earlier work. The text does not show how far these findings generalize to humans or to consciousness itself, so the link to anesthetic unconsciousness should be treated as a hypothesis the paper supports rather than settles."
    },
    "abstract": "A prominent theory of how general anesthesia induces unconsciousness proposes that it disrupts normal cortical communication. However, most of the evidence thus far has come from studies of brain rhythm synchronization and comparisons of feedforward sensory signals at different levels of the cortical hierarchy. We directly quantified interareal communication between neuronal populations before, during, and after recovery from propofol anesthesia in non-human primates (NHPs). We found that anesthesia actually increased the strength of interareal communication, but dramatically reduced the complexity of the neural patterns mediating it. In the awake state, communication between each pair of areas was conveyed through multiple dimensions (distinct activity patterns), and each area multiplexed partially distinct activity patterns to interact with different communication partners. Under anesthesia, communication collapsed down toward a single dimension that was instead broadcast across all cortical areas. The remaining communication under anesthesia used largely distinct neural patterns from the awake state and, unlike the awake state, was strongly modulated by low-frequency delta rhythms: It was strongest when delta phase was aligned between a pair of areas. These results directly demonstrate the changes in neural population communication induced by anesthesia, and relate them to previous work at the level of brain rhythms.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.27.769755",
-   "title": "Engram neurons retain a causal role in memory retrieval for up to one year",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769755v1",
-   "authors": [
-    "Rashid, A. J.",
-    "Golbabaei, A.",
-    "Josselyn, S.",
-    "Frankland, P."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.27.769755 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "research-level",
-    "one_liner": "Activity-tagged fear-learning neurons (engram cells) in the amygdala and hippocampus are shown, using optogenetic inhibition and activation, to remain causally involved in fear memory expression for up to one year after learning, even as the supporting circuits change.",
-    "plain": "Scientists want to know how a memory stays stored in the brain for a long time when the brain's activity pattern keeps shifting. In this study, mice learned a fear association, the cells active during that learning were tagged so they could be found again, and then those cells were switched off or on with light at different delays. The authors report that these tagged cells still mattered for recalling the fear memory up to a year later.</plain>\n<parameter name=\"why\">It bears on a long-standing question of whether a memory depends on the same cells over time or moves elsewhere. The text does not show how broadly the finding applies beyond this fear paradigm, so its wider significance is uncertain.</plain>\n<parameter name=\"background\">- Engram: the group of neurons whose activity is thought to encode a specific memory.\n- Activity-dependent tagging: a genetic method that marks neurons that were active during a particular experience.\n- Optogenetics: using light to switch specific neurons on or off in living animals.\n- Amygdala and hippocampus: brain regions involved in emotional memory and in forming and recalling memories of events and places.\n- Fear conditioning: a standard lab task where an animal learns to associate a neutral cue with an unpleasant stimulus.",
-    "why": ""
-   },
-   "abstract": "Neural representations change over time, raising questions about how memories persist. Using activity-dependent tagging, we labeled neurons recruited during fear learning and examined their contribution to memory across extended retention intervals. Optogenetic inhibition and activation revealed that amygdala and hippocampal engram neurons retain a causal role in memory expression for up to one year, even as the neural circuits supporting memory evolve over time.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.13.766241",
-   "title": "Directional motor encoding captured in human micro-ECoG enables brain-computer interface cursor control",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766241v1",
-   "authors": [
-    "Lehner, K. R.",
-    "Greene, R. J.",
-    "Luo, S.",
-    "Candrea, D.",
-    "Anushiravani, R.",
-    "Byun, Y. W.",
-    "Miller, J. S.",
-    "Murphy, M.",
-    "Dister, J.",
-    "Barth, K.",
-    "Srivastava, A.",
-    "Ho, E.",
-    "Ghorpade, E.",
-    "Berkowitz, J.",
-    "Claudi, F.",
-    "Lucas, M.",
-    "Mermel, C. H.",
-    "Strauss, J.",
-    "Ghatan, S.",
-    "Kellner, C. P.",
-    "Bederson, J. B.",
-    "Husari, K.",
-    "Rincon-Torroella, J.",
-    "Comair, Y.",
-    "Bettegowda, C.",
-    "Rapoport, B. I.",
-    "Crone, N. E."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.13.766241 v1",
-   "primary_category": "neuroscience",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Brain-computer interface (BCI): a system that decodes brain signals into commands, such as moving a cursor.\n- Electrocorticography (ECoG): electrodes placed on the brain's outer surface, under the skull, without penetrating brain tissue. Less invasive than implanted electrodes that enter the brain.\n- Micro-ECoG: a much denser version with tiny electrodes spaced closely together, here on a thin film.\n- Motor cortex: the brain region that plans and drives movement.\n- Population dynamics: the coordinated activity of many neurons or electrodes over time, analysed as a whole rather than one at a time.\n- Dimensionality reduction and permutation analyses: statistical tools that simplify many signals into main patterns and test whether observed patterns exceed chance.\n- Closed-loop control: the user sees the result of their brain signals in real time and adjusts accordingly.",
-    "difficulty": "research-level",
-    "one_liner": "A high-density thin-film micro-electrocorticography (micro-ECoG) array on human hand motor cortex captured direction-specific population activity that supported real-time two-dimensional cursor control, and dimensionality-reduction and permutation analyses tie directional encoding to both the timing and spatial coordination of that activity.",
-    "plain": "Brain-computer interfaces read brain signals to let people control things like a cursor, which can help people with paralysis. This paper reports that a very dense, thin electrode sheet resting on the surface of the brain, without going into it, carried information about which direction a person intended to move, not just how fast. Participants were able to steer a cursor in two dimensions in real time after a few minutes of training.",
-    "why": "Surface recordings were long thought to carry only movement speed, so showing directional content matters for whether less invasive, longer-lasting brain interfaces can offer intuitive control. The link to dynamical-systems models of motor control is a plausible research direction, but the text alone does not show how far these results generalise beyond the reported participants and task."
-   },
-   "abstract": "Brain-computer interfaces translate neural activity into control signals, restoring autonomy for people with paralysis. Electrocorticography, in which thin electrodes rest on the cortical surface without penetrating the brain, offers a promising path to long-term neural interfaces, yet prior surface recordings have not achieved continuous, intuitive directional cursor control. Prior approaches required indirect decoding strategies and achieved only modest performance, leading to a prevailing view that surface field potentials encode only movement speed, but not direction. Here we show that a high-density thin-film micro-electrocorticography array captures direction-specific population dynamics in human hand motor cortex that support real-time closed-loop two-dimensional cursor control after minutes of training. Moreover, dimensionality reduction and permutation analyses show that directional encoding depends jointly on the temporal evolution and spatial coordination of distributed population activity. These findings overturn the view that surface recordings lack directional content and extend dynamical-systems models of motor control, previously restricted to intracortical recordings, to mesoscopic population responses at the cortical surface, establishing a platform for the study of human motor computation and the development of clinical neural interfaces.",
    "source": "biorxiv"
   }
  ]

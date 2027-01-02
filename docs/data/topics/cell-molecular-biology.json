@@ -1,7 +1,56 @@
 {
  "slug": "cell-molecular-biology",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.29.777384",
+   "title": "Triclabendazole targets albendazole-insensitive stem cells of the fox tapeworm Echinococcus multilocularis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777384v1",
+   "authors": [
+    "Koike, A.",
+    "Bergmann, M.",
+    "Loos, J.",
+    "Zorn, P.",
+    "Brehm, K."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.29.777384 v1",
+   "primary_category": "cell biology",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Chemotherapy of alveolar echinococcosis (AE), caused by the metacestode of the fox tapeworm Echinococcus multilocularis, relies on benzimidazoles, particularly albendazole (ABZ), which display predominantly parasitostatic rather than parasiticidal activity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Chemotherapy of alveolar echinococcosis (AE), caused by the metacestode of the fox tapeworm Echinococcus multilocularis, relies on benzimidazoles, particularly albendazole (ABZ), which display predominantly parasitostatic rather than parasiticidal activity. We recently demonstrated that the somatic stem cells (germinative cells) of E. multilocularis retain their proliferative and regenerative capacity even after prolonged exposure to ABZ and preferentially express a potentially ABZ-resistant {beta}-tubulin isotype (Tub-2) carrying a tyrosine residue at position 200. Interestingly, Y200-containing {beta}-tubulin isotypes are also prominently expressed in the liver fluke Fasciola hepatica, against which the structurally distinct benzimidazole triclabendazole (TCBZ) displays pronounced activity. Here, using established in vitro cultivation systems for E. multilocularis metacestode vesicles and primary cells, we investigated the effects of TCBZ and its pharmacologically active sulfoxide metabolite (TCBZ-SX) on germinative cell function. In contrast to ABZ, both TCBZ and TCBZ-SX strongly impaired germinative cell proliferation under conditions in which the structural integrity of metacestode vesicles was largely maintained. Most importantly, parasite tissue exposed to either compound failed to regenerate metacestode vesicles even after prolonged cultivation in drug-free medium. The effects of TCBZ on germinative cells depended on both drug concentration and duration of exposure and were preceded by alterations in germinative cell morphology and mitotic activity. Furthermore, the pronounced inhibitory effect of TCBZ on germinative cell proliferation was maintained in the presence of ABZ. Importantly, the concentration of TCBZ-SX required to abolish parasite regeneration in vitro is within the range of peak plasma concentrations achievable in humans following administration of TCBZ at established therapeutic doses. Our findings demonstrate that the relative insensitivity of E. multilocularis stem cells to ABZ does not extend to all benzimidazoles and provide a rationale for the development of parasiticidal treatment regimens for AE based on the complementary activities of ABZ and TCBZ.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.775764",
+   "title": "Transcriptome profiling of ZZ and ZW testes following high-temperature-induced masculinization in a genotypically sex-determined zebrafish (Danio rerio) strain",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.775764v1",
+   "authors": [
+    "Valdivieso, A.",
+    "Wilson, C. A.",
+    "Piferrer, F.",
+    "Postlethwait, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.775764 v1",
+   "primary_category": "developmental biology",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Sex determination in fish is a complex process influenced by various genetic and environmental factors that sometimes leads to a mismatch between genotypic and phenotypic sex.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Sex determination in fish is a complex process influenced by various genetic and environmental factors that sometimes leads to a mismatch between genotypic and phenotypic sex. In zebrafish (Danio rerio), a model organism for studying vertebrate development, natural populations exhibit a ZW/ZZ sex-determination system with a sex-associated region on chromosome 4 (sar4). In ZZ individuals, gonads always develop into testes, but in ZW (or WW) zebrafish, elevated temperature during a critical period of gonadal development can cause individuals that would otherwise form ovaries to develop testes instead, making them neomale. Differences in gonadal gene expression between ZZ males (ZZm) and ZW neomales (ZWm) in zebrafish remain unknown. By exposing larvae to elevated temperatures during gonadal development (18 to 34 days post-fertilization, dpf), we assessed the molecular mechanisms underlying high-temperature-induced masculinization. Transcriptomics revealed that under control conditions (28C), ZZm and ZWm testes at 90 dpf exhibited nearly identical gene expression patterns, indicating that the W chromosome normally has minimal influence on the testicular transcriptome. Elevated temperatures (34C or 36C), however, induced family-specific transcriptional responses, with ZWm testes at 90 dpf showing partial retention of an oogenic transcriptomic signature. Variance partitioning analysis highlighted genotype as the dominant factor influencing gene expression variation, with ZZm testes enriched in male-specific metabolic pathways (e.g., PPAR signaling). Conversely, ZWm testes retained distinct oogenic signatures, including expression of eggshell genes and the oocyte gene bmp15. These findings underscore the interplay among genetic background, sex genotype, and environmental cues in shaping sex differentiation and reveal the residual feminizing influence of the W chromosome even in phenotypically male zebrafish, thereby advancing our understanding of sex-determination plasticity in vertebrates and its implications for reproductive biology.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.21.775928",
    "title": "Serotonergic Cells in Stem Cell-Derived Islets Are Transcriptionally Distinct from Intestinal Enterochromaffin Cells",
@@ -16,12 +65,12 @@
    "primary_category": "developmental biology",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Stem cell-derived islets (SC-islets) offer a promising source of insulin-producing {beta} cells for treating type 1 diabetes.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Stem cell-derived islets (SC-islets) offer a promising source of insulin-producing {beta} cells for treating type 1 diabetes.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Stem cell-derived islets (SC-islets) offer a promising source of insulin-producing {beta} cells for treating type 1 diabetes. However, this in vitro differentiation also generates an unintended population of stem cell-derived serotonergic islet cells (SC-SICs). Although these cells share canonical markers with intestinal enterochromaffin (EC) cells, their transcriptional identity and relationship to intestinal EC cells remain unclear. Here, we integrated single-cell and single-nucleus sequencing data from 15 human studies to characterize the transcriptional identity of SC-SICs. Across six SC-islet studies, 68-98% of SC-SICs met an expression threshold based on four canonical EC cell markers (TPH1, SLC18A1, FEV, and LMX1A) and calibrated using primary intestinal enteroendocrine cells. Despite this similarity, relative to primary intestinal EC cells, SC-SICs exhibited reduced expression of a 28-gene intestinal EC cell-enriched program and increased expression of a distinct 84-gene program enriched for synaptic pathways. These transcriptional differences were conserved across multiple stem cell lines and differentiation protocols and extended to comparisons with EC cells derived from human pluripotent stem cells through intestinal organoid differentiation. These distinctions persisted following transplantation or extended culture, even as canonical EC cell marker expression declined in most comparisons. Regulatory network analysis identified 23 candidate transcription factors with shared regulatory features across SC-SICs and intestinal EC cells. Together, these findings establish SC-SICs as a reproducible serotonergic endocrine state transcriptionally distinct from intestinal EC cells and challenge the interpretation of serotonergic cell formation as evidence of intestinal differentiation. Our findings provide a molecular framework for distinguishing changes in cell composition from changes in transcriptional identity during SC-islet differentiation and manufacturing.",
    "source": "biorxiv"
@@ -56,12 +105,12 @@
    "primary_category": "developmental biology",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Embryonic tissues are sculpted by collective cell deformations yet how these deformations are initiated and coordinated remains poorly understood.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Embryonic tissues are sculpted by collective cell deformations yet how these deformations are initiated and coordinated remains poorly understood.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Embryonic tissues are sculpted by collective cell deformations yet how these deformations are initiated and coordinated remains poorly understood. Epithelia are generally considered non-excitable, and their shape changes are thought to unfold slowly and continuously rather than through fast, propagating signals. Here, we show that epithelial folding can instead be driven by excitable dynamics, in which spontaneous multicellular calcium waves trigger bursts of tissue deformation. We reveal using high-speed imaging of human neural tube organoids that calcium waves arise specifically during folding morphogenesis and precede midline-directed tissue displacements. We find that IPR-dependent calcium release and gap junction-mediated wave propagation trigger zones of actomyosin-driven deformation, while mechanosensitive channels tune wave frequency. Optochemical calcium release is sufficient to induce deformation in healthy organoids but fails in spina bifida patient-derived organoids. Analogous calcium waves precede local tissue movements in chick embryos. Excitable calcium-mechanical coupling thus emerges as an organizing principle of embryonic morphogenesis.",
    "source": "biorxiv"
@@ -1801,86 +1850,6 @@
     "why": "Bone repair in dentistry and orthopaedics is a practical goal, and the paper reports that Rivenprost increased bone-related gene and protein markers more than PGE2 at concentrations as low as 1 nM in these cells. These are early cell-culture results only; the text does not show any effect in animals or patients, and mineralization was described as comparable to PGE2, so the clinical value is uncertain."
    },
    "abstract": "Introduction: Selective activation of the prostaglandin E2 (PGE2) receptor EP4 is anabolic in bone, but its effect on human dental pulp stem cells (hDPSCs) is unknown. Objective: To evaluate the effect of the EP4 agonist Rivenprost (ONO-4819) on the proliferation and osteoblastic differentiation of hDPSCs cultured in monolayer and on a collagen membrane, compared with PGE2. Methodology: hDPSCs were isolated from premolars and characterized by flow cytometry, and the 50% cytotoxic concentration (CC50) of each compound was determined. Cells were treated with Rivenprost or PGE2 (1 M and 1 nM) for 3 and 7 days in monolayer and on a porcine pericardium collagen membrane; osteoinduction medium (OIM) was the positive control. Proliferation, alkaline phosphatase (ALP) activity, mineralization (alizarin red, von Kossa), gene expression of RUNX2, osteocalcin (OCN), osterix (OSX), osteopontin and type I collagen (RT-qPCR), RUNX2, OCN, OSX and IBSP protein (immunofluorescence, Western blot) and cell morphology on the membrane (scanning electron microscopy, SEM) were evaluated. Results: The CC50 was 1.6 mM for PGE2 and 25 M for Rivenprost. In monolayer, both compounds transiently increased cell number on day 3. Rivenprost increased ALP activity on day 3, and all treatments increased alizarin red staining. On day 7 in monolayer, Rivenprost increased RUNX2 more than 150-fold and OCN about 200-fold, exceeding PGE2 and OIM, whereas OSX responded mainly to OIM. RUNX2 protein was more intense with Rivenprost. On SEM, Rivenprost-treated cells showed long dendrite-like filopodia, and cells treated with 1 nM PGE2 showed bleb-like surface protrusions. Conclusions: Rivenprost induced osteoblastic differentiation of hDPSCs more strongly than PGE2, increasing ALP activity and RUNX2 and OCN expression at concentrations as low as 1 nM, with comparable mineralization. The collagen membrane supported cell adhesion, where Rivenprost 1 nM produced the highest ALP activity and type I collagen expression.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.30.770157",
-   "title": "CUSSCO: A clearing method optimised for large and complex organoids",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770157v1",
-   "authors": [
-    "Verger, L.",
-    "Gauthier, V.",
-    "Moran, D.",
-    "Petrossian, D.",
-    "Admane, C.",
-    "Dvorak, N.",
-    "Edmonds, A.",
-    "Jones, K.",
-    "Damerau, A.",
-    "Blain, R.",
-    "Zebochin, I.",
-    "Foster, A. R.",
-    "Coles, M. C.",
-    "Buckley, C. D.",
-    "Dakin, S. G.",
-    "Hallou, A.",
-    "Monaco, C.",
-    "Denk, F.",
-    "Haniffa, M.",
-    "Alsaleh, G.",
-    "Progatzky, F."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.30.770157 v1",
-   "primary_category": "cell biology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Organoids: small 3D tissue models grown from stem cells in a dish.\n- Optical clearing: chemically treating tissue so it becomes transparent, letting light and microscopes see deep inside.\n- Refractive index: how strongly a material bends light; matching it across a sample reduces scattering that makes tissue look cloudy.\n- Whole-mount imaging: imaging an entire intact sample rather than thin slices.\n- Immuno-labelling: tagging specific proteins with antibodies that glow under a microscope.\n- Endogenous reporter fluorescence: natural glowing markers built into cells, which the method reportedly preserves.",
-    "difficulty": "intermediate",
-    "one_liner": "CUSSCO is a staining and optical clearing workflow using a new refractive-index matching reagent (OrganoRIM) that makes organoids up to about 3 mm across transparent enough for deep, high-resolution whole-mount imaging, with an extension (E-CUSSCO) to mouse organs and human biopsies.",
-    "plain": "Organoids are lab-grown miniature tissues, and the larger ones are opaque, so light cannot pass through them to show their inner structure. This paper describes a method that treats these samples with a special reagent so they become see-through, and then stains them so their cells can be imaged in three dimensions. The authors report that it works on organoids up to about 3 mm wide, and they also adapt it for whole mouse organs and human tissue samples.",
-    "why": "Existing clearing methods were mainly built for samples under about 300 micrometres, so larger organoids were hard to image throughout their volume. A protocol that works on millimetre-scale samples in about four days could help researchers study how cells interact and respond to exposures inside bigger models. The text describes these goals but does not show results beyond the stated size range, so the practical impact is best judged from the full paper."
-   },
-   "abstract": "Organoids are powerful three-dimensional (3D) models of human tissue development, homeostasis, and disease. Advances in organoid engineering, including increased cellular diversity, spatial organisation, and long-term maturation, have yielded larger, more complex structures, routinely reaching several hundred micrometres to multiple millimetres in diameter. While such organoids enable the study of intricate cell-cell interactions and responses to environmental exposures, existing optical clearing techniques are largely optimised for samples under ~300 um, and dedicated protocols allowing deep, high-resolution whole-mount imaging in these larger models remain lacking. Here, we describe a Combined User-Friendly Strategy for the Staining and Clearing of large Organoids (CUSSCO). This clearing protocol leverages a novel refractive-index matching reagent, OrganoRIM, to enable efficient optical clearing of organoids up to ~3 mm in diameter. This low-toxicity approach is compatible with diverse organoid types, preserves endogenous reporter fluorescence, supports immuno-labelling and requires only 4 days from sample fixation to imaging. We further extend the workflow to whole murine organs and human biopsies through E-CUSSCO. Together, CUSSCO and E-CUSSCO provide flexible and scalable optical clearing workflows for large organoids, murine and human tissues, enabling high-resolution 3D imaging across increasingly complex biological systems, supporting investigations of tissue organisation, cellular interactions and responses to environmental perturbations.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.30.770122",
-   "title": "Ubiquitination of non-muscle myosins restricts pre-ciliary vesicle transport to determine cilium size",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770122v1",
-   "authors": [
-    "Mukhopadhyay, U.",
-    "Ebnicher, G.",
-    "Aufdermauer, J.",
-    "Adams, M.",
-    "Gharbi, S.",
-    "Husnjak, K.",
-    "Boskovic, M.",
-    "Maischein, H.-M.",
-    "Buettner, C.",
-    "Rettel, M.",
-    "Stein, F.",
-    "Ghezellou, P.",
-    "Parmar, B.",
-    "Mosler, T.",
-    "Muench, C.",
-    "Garcia-Saez, A. J.",
-    "Stainier, D. Y. R.",
-    "Dikic, I.",
-    "Bhogaraju, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.30.770122 v1",
-   "primary_category": "cell biology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Primary cilia: single, immobile hair-like projections on most cells that act as signaling hubs; their length matters.\n- Pre-ciliary vesicles: small membrane bubbles carried to the base of the cilium, where they assemble into the cilium.\n- Myosins: motor proteins that move cargo along cell tracks; MYH9/10 are non-muscle forms.\n- Ubiquitination: attaching a small protein tag (ubiquitin) to a protein, often marking it for degradation; UBE4B is an enzyme that does this.\n- Degron: a tag that allows rapid, controlled depletion of a protein, used here to remove UBE4B acutely.\n- Ciliopathies: human disorders caused by defective cilia; zebrafish are used as a whole-animal model.",
-    "difficulty": "research-level",
-    "one_liner": "UBE4B-mediated ubiquitination and turnover of non-muscle myosins MYH9/10 limits delivery of pre-ciliary vesicles to the ciliary base, thereby setting primary cilium length in cells and zebrafish.",
-    "plain": "Cells build small hair-like antennae called cilia, and the paper asks how a cell keeps these from growing too long. The authors found that an enzyme, UBE4B, tags a motor protein (MYH9/10, a non-muscle myosin) tagging it for breakdown, which limits how many membrane bubbles reach the base of the cilium. When UBE4B was lost, cilia grew two to three times longer than normal, and removing the myosin reversed this; in zebrafish, losing ube4b produced longer cilia and left-right patterning defects.",
-    "why": "It suggests a specific molecular brake on how much material an organelle receives, which may matter for understanding ciliopathies, human developmental disorders linked to cilia. The text does not show how directly these findings apply to human disease, so that connection remains a hypothesis."
-   },
-   "abstract": "Organelle growth and size are precisely controlled by coordinated delivery and assembly of cellular cargo, yet how cells restrict cargo supply to prevent excessive organelle growth remains poorly understood. Here, we use primary cilia, dynamic signaling organelles, whose assembly and growth depend on the delivery of pre-ciliary vesicles, as a model for addressing this question. We identify ubiquitin-dependent regulation of non-muscle myosins, MYH9/10, as a conserved mechanism that actively controls pre-ciliary vesicle delivery to determine cilium size. UBE4B mediated ubiquitination and turnover of MYH9/10 limits pre-ciliary vesicle transport to the ciliary base, thereby preventing excessive ciliary growth. Loss or acute degron mediated depletion of UBE4B nearly doubles the pre-ciliary vesicle accumulation at the ciliary base and produces cilia that are two- to threefold longer than normal. Depletion of MYH9/10 rescues the excessive ciliary growth caused by UBE4B loss, establishing UBE4B-MYH9/10 pathway as a critical regulator of cilium size. Overexpression of wild type, but not catalytically-inactive, UBE4B abolishes ciliogenesis. In zebrafish, ube4b-deficiency causes elongation of primary and motile cilia across multiple tissues, including nodal cilia, accompanied by ciliopathy-associated developmental abnormalities such as left-right patterning defects. Together, our findings identify ubiquitin dependent regulation of trafficking motors as a conserved mechanism to actively regulate organelle size and development.",
    "source": "biorxiv"
   }
  ]

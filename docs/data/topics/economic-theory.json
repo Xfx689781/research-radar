@@ -1,7 +1,52 @@
 {
  "slug": "economic-theory",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50597",
+   "title": "Games with Reprogrammable Agents",
+   "url": "https://arxiv.org/abs/2612.50597",
+   "authors": [
+    "Daniele Condorelli"
+   ],
+   "label": "arXiv:2612.50597v1",
+   "primary_category": "econ.TH",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "I develop a game-theoretic framework for agents that, like AI systems, can be reprogrammed by others or reprogramme themselves.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "I develop a game-theoretic framework for agents that, like AI systems, can be reprogrammed by others or reprogramme themselves. Each player's program specifies its objective, permitted moves and the rule governing its replacement. Reprogramming occurs during play, and players evaluate prospective changes under their current objectives. Suppose an AI decides whether to allow a principal to reprogramme it. By committing to a lottery over programs and her own plans, the principal can attain in some equilibrium the best payoff from randomising over both players' plans subject only to the AI's participation constraint under its original objective. I also give conditions for attaining the bound in every equilibrium. Without commitment, reprogramming can make the principal's plan credible by changing how the AI responds if she deviates. Two examples illustrate the role of information in the design of human oversight. In the first, the timing of the AI's private information determines whether the human prefers to change its objective or prescribe its action. In the second, using a test to decide whether to reprogramme the AI makes the test less informative but improves the AI's behaviour at deployment.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50758",
+   "title": "Finite Menus and Uniform Random Pricing: Optimal Design under Distributional Ambiguity",
+   "url": "https://arxiv.org/abs/2612.50758",
+   "authors": [
+    "Xinyi Yin",
+    "Lijian Lu",
+    "Jin Qi",
+    "Houcai Shen"
+   ],
+   "label": "arXiv:2612.50758v1",
+   "primary_category": "econ.TH",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "A seller facing distributional ambiguity can approve a short list of prices and choose how often to quote each one, or authorize a range and draw uniformly within it.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A seller facing distributional ambiguity can approve a short list of prices and choose how often to quote each one, or authorize a range and draw uniformly within it. How many prices does the seller need to match the worst-case expected revenue of the best uniform draw? We characterize the unique optimal interval under two forms of demand information. For a continuous reference distribution with full support and strictly unimodal posted-price revenue, one monotone equation determines the interval at every interior Wasserstein radius. With a known mean strictly between the support bounds, the solution is explicit. In both settings, optimal uniform random pricing strictly outperforms every two-price menu. For each menu size of three or more, the ranking reverses exactly once as the radius increases around a uniform reference or as the known mean increases. The menu wins above the critical radius and below the critical mean. We derive sharp asymptotics for the number of prices needed to match the guarantee. Supporting results identify when retained moment information makes uniformity optimal and how valuation atoms destabilize menus fitted from estimated means. Using Ghana water filter bids, we compare conditional guarantees and expected out-of-sample payments, including under a shared revenue floor on a common currency grid. These results clarify format choice given retained information, the authorized pricing protocol, and required revenue protection.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50216",
    "title": "Voting via Copulas",
@@ -14,12 +59,12 @@
    "primary_category": "econ.TH",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "This paper introduces a new family of voting rules, voting via copulas, where the social planner adapts the device of copula in statistics that models dependence relations in a multivariate distribution, to aggregate marginal distributions selected by given marginal voting schemes into a joint distr…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper introduces a new family of voting rules, voting via copulas, where the social planner adapts the device of copula in statistics that models dependence relations in a multivariate distribution, to aggregate marginal distributions selected by given marginal voting schemes into a joint distr…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper introduces a new family of voting rules, voting via copulas, where the social planner adapts the device of copula in statistics that models dependence relations in a multivariate distribution, to aggregate marginal distributions selected by given marginal voting schemes into a joint distribution for each preference profile. The main result shows that under multidimensional single-peaked preferences, a random social choice function (RSCF) is unanimous, invariant and strategy-proof if and only if it is a voting via a copula. Analogous results are also established for the case of separable preferences, where the equal generalized random dictatorship turns out to be the unique strategy-proof RSCF that satisfies the desirable properties of unanimity, anonymity and invariance.",
    "source": "arxiv"
@@ -35,12 +80,12 @@
    "primary_category": "econ.TH",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Sellers often contract with buyers before buyers learn their valuations, but observed contracts are usually simpler than the theory of Bayesian sequential screening predicts.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Sellers often contract with buyers before buyers learn their valuations, but observed contracts are usually simpler than the theory of Bayesian sequential screening predicts.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Sellers often contract with buyers before buyers learn their valuations, but observed contracts are usually simpler than the theory of Bayesian sequential screening predicts. To explain this gap, we study a sequential-screening environment in which the seller knows the buyer's initial willingness to pay and the distribution of his final valuation (demand), but not how the buyer learns. The seller maximizes her worst-case profit over all information structures consistent with what she knows. Under natural conditions on cost and the shape of demand, a single refund contract that the buyer always accepts is essentially the unique robustly optimal mechanism. When these conditions fail, a menu of non-refundable and refundable contracts can dominate all single refund contracts. We quantify how much the seller gains from knowing how the buyer learns and show that this knowledge can also raise total welfare.",
    "source": "arxiv"
@@ -854,48 +899,6 @@
     "why": "The work offers a way to design incentive schemes when the designer's knowledge of preferences is limited to observed behavior, rather than assuming a specific prior distribution. The text suggests links to robust mechanism design and revealed preference analysis, but its wider practical relevance is not evident from the abstract alone."
    },
    "abstract": "This paper develops a data-driven approach to multidimensional screening. The principal observes a population of decision makers each choose from a finite number of exogenously-specified sets of allocations, and her beliefs about the agent's preferences are informed by this data. In our model, there are a multiplicity of preference distributions that are consistent with the principal's observations. Rather than assign privilege to any one distribution, she evaluates mechanisms by computing their worst-case payoff against the set of distributions that are compatible with the choice data. We show that there are circumstances in which the principal can do better than using a mechanism that recreates one of the choice environments in her data set, even if she has no information about the agent's preferences beyond what is implied by the data. More broadly, we allow for arbitrary domains of preferences, and identify conditions under which update mechanisms that use only allocations that are vertically differentiated from the allocations in the principal's data set are optimal.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01319",
-   "title": "Betweenness-based comparability and independence of irrelevant alternatives",
-   "url": "https://arxiv.org/abs/2612.01319",
-   "authors": [
-    "Hidekazu Anno"
-   ],
-   "label": "arXiv:2612.01319v1",
-   "primary_category": "econ.TH",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Social welfare function: a rule that turns individual rankings of options into one group ranking.\n- Arrow's independence of irrelevant alternatives (IIA): the group's ranking of two options should depend only on individuals' rankings of those two, not on other options.\n- Betweenness preferences (Grandmont, 1978): a way of comparing sets of options (lotteries) where a mix of two options is ranked between them, rather than assuming the standard expected-utility form.\n- Comparability: a condition on whether preferences over options can be compared at all.\n- Strategy-proofness: no agent gains by misreporting their true preferences.\n- Non-imposition: every ranking of options is achievable by some profile of individual preferences.\n- Dictatorial / null rules: a dictatorial rule follows one fixed agent's preferences; a null rule ignores preferences altogether.\n- Wilson's theorem: a classic result characterizing social welfare functions that satisfy IIA with non-imposition.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies social welfare functions when agents compare alternatives via betweenness preferences, introducing a one-sided comparability condition that implies Arrow's independence of irrelevant alternatives and connecting it to strategy-proofness and Wilson's characterization.",
-    "plain": "This paper is about how a group can combine the preferences of its members into one group ranking when each member's preferences are of a particular kind, called betweenness. The authors propose a new condition, \"one-sided comparability,\" and show that it by itself guarantees a well-known fairness property from social choice theory: whether the group ranks two options does not depend on unrelated options. They also work out which group decision rules satisfy this condition together with other requirements.",
-    "why": "Arrow's independence of irrelevant alternatives is a central property in social choice, so showing that a weaker-looking comparability condition is enough to imply it, and relating it to strategy-proofness, clarifies how these properties fit together. The text does not discuss applications, so its wider significance beyond this theoretical setting is unclear."
-   },
-   "abstract": "We study preference aggregation when agents compare social preferences using betweenness (Grandmont, 1978). We introduce a new comparability condition, one-sided comparability, and show that it alone implies Arrow's independence of irrelevant alternatives. Building on Wilson's theorem, we characterize social welfare functions satisfying one-sided comparability and non-imposition. We further establish that a social welfare function satisfies strong strategy-proofness and non-imposition if and only if it is strongly dictatorial or null. Consequently, under non-imposition, one-sided comparability is equivalent to independence of irrelevant alternatives on the strict preference domain and to strong strategy-proofness on the weak preference domain.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01355",
-   "title": "Betweenness-based comparability and dictatorship: Two-agent case",
-   "url": "https://arxiv.org/abs/2612.01355",
-   "authors": [
-    "Hidekazu Anno"
-   ],
-   "label": "arXiv:2612.01355v1",
-   "primary_category": "econ.TH",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Social ordering: a complete ranking of options chosen to represent a group.\n- Unanimity: if everyone strictly prefers one option, the group must too.\n- Dictatorship: the group ranking always matches one specific person's ranking.\n- Betweenness (Grandmont, 1978): a relation where one option is \"between\" two others in a preference ordering, used here to compare social orderings.\n- Comparability: a condition requiring that the relevant orderings can be compared under the stated rule.\n- Arrow-style impossibility results: a family of theorems showing that reasonable aggregation rules often force dictatorship.",
-    "difficulty": "research-level",
-    "one_liner": "In the two-agent case, the paper shows that a comparability condition on betweenness-based social preferences, together with unanimity, implies that one agent must be a dictator.",
-    "plain": "This paper asks how a group of people with different rankings of options can combine them into one group ranking. It studies a setting where each person's comparison of rankings follows a \"betweenness\" rule, meaning one ranking lies between two others. The main result is that, with only two people, a comparability requirement plus unanimity forces the group ranking to follow just one person's view.",
-    "why": "Results of this kind, where a fairness-style requirement collapses into dictatorship, mark the limits of what democratic-style aggregation can achieve. The text does not say how far the result extends beyond two agents, so its wider reach is unclear."
-   },
-   "abstract": "We study preference aggregation when agents compare social orderings based on betweenness (Grandmont, 1978). Our main theorem establishes that a comparability condition combined with unanimity implies dictatorship when the number of agents is two.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,50 @@
 {
  "slug": "topology",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49362",
+   "title": "Note on the algebraic topology of a pair $(X,\\xi\\in H^1(X;\\mathbb R))$",
+   "url": "https://arxiv.org/abs/2612.49362",
+   "authors": [
+    "Dan Burghelea"
+   ],
+   "label": "arXiv:2612.49362v1",
+   "primary_category": "math.AT",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "For a direct system parametrized by $t\\in \\mathbb R$ one refers to $J$ as the map from the inverse limit to the direct limit of the system.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "For a direct system parametrized by $t\\in \\mathbb R$ one refers to $J$ as the map from the inverse limit to the direct limit of the system. In this note one considers the systems generated in the $r$-dimensional homology with coefficients in the field $\\kappa$ by a pair $(X, \\xi \\in H^1(X;\\mathbb R))$, where $X$ is a compact ANR, for which the linear map $J$ is a well-defined homotopy invariant of the pair $(X,\\xi)$, denoted by $J^\\xi_r$, and one calculates it in more familiar terms. As pointed out in the errata \\cite{B2} to \\cite{B}, the main result of \\cite{B} holds true provided the cohomology class $\\xi$ of the \"topological closed one\"-form $\\omega$ satisfies the conclusion of main Theorem of this note.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50424",
+   "title": "Persistent simplicial LS-Category and Topological Complexity",
+   "url": "https://arxiv.org/abs/2612.50424",
+   "authors": [
+    "Navnath Daundkar",
+    "Priyavrat Deshpande"
+   ],
+   "label": "arXiv:2612.50424v1",
+   "primary_category": "math.AT",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "In this paper, we introduce and study a persistent variant of simplicial LS-category.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In this paper, we introduce and study a persistent variant of simplicial LS-category. We first establish several computational tools for simplicial LS-category by obtaining both upper and lower bounds. In particular, for clique complexes of graphs, we establish an upper bound in terms of the number of facets of their cores. We also obtain lower bounds by introducing the notion of weighted essential simplicial category, which is inspired by the role of cohomology class weights in the classical (continuous) setting. We then develop the basic theory of persistent simplicial LS-category and conclude with some preliminary results and observations concerning persistent simplicial topological complexity.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50916",
    "title": "Report on the first Jane Street Math+AI Workshop",
@@ -27,12 +70,12 @@
    "primary_category": "math.AT",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "From November 30 to December 11, 2026, a group of 18 mathematicians in algebraic geometry and algebraic topology gathered at Jane Street in New York to explore interactions between mathematics research and advanced AI capabilities.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "From November 30 to December 11, 2026, a group of 18 mathematicians in algebraic geometry and algebraic topology gathered at Jane Street in New York to explore interactions between mathematics research and advanced AI capabilities.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "From November 30 to December 11, 2026, a group of 18 mathematicians in algebraic geometry and algebraic topology gathered at Jane Street in New York to explore interactions between mathematics research and advanced AI capabilities. This report, inspired by Oberwolfach Reports, compiles thirteen mathematical articles, ranging from traditional papers to non-traditional contributions, which showcase some of the work done during the two weeks. Also included are prefaces that explain the motivations and goals for the program as well as the technology used.",
    "source": "arxiv"
@@ -52,12 +95,12 @@
    "primary_category": "math.AT",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "A pair of vectors $x, y$ in $\\mathbb{R}^n$ can be identified with the $n$-element point cloud $\\{(x_i, y_i)\\}_{i=1}^n$ of the plane.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A pair of vectors $x, y$ in $\\mathbb{R}^n$ can be identified with the $n$-element point cloud $\\{(x_i, y_i)\\}_{i=1}^n$ of the plane.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A pair of vectors $x, y$ in $\\mathbb{R}^n$ can be identified with the $n$-element point cloud $\\{(x_i, y_i)\\}_{i=1}^n$ of the plane. We study the kernel of the map induced in persistent homology by projecting this set onto the diagonal, for various choices of scalar product on the plane. Taking the stable rank of this kernel, a stabilization of its minimal number of generators, yields a generalized premetric on $\\mathbb{R}^n$. We give an efficient algorithm for computing it, demonstrate its use, show experimentally that it often satisfies the triangle inequality, and relate it to the Pearson correlation.",
    "source": "arxiv"
@@ -896,49 +939,6 @@
     "why": "It settles an open question posed by Nariman and extends a related result on Pontryagin classes to smooth sphere bundles. The text does not show wider applications, so its reach beyond this line of work is unclear."
    },
    "abstract": "Monod and Nariman proved that the Euler class and the first Pontryagin class for foliated oriented $S^3$-bundles are unbounded, and Nariman asked whether the Euler class is hyperbolic in the sense of Gromov. In this paper, we prove the weak boundedness of the Euler class for foliated oriented sphere bundles. As a corollary, we obtain the hyperbolicity of the Euler class, which answers the question of Nariman. We also prove the weak boundedness, and hence the hyperbolicity, of the Pontryagin classes for foliated oriented smooth sphere bundles.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00575",
-   "title": "Decomposing Persistence Modules Efficiently in Theory and Practice",
-   "url": "https://arxiv.org/abs/2612.00575",
-   "authors": [
-    "Tamal K. Dey",
-    "Maksim Lavrenko"
-   ],
-   "label": "arXiv:2612.00575v1",
-   "primary_category": "math.AT",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Persistence module: an algebraic structure that records how topological features (such as loops or clusters) appear and disappear across a sequence of scales.\n- Indecomposable: a piece that cannot be split further into smaller independent parts; a decomposition writes the module as a direct sum of such pieces.\n- Presentation: a description of a module by generators (basic elements) and relations (rules they satisfy), usually given as a matrix.\n- Grade: the scale or position at which a generator appears.\n- Finite field: a number system with finitely many elements, here used for computation.\n- Polynomial-time vs exponential: polynomial time means running cost grows at a manageable rate with input size; exponential means it grows explosively.\n- Meat-Axe and AIDA: named algorithms/software; Meat-Axe is general-purpose, AIDA was designed for topological data analysis.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives polynomial-time preprocessing and a refined grading that let the AIDA algorithm decompose finitely generated persistence modules over a fixed finite field, with experiments reported as several times faster than the prior state of the art.",
-    "plain": "The paper is about sorting a large, tangled algebraic object, called a persistence module, into its simplest independent pieces, which is a core step in topological data analysis of shape-like data. The existing general-purpose software is slow on typical large inputs, and a faster method from the same field has a cost that grows exponentially with a parameter tied to how many relations share the same grade. The authors add polynomial-time preprocessing that splits the input and sets aside pieces that are already simple, then makes the remaining pieces easier to handle so the faster method can finish the job.",
-    "why": "Decomposing persistence modules is a bottleneck for software used in topological data analysis, so a speedup of the reported size could matter to practitioners. The text reports experimental speedups of several times over the state of the art, but I cannot judge from the abstract alone how broadly these gains hold across other inputs."
-   },
-   "abstract": "We consider the problem of computing a decomposition of a finitely generated persistence module into indecomposables from its presentation. Over a fixed finite field, a polynomial-time algorithm for the problem is known, but the existing general-purpose software (Meat-Axe) runs slowly on typical large inputs in topological data analysis (TDA). On the other hand, a recent algorithm (AIDA) designed in topological data analysis runs much faster in practice but has exponential complexity in terms of a parameter dictated by the maximum number of relations sharing a grade. This exponential dependence slows down its associated software when this parameter reaches a modest value. We propose polynomial-time preprocessing techniques that split the input module into smaller direct summands and identify summands that are already indecomposable. For each remaining summand, we compute a change of generator basis and refine its grading to make the generator grades distinct while preserving an indecomposable decomposition. Applying AIDA to the resulting anti-transposed matrices then recovers the remaining indecomposables in polynomial time. Our experiments show that this entire polynomial-time pipeline beats the state of the art severalfold.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00495",
-   "title": "Cup-length of oriented Grassmann manifolds $\\widetilde G_{n,4}$",
-   "url": "https://arxiv.org/abs/2612.00495",
-   "authors": [
-    "Antonije Suboti\\'c"
-   ],
-   "label": "arXiv:2612.00495v1",
-   "primary_category": "math.AT",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Manifold: a space that locally looks like ordinary Euclidean space, such as a sphere or torus.\n- Grassmann manifold G_{n,k}: the space of all k-dimensional flat planes through the origin in n-dimensional space; the oriented version G̃_{n,k} also records a direction (orientation) on each plane.\n- Cohomology: an algebraic bookkeeping system that assigns rings of invariants to a space and detects its shape.\n- Z_2 coefficients: calculations done using only the numbers 0 and 1, where 1+1=0.\n- Cup product: a way of multiplying cohomology classes; the cup-length is the longest nonzero product of positive-degree classes.",
-    "difficulty": "research-level",
-    "one_liner": "The paper computes the exact Z_2-cup-length of the oriented Grassmannian G̃_{n,4} (oriented 4-planes in R^n) for every n ≥ 4.",
-    "plain": "This paper is about a geometric shape called the oriented Grassmann manifold: the space of all ways to pick a flat 4-dimensional slice through the origin of n-dimensional space, with a direction assigned to it. The author works out a precise number, the \"cup-length,\" which measures how many nontrivial algebraic features of the shape can be multiplied together before the product vanishes. The result gives the exact value of this number for every size of ambient space with n at least 4.",
-    "why": "Cup-length is a standard invariant that gives lower bounds on how complicated a space is, so an exact value for this family of spaces is a concrete addition to the known calculations. The text does not say what further applications it has, so its wider significance is unclear from the text alone."
-   },
-   "abstract": "In this paper we calculate the exact value of the $\\mathbb{Z}_2$-cup-length of the Grassmann manifold $\\widetilde G_{n,4}$ of oriented $4$-planes in $\\mathbb R^n$ for all $n\\ge 4$.",
    "source": "arxiv"
   }
  ]

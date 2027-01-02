@@ -1,7 +1,37 @@
 {
  "slug": "cancer-biology",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.25.776543",
+   "title": "Epigenetic Cooperation between NSD2 and BRD2 Drives Malignant Cell States in Glioblastoma",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776543v1",
+   "authors": [
+    "Lu, B.",
+    "Yu, Q.",
+    "Solanki, M.",
+    "Zhang, S.",
+    "Sheregar, S. L.",
+    "Haddadin, L.",
+    "Wong, A.",
+    "Furnari, F.",
+    "Vasciaveo, A.",
+    "Sun, X."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.25.776543 v1",
+   "primary_category": "cancer biology",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Glioblastoma (GBM) is a devastating brain malignancy characterized by extensive cellular plasticity and therapeutic resistance.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Glioblastoma (GBM) is a devastating brain malignancy characterized by extensive cellular plasticity and therapeutic resistance. However, the epigenetic mechanisms sustaining aggressive malignant cellular states remain poorly understood. Here, we identify a proliferative hybrid cell state combining neural progenitor and mesenchymal features, characterized by elevated expression of the histone methyltransferase NSD2. Unbiased functional genetic screens reveal NSD2 as a preferential epigenetic dependency in GBM. Mechanistically, proximity proteomics uncovers the BRD2 as a molecular partner of NSD2, and together they extensively co-occupy genomic regulatory regions and cooperatively maintain chromatin accessibility and mesenchymal transcriptional programs. Moreover, NSD2 sustains BRD2 protein stability by limiting its proteasomal degradation, revealing an additional mechanism underlying their functional cooperation. Genetic disruption of either regulator suppresses mesenchymal transcriptional programs, impairs GBM proliferation and tumor growth, and prolongs survival in orthotopic xenograft models. Analysis of independent patient cohorts further associates the neural progenitor/mesenchymal hybrid phenotype with elevated NSD2 and BRD2 expression and shorter overall survival. Collectively, our findings uncover a previously unrecognized partnership between two epigenetic regulators that sustains malignant cellular identity and tumor fitness, establishing the NSD2-BRD2 axis as a promising therapeutic vulnerability and highlighting the potential of targeting the epigenetic machinery underlying GBM heterogeneity and plasticity.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.30.777463",
    "title": "A branching-process analysis of cancer relapse risk across treatment schedules",
@@ -14,12 +44,12 @@
    "primary_category": "cancer biology",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Background: Cancer relapses from rare cells that resist drugs or evade immune recognition, yet treatment schedules are usually judged by tumour burden and are rarely compared at equal drug exposure.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Cancer relapses from rare cells that resist drugs or evade immune recognition, yet treatment schedules are usually judged by tumour burden and are rarely compared at equal drug exposure.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Cancer relapses from rare cells that resist drugs or evade immune recognition, yet treatment schedules are usually judged by tumour burden and are rarely compared at equal drug exposure. Methods: We built a stochastic branching-process model with eight cancer-cell genotypes defined by resistance to a cytotoxic drug, compensation of the growth cost of resistance and immune evasion, under cytotoxic, cytostatic and immune pressures. We compared constant, split, front-loaded and pulsed schedules on four objectives: escape of lineages arising during treatment, survival of cells present at the start, expected tumour burden at the end of treatment, and escape under a bone-marrow toxicity limit. We also extended the model to make predictions given a dynamic immune compartment and limited drug penetration in a large tumour. Mathematical Results. Cancer relapse risk, measured in our model as the escape risk, is exactly additive across genotypes. We show that it is the sum of the number of cells of each genotype multiplied by the genotype weight. Tumours of equal burden but different clonal composition can therefore rank treatment schedules. For resistant lineages arising during treatment, constant drug administration is optimal at the equal drug exposure when the kill curve is concave. We proved this prediction for a single genotype and confirmed it in all simulations. For a single genotype already present at the start of treatment, front-loading is optimal when constraints depend only on total amounts. When multiple therapeutic agents share drug-free intervals rather than being alternated, the escape risk is higher at the same average killing pressure. If intermediate genotypes die out rather than expand, the expected number of newly established resistant lineages scales as N{nu}k, where N is the cancer cell number, {nu} is the mutation probability per division and k is the number of mutations needed. A poorly perfused region of a tumour wider than ({pi}/2) D/{gamma}, where D is cell diffusivity and {gamma} the local net growth rate, is guaranteed to sustain a resistant population regardless of the treatment schedule. Drug penetration can therefore override the scheduling rules. Whether pulsed dosing is better under a bone-marrow toxicity limit depends on the relationship between the dosing period and the host recovery rate. Biological Implications: Two tumours with the same burden can have different relapse risks and the risk varies with clonal composition. Splitting a fixed dose into smaller more frequent doses reduces the escape risk when the kill curve is concave. When pre-existing resistant cells are suspected, front-loading the drug concentration lowers the escape risk. An alternating schedule ensures that one drug is active while the other is paused and thus prevents escape in multiple therapies, especially when both drug concentration are low. A clinical trial that matches total drug exposure between schedules and estimates clonal composition can validate these predictions.",
    "source": "biorxiv"
@@ -48,12 +78,12 @@
    "primary_category": "cancer biology",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Immunotherapy has transformed cancer care, yet durable responses remain limited by tumor-intrinsic resistance and immunosuppressive microenvironments.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Immunotherapy has transformed cancer care, yet durable responses remain limited by tumor-intrinsic resistance and immunosuppressive microenvironments.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Immunotherapy has transformed cancer care, yet durable responses remain limited by tumor-intrinsic resistance and immunosuppressive microenvironments. This challenge is particularly pronounced in acute myeloid leukemia (AML), where relapse is common and strategies to enhance T-cell-mediated antileukemic activity remain limited. Small-molecule inhibitors (SMIs) offer an underexplored opportunity to modulate intracellular signaling pathways that regulate both leukemic cell survival and immune function, but their effects across tumor and immune compartments remain poorly understood. Here, we applied an integrated single-cell functional precision medicine framework to characterize responses to SMIs in primary AML blood and bone marrow samples. Using complementary flow cytometry and imaging-based assays, we simultaneously quantified signaling activity, leukemic cell death, and T-cell proliferation in distinct cellular compartments following drug perturbation. Functional profiling identified spleen tyrosine kinase (SYK) inhibition as a dual-function modulator that suppressed SYK phosphorylation, induced leukemic cell death, and enhanced T-cell proliferation, particularly in samples with low baseline proliferative capacity. The SYK inhibitors entospletinib and lanraplenib elicited immunomodulatory effects comparable to those of PD-1 blockade, but in partially distinct patient subsets. Integration with genomic profiling further revealed greater sensitivity to SYK inhibition in NPM1-mutant AML. These findings demonstrate the utility of single-cell functional profiling for resolving coordinated tumor-immune cell-specific responses that may be obscured by conventional bulk drug-screening approaches. They identify SYK inhibition as a candidate strategy to combine antileukemic and immunomodulatory effects and support the use of functional and molecular biomarkers to guide therapeutic selection for AML patients.",
    "source": "biorxiv"
@@ -1845,93 +1875,6 @@
     "why": "It links a bacterial metabolite to a specific stress-response pathway and to metastasis, which may suggest new targets for colorectal cancer research. The text is an abstract only, so the strength of the evidence, the size of the effects and whether the findings apply to patients remain unclear."
    },
    "abstract": "Background and aims: Colorectal cancer (CRC) progression is shaped by inflammatory and metabolic stress responses, yet how metabolic products of CRC-associated bacteria modulate stress-adaptive programs in malignant cells remains incompletely understood. Given the roles of Nrf2 and ATF3 in tumor-cell adaptation to stress, we investigated whether Fusobacterium nucleatum (Fn) engages these stress responses through bacterial metabolic effectors and influences CRC progression. Methods: Human CRC transcriptomic and microbial data were analyzed for Nrf2- and ATF3-associated stress-response signatures. Fn-CRC cell co-culture, ATF3-guided activity-based fractionation, and untargeted metabolomics were used to identify bioactive bacterial metabolites. Metabolic and tumor-associated phenotypes were assessed in CRC cells, patient-derived organoids, and a germ-free and a gnotobiotic mouse model of liver metastasis. Results: Nrf2- and ATF3-associated stress-response signatures were increased in primary CRC compared with adjacent tissue and showed positive associations with Fusobacterium abundance within primary tumors. Activity-guided metabolite discovery revealed 2-hydroxybutyric (2-HB) acid as a candidate Fn-derived metabolite that induced ATF3 expression in CRC cells. Threonine supplementation increased 2-HB abundance and ATF3-inducing activity of Fn-conditioned medium. 2-HB enhanced mitochondrial respiration and tumor-cell migration. In germfree and gnotobiotic mice, Fn colonization and 2-HB administration increased hepatic metastatic burden after splenic tumor cell injections. Fn colonization was accompanied by increased 2-HB abundance in intestinal samples and plasma. 2-HB induced ATF3 expression in patient-derived CRC organoids, but not in non-malignant colonic cell models. Discussion: In this study we identified 2-HB as a Fn-associated metabolic effector that engages tumor-cell stress responses and promotes phenotypes associated with CRC progression, linking bacterial metabolism to malignant-cell adaptation and metastatic outgrowth. Keywords: microbial metabolism; ATF3; tumor-microbiota interactions; stress response",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.22.767511",
-   "title": "Astrocyte-mediated immune shielding protects melanoma brain metastases from microglia/macrophage induced Interferon stress and metabolic collapse",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.767511v1",
-   "authors": [
-    "Herrero, A.",
-    "Chen, Y.",
-    "Soria, F.",
-    "Armendariz-Burgoa, E.",
-    "Xiong, Z.",
-    "Ha, T.",
-    "Boyano, M.",
-    "Nguyen, Q.",
-    "Arteta, B.",
-    "Benedicto, A."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.22.767511 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Brain metastasis: cancer that has spread from another site, here melanoma (a skin cancer), into the brain.\n- Tumor microenvironment: the surrounding tissue and cells that a tumor interacts with, which can help or hinder it.\n- Astrocytes: star-shaped support cells of the brain that normally maintain nerve tissue but can be recruited by tumors.\n- Microglia/macrophages: immune cells of the brain and body that can engulf debris and attack threats.\n- Interferon response: a set of immune signals that alert cells to viral or other threats and can slow their growth.\n- p53 pathway: a cell's built-in stress and damage response that can halt cell division.\n- Transgenic mouse model: a mouse engineered to carry a specific genetic change, allowing researchers to target particular cells.\n- Spatial transcriptomics: a method that measures which genes are active in each location within a tissue slice.",
-    "difficulty": "research-level",
-    "one_liner": "In a transgenic mouse model of intracranial melanoma, selective depletion of tumor-reactive proliferating astrocytes (TARA) reduced tumor growth, shifted the brain microenvironment toward inflammatory microglia/macrophages, and induced interferon and p53 stress responses in cancer cells, as reported in a preprint.",
-    "plain": "Melanoma that spreads to the brain grows poorly controlled, and nearby support cells in the brain, called astrocytes, appear to help it grow. This preprint tests what happens when a specific group of dividing, tumor-responsive astrocytes is removed in mice, and reports that tumors then grew much less, with immune cells in the brain becoming more active against the cancer.",
-    "why": "The work suggests that the brain's support cells can shield tumors from immune attack, which could point to new ways of treating brain metastases. The text is an abstract only, and the findings come from mice and have not been peer reviewed, so how far they apply to human patients is unknown."
-   },
-   "abstract": "Brain metastasis severely limits melanoma prognosis driven by permissive brain tumor microenvironment (TME), wherein astrocytes actively favor progression. Yet the microenvironmental consequences of disrupting tumor-reactive proliferating astrocytes (TARA) remain uncharacterized. Using transgenic mouse model, we selectively eliminated TARA in intracranial melanoma. Immunohistochemistry and spatial transcriptomics uncovered that TARA are essential for early and late tumor growth; notably, TARA depletion reduced 34-fold late melanoma growth. This depletion triggered proinflammatory, antigen presenting microglial/macrophage infiltration leading to melanoma cell tumorostatic reaction. Mechanistically, TARA ablation abrogated melanoma cell cycle machinery, upregulated interferon response and p53 pathways, resulting in stress-mediated, cytostatic and hypertrophic phenotype. Spatial transcriptome identified TARA-melanoma interaction through Lgals1-Itgb1, Vim-Cd44, reduced following TARA depletion. Moreover, increased Mif-Cd74 and Apoe-Scarb1 signaling in surviving cancer cells suggests potential activation feedback loops as a last resort to evade immune clearance. Targeting TARA rewires the metastatic TME, unleashing antitumor immunity to suppress brain metastasis. Graphical abstract O_FIG O_LINKSMALLFIG WIDTH=200 HEIGHT=200 SRC=\"FIGDIR/small/767511v1_ufig1.gif\" ALT=\"Figure 1\"> View larger version (76K): org.highwire.dtl.DTLVardef@1b9a85corg.highwire.dtl.DTLVardef@1dc4464org.highwire.dtl.DTLVardef@e0857org.highwire.dtl.DTLVardef@145c554_HPS_FORMAT_FIGEXP M_FIG C_FIG",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769450",
-   "title": "Therapy-driven clonal selection links genomic heterogeneity to transcriptional cell-state adaptation in small cell lung cancer.",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769450v1",
-   "authors": [
-    "Kaiser, L. C.",
-    "Jaoui, W.",
-    "Müller, C.",
-    "Schmiel, M.",
-    "Alavinejad, N.",
-    "Ruminska, A.",
-    "Zhang, L.",
-    "Ludwig, C.",
-    "Maas, L.",
-    "Nikolic, M.",
-    "Torres Fernandez, L. A.",
-    "Bosco, G.",
-    "Puhleva, D.",
-    "Mokhlesi, A.",
-    "Siefer, O.",
-    "John, F.",
-    "Höpker, K.",
-    "Weber, J.-P.",
-    "Hegedüs, B.",
-    "Doerr, F.",
-    "Bölükbas, S.",
-    "Panse, J. P.",
-    "Hagmeyer, L.",
-    "Padua Alves, C.",
-    "Werr, L.",
-    "Germer, M.",
-    "Schumacher, A.-L.",
-    "Bogus, M.",
-    "Courts, C.",
-    "Quaas, A.",
-    "Büttner, R.",
-    "Genovese, G.",
-    "Cartolano, M.",
-    "Lehmann, K.-V.",
-    "Peifer, M.",
-    "Thomas, R. K.",
-    "George, J."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769450 v1",
-   "primary_category": "cancer biology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Small cell lung cancer (SCLC): an aggressive lung cancer that usually responds first to platinum-based chemotherapy, then often relapses.\n- Patient-derived xenograft (PDX): a patient's tumor piece implanted into an immunodeficient mouse so it can be studied and grown.\n- Clonal selection and subclones: a tumor is a mix of genetically distinct cell lineages; treatment can kill most and let resistant ones dominate.\n- Mutation-based phylogeny: a family-tree reconstruction of cell lineages built from their DNA mutations.\n- Single-cell transcriptomics: measuring which genes are active in each individual cell, to classify cell states.\n- Epithelial-mesenchymal transition (EMT): a shift in which cells lose firm attachments and become more migratory and drug-tolerant.\n- Optimal-transport modeling: a mathematical method for matching how a population of cells changes from one state or time point to another.\n- TP73: a gene noted in the text as repeatedly altered under prolonged chemotherapy.",
-    "difficulty": "research-level",
-    "one_liner": "Using 85 patient-derived xenograft (PDX) models of small cell lung cancer (SCLC), with 33 profiled longitudinally by mutation-based phylogenies and single-cell transcriptomics, this study links therapy-driven clonal selection to EMT-associated cell-state adaptation under platinum chemotherapy.",
-    "plain": "Small cell lung cancer often responds to chemotherapy at first and then comes back resistant. This study grew tumors from patients inside mice, sampled them before and after treatment, and tracked how the tumor's genetic lineages and cell behaviors changed. The authors report that resistant subgroups of cells survived and expanded under treatment, and that these survivors shifted toward a more mobile, EMT-like cell state.",
-    "why": "Tumor samples from patients are scarce, so an in vivo framework for watching resistance develop over time could be useful for future studies. The reported link between genetic diversity and changes in cell state may help explain why resistance arises, though the text does not show that it leads to new treatments."
-   },
-   "abstract": "Platinum-based chemotherapy is the standard first-line treatment for patients with small cell lung cancer (SCLC), yet the scarcity of tumor specimens limits our understanding of how genetic and transcriptional heterogeneity interact to shape therapeutic resistance. To reconstruct tumor evolution in vivo, we leveraged a clinically annotated cohort of 85 SCLC patient-derived xenotransplant (PDX) models, and longitudinally profiled 33 models spanning distinct chemotherapy responses using mutation-based phylogenies and single-cell transcriptomics. Chemotherapy-sensitive tumors underwent extensive genomic evolution following treatment, driven by the selection of pre-existing subclones and the emergence of de novo clones harboring platinum-associated DNA damage. Prolonged chemotherapy exposure repeatedly selected alterations in SCLC-relevant genes, including TP73 implicating these events in therapeutic resistance. Across models, genomic heterogeneity was linked to transcriptional diversification and adaptive changes in tumor cell states. Integrating single-cell analyses of evolutionary dynamics with optimal-transport modeling and experimental interrogation of cell-state dynamics during chemotherapy revealed convergent enrichment of epithelial-mesenchymal transition (EMT)-associated states across distinct models, linking the persistence of resistant clones with transcriptional adaptation. Together, these findings establish an experimental in vivo framework for modelling clinically relevant tumor evolution in SCLC and elucidate how therapy-driven clonal selection links genomic heterogeneity to transcriptional cell-state adaptation to shape SCLC chemotherapy resistance.",
    "source": "biorxiv"
   }
  ]

@@ -1,7 +1,51 @@
 {
  "slug": "harmonic-analysis",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49331",
+   "title": "A Cauchy-Schwarz inequality for real powers: proof, equality cases and weighted forms",
+   "url": "https://arxiv.org/abs/2612.49331",
+   "authors": [
+    "Pragyaan Gaur"
+   ],
+   "label": "arXiv:2612.49331v1",
+   "primary_category": "math.FA",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "For vectors $v,w$ with nonnegative entries and a real number $p$, let $v^p$ denote the vector of $p$-th powers of the entries of $v$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "For vectors $v,w$ with nonnegative entries and a real number $p$, let $v^p$ denote the vector of $p$-th powers of the entries of $v$. Johnston, Plosker, Torrance and Varona proved that $\\|v^p\\| \\|w^p\\|-\\langle v^p,w^p\\rangle\\le\\|v\\|^p\\|w\\|^p-\\langle v,w\\rangle^p$ for every positive integer $p$, showed that it fails for $1<p<2$, and conjectured that it holds for every real $p\\ge2$. We prove this conjecture. Both sides of the inequality are values of the functional $\\sqrt{m_{11}m_{22}}-m_{12}$ on $2\\times2$ matrices, and this functional is monotone for the Loewner order. The inequality then follows from the superadditivity of entrywise powers of $2\\times2$ positive semidefinite matrices. We then determine all cases of equality. For $p>2$, equality holds exactly when $v$ and $w$ are linearly dependent or each has at most one nonzero entry, and for $p=2$ there is one further family. We also show that the weighted form of the inequality holds for all nonnegative vectors exactly when every product $\\omega_i\\omega_j$ of two different weights is at least $1$, for every $p\\ge2$. Finally we record the corresponding Loewner inequality for Gram matrices of more than two vectors. The inequality, its equality cases and the weighted characterisation are formalised in the Lean 4 proof assistant with the Mathlib library. Johnston and Sababheh have independently and concurrently proved the conjecture and found the equality cases. The weighted characterisation and the formal proof do not appear in their work.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50613",
+   "title": "Planar Kakeya averages and restricted Radon transforms with general direction measures",
+   "url": "https://arxiv.org/abs/2612.50613",
+   "authors": [
+    "Hanlin Liu",
+    "Yilun Chen",
+    "Aoqi Zhang"
+   ],
+   "label": "arXiv:2612.50613v1",
+   "primary_category": "math.CA",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We relate planar Kakeya averages to mixed norms of the Radon transform for arbitrary finite measures on directions.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We relate planar Kakeya averages to mixed norms of the Radon transform for arbitrary finite measures on directions. For each nonnegative $f\\in L^1+L^2$ there is a positive linear contraction $S_f$ on both spaces such that the centred tube averages of $S_f f$ dominate all translated tube averages of $f$ up to a factor $\\sqrt3$. The same choice works for every direction and width in a slope chart. We determine the sharp cost of centring in Lorentz spaces and give a positive matrix criterion for restricted Radon estimates on the scaling line. For $\\sigma$-regular directions, $0<\\sigma<1$, we determine which boundary estimates in Oberlin's planar range hold. At $p=1+\\sigma$ and $r=p/(1-\\sigma)$ the line transform maps $L^{p,1}$ to $L^p(\\mu;L^{r,p})$, with both Lorentz indices sharp. For regular probabilities with fixed growth constants the $p$-th power of this norm has order $1/(1-\\sigma)^2$. We also identify the threshold for logarithmic refinements of critical growth and determine when estimates at separate widths control the maximal function.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50267",
    "title": "Deterministic Kernel-Energy-Adapted Sampling for Subspaces Spanned by Wavelets",
@@ -14,12 +58,12 @@
    "primary_category": "math.NA",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "The classical Shannon-Nyquist sampling theorem can be viewed as a special case of a Reproducing Kernel Hilbert Space (RKHS) framework in which reconstruction depends on the chosen basis and on sample locations determined by the reproducing kernel.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The classical Shannon-Nyquist sampling theorem can be viewed as a special case of a Reproducing Kernel Hilbert Space (RKHS) framework in which reconstruction depends on the chosen basis and on sample locations determined by the reproducing kernel.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The classical Shannon-Nyquist sampling theorem can be viewed as a special case of a Reproducing Kernel Hilbert Space (RKHS) framework in which reconstruction depends on the chosen basis and on sample locations determined by the reproducing kernel. We develop this framework for a finite-dimensional subspace spanned by compactly supported wavelets, denoted as a wavelet subspace. Because the reproducing kernel diagonal is highly non-uniform for non-Haar wavelets, uniform sampling at the critical rate produces nearly singular frame operators. We propose a deterministic, optimization-free sampling algorithm that places $M$ samples at equal-probability quantiles of the normalized kernel energy density. It reduces to uniform sampling in the Fourier (Shannon) case, and to the midpoint grid, an instance of the optimal semi-uniform family, for Haar wavelets. For Haar wavelets, we prove via a parallelogram-law induction that semi-uniform sampling yields a tight frame. More generally, we establish that a quadrature-weighted frame operator derived from the sampling density satisfies an $O(N^2/M^2)$ near-tightness bound for an $N$-dimensional wavelet subspace, extending the Haar result to sufficiently regular wavelets, recovering exact tightness for Haar as a special case, and guaranteeing a non-degenerate frame whenever the kernel energy is bounded away from zero. Numerical experiments across five wavelet families demonstrate condition-number improvements over uniform sampling of up to 5 orders of magnitude at critical rates, enabling stable reconstruction where uniform sampling fails.",
    "source": "arxiv"
@@ -36,12 +80,12 @@
    "primary_category": "math.CA",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We develop a harmonic analysis framework associated with a rank-one discrete Dunkl laplacian on $\\mathbb{Z}$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We develop a harmonic analysis framework associated with a rank-one discrete Dunkl laplacian on $\\mathbb{Z}$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We develop a harmonic analysis framework associated with a rank-one discrete Dunkl laplacian on $\\mathbb{Z}$. For every parameter $k>-1/2$, we construct an intertwining operator relating the discrete Dunkl operators to the ordinary forward and backward difference operators. The associated discrete Dunkl kernel is explicitly expressed in terms of Jacobi polynomials. For $-1/2<k<1/2$, we establish orthogonality and completeness with respect to an explicit measure on $\\mathbb{T}$, allowing us to introduce a discrete Dunkl-Fourier transform.",
    "source": "arxiv"
@@ -898,49 +942,6 @@
     "why": "The work offers a unified, explicit set of formulas linking compact support, periodic repetition and orthogonal polynomial bases, and it notes that certain sampled Bessel values give the change of basis between Legendre and Fourier bases. Its broader relevance to applications is not established in the text, so the practical value is best treated as uncertain."
    },
    "abstract": "We develop a unified Fourier and symmetry framework for finite and infinite phase-weighted trains generated by compactly supported functions. For a finite train with spacing $T>0$ between consecutive translated copies, the Fourier transform factorizes into the transform of the elementary function and a shifted Dirichlet factor, while the normalized spectral intensity is modulated by the corresponding Fej\\'er kernel. Specializing to the normalized Legendre basis on an interval $[a,b]$, we introduce compactly supported Legendre modes (CSLMs), whose Fourier transforms are given exactly by spherical Bessel functions $j_n(z)$. The finite trains satisfy the discrete translation-character relation up to two explicit boundary terms, which recede to opposite infinities as the number of translated copies increases. In the infinite-train limit, exact translation symmetry restricts the Fourier spectrum to the shifted reciprocal lattice $\\{p_r=(2\\pi r+\\phi)/T\\}_{r\\in\\mathbb Z}$, while the elementary Legendre-Bessel function determines the corresponding spectral amplitudes. At the amplitude and normalized-intensity levels, the Dirichlet and Fej\\'er kernels, respectively, converge distributionally to the same shifted reciprocal Dirac comb. The construction extends to arbitrary functions in $L^2([a,b])$ through their Legendre expansions. In the adjacent-profile cases $T=b-a$ and $\\phi=0$, the sampled values $\\sqrt{2n+1}(-i)^n \\,j_n(\\pi r)$ are the matrix elements of the unitary change of basis between the normalized Legendre and centered Fourier bases of $L^2([a,b])$. The resulting framework connects compact support, Legendre-Bessel Fourier analysis, finite-train interference, discrete translation symmetry, reciprocal-lattice sampling, and spectral design within a single construction.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00719",
-   "title": "Dimension-free estimates for Stein's maximal functions",
-   "url": "https://arxiv.org/abs/2612.00719",
-   "authors": [
-    "Panwang Wang",
-    "Xudong Nie"
-   ],
-   "label": "arXiv:2612.00719v1",
-   "primary_category": "math.CA",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Maximal function: an operator that takes the largest local average of a function around each point; it measures how a function's averages behave.\n- L^p norm: a way of measuring the size of a function; the bound ||Mf|| ≤ C||f|| says the averaging operator does not blow up the size of f in the L^p sense.\n- Stein's maximal function M^α: a family of averaging operators over spheres, with a fractional parameter α that controls smoothing; Re α means the real part of α.\n- Dimension-free estimate: a bound whose constant does not depend explicitly on the number of dimensions d.\n- Exponent p: 3/2 < p ≤ 2 is the range of L^p spaces considered here.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves dimension-free L^p bounds for Stein's maximal functions M^α on R^d for 3/2 < p ≤ 2 and Re α > (3−d)/2, with constants that do not depend explicitly on the dimension d ≥ 3.",
-    "plain": "The paper studies a way of averaging a function over spheres of many sizes and asks whether the sizes of the resulting bounds stay under control as the number of dimensions grows. It shows that, for a certain range of exponents p and a parameter α, the averaging operator is bounded in a norm whose constant does not depend explicitly on the dimension. The text given is only the abstract, so the proof methods and any further results are not visible here.",
-    "why": "Constants that do not blow up as dimension grows matter in harmonic analysis because many problems in high dimensions need bounds that stay uniform. The text does not say what specific applications it connects to, so its wider significance is unclear from this abstract alone."
-   },
-   "abstract": "We mainly study the dimension-free $L^p$-inequalities of Stein's maximal functions ${M}^{\\alpha}$. We prove that there is a constant $C_{p,\\alpha}$ such that $$ \\left\\|{M}^{\\alpha}f\\right\\|_{L^p(\\mathbb{R}^{d})}\\leq C_{p,\\alpha}\\|f\\|_{L^p(\\mathbb{R}^{d})} $$ for $3/2<p\\leq2$, ${\\rm{Re}}\\,\\alpha>\\frac{3-d}{2}$, where $C_{p,\\alpha}$ is a constant which may depend on $p$ and $\\alpha$, but not explicitly on the dimension $d\\geq3$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01785",
-   "title": "Sharp logarithmic bounds and endpoint estimates for multilinear rough singular integral operators",
-   "url": "https://arxiv.org/abs/2612.01785",
-   "authors": [
-    "Xi Cen"
-   ],
-   "label": "arXiv:2612.01785v1",
-   "primary_category": "math.CA",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Singular integral operator: an averaging operator with a kernel that is not absolutely integrable, defined as a principal value (a limit that cancels the singularity).\n- Rough kernel: a kernel Omega with only integrability on the sphere, not smooth.\n- Mean-zero condition: the kernel averages to zero over the sphere, which provides cancellation.\n- Multilinear: the operator takes several input functions at once; Holder-type exponents satisfy 1/p equals the sum of the 1/p_i.\n- L^p spaces, weak L^{p,infty}, BMO, and L log L: standard function-size classes; L log L is a slightly stronger integrability condition than L^1.\n- Maximal truncation: a supremum over truncated versions of the operator.",
-    "difficulty": "research-level",
-    "one_liner": "The paper settles the remaining range of logarithmic-power bounds for multilinear rough singular integral operators and their maximal truncations, including a single-L^1 endpoint result on the real line posed by Honzík.",
-    "plain": "The paper studies a family of averaging operators from harmonic analysis, which are tools for measuring how functions behave under oscillating, cancelling kernels. It asks under what size conditions on the kernel and on the input functions these operators stay bounded between function spaces. The authors give sharp answers: the needed condition is an L log L size condition on the kernel, and they show that weaker conditions can fail, with matching lower bounds.",
-    "why": "The result pins down exactly how much extra integrability is needed, which matters for a specialist audience working on singular integrals and their multilinear versions. The text does not claim wider applications, so any connection to other areas is unclear from the abstract alone."
-   },
-   "abstract": "We resolve the remaining range of the logarithmic-power question of Dosidis, Park, and Slav\\'ikov\\'a~\\Fullcite[Trans. Amer. Math. Soc., 2026, (1.16)]{DPS}. For arbitrary $m\\ge2$ and $d\\ge1$, we establish $\\prod_{i=1}^m L^{p_i}\\to L^p$ estimates for the principal-value multilinear rough singular integral operator $T_\\Omega$ and its classical maximal truncation $T_\\Omega^{*}$ under the mean-zero condition on $\\Omega\\in L\\log L(\\Sph^{md-1})$, where $1<p_i\\le\\infty$, $1\\le p<\\infty$, and $1/p=\\sum_{i=1}^m1/p_i$. We obtain matching quantitative lower bounds and show that for $p<1$ even weak boundedness can fail for a fixed kernel belonging to every $L(\\log L)^A$, $A\\ge0$. For a fixed continuous odd kernel, the principal-value and maximal truncated operators fail the bound $(L^\\infty)^m\\to\\BMO$. We also resolve the single-$L^1$ problem for these operators posed by Honz\\'ik~\\Fullcite[2026, Section~5]{Honzik} on the real line, establishing $L^1\\times\\prod_{i=2}^m L^{p_i}\\to L^{p,\\infty}$ for bounded mean-zero kernels with $1<p_i\\le\\infty$ $(i\\ge2)$ and $1/p=1+\\sum_{i=2}^m1/p_i$. At $p=1$, the sharp condition is again $L\\log L$. Radial square-function averaging and local Fourier decay reduce the frequency sum to one logarithm. For the weak endpoint, cancellation-weighted logarithmic Fourier sampling combines modes of equal total frequency to obtain summable decay away from the bad intervals.",
    "source": "arxiv"
   }
  ]

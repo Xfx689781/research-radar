@@ -1,7 +1,54 @@
 {
  "slug": "condensed-matter",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.51151",
+   "title": "Magnetic-order control of spin and anomalous Hall transport in the layered antiferromagnet EuMn2Bi2",
+   "url": "https://arxiv.org/abs/2612.51151",
+   "authors": [
+    "Sundeep Kapila",
+    "Bhaskaran Muralidharan"
+   ],
+   "label": "arXiv:2612.51151v1",
+   "primary_category": "cond-mat.mtrl-sci",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "EuMn2Bi2 is a predicted layered antiferromagnet in which three magnetic orders lie within 3 meV per formula unit of one another.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "EuMn2Bi2 is a predicted layered antiferromagnet in which three magnetic orders lie within 3 meV per formula unit of one another. From relativistic DFT+U, maximally localized Wannier functions and Kubo and Boltzmann transport, we compute the full intrinsic spin Hall conductivity (SHC) tensor, the anomalous Hall conductivity (AHC), the charge conductivity and the spin Hall angle of four magnetic orders as a function of carrier density. In the orders with the ground-state Eu stacking, hole doping raises $\\sigma^z_{xy}$ three- to fivefold, from about 40-70 to about 200 (hbar/e) S/cm at $10^{21}$ holes/cm$^3$, independent of the Mn moment direction, while electron doping suppresses it. The Eu and Mn stacking, not the moment direction, controls the response: ferromagnetic Eu layers move the spin Hall response from the in-plane to the out-of-plane geometry and are the only order with an anomalous Hall effect ($\\sigma_{yz}$ of about -20 S/cm at charge neutrality, up to -62 S/cm on light hole doping, changing sign at $1.7\\times10^{20}$ electrons/cm$^3$), and G-type Mn stacking suppresses the c-axis conductivity three- to fourfold. For $4.5\\times10^{20}$-$10^{21}$ holes/cm$^3$ and a relaxation time of 10 fs the spin Hall angles reach 5-11% in plane and 11-28% out of plane. The anomalous Hall effect is thus an electrical fingerprint of the Eu order, and p-type EuMn2Bi2 is a candidate for magnetically switchable spin-charge conversion.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49803",
+   "title": "Dual-branch Neural Quantum States",
+   "url": "https://arxiv.org/abs/2612.49803",
+   "authors": [
+    "Wenli Duan",
+    "Lu Zhong",
+    "Lei Wang",
+    "Pan Zhang",
+    "Ying Tang"
+   ],
+   "label": "arXiv:2612.49803v1",
+   "primary_category": "cond-mat.str-el",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Neural quantum states (NQS) provide a powerful framework for quantum many-body systems.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Neural quantum states (NQS) provide a powerful framework for quantum many-body systems. Conventional NQS naturally incorporate physical symmetries but rely on costly Markov chain Monte Carlo sampling, whereas autoregressive models allow efficient ancestral sampling but face a fundamental tension between sequential generation and physical symmetries. Here, we introduce DuoNQS, a new framework that reconciles these two as dual branches of a single network, serving as both a symmetry-preserving wave function and an autoregressive sampler. This unification enables highly efficient ancestral sampling without sacrificing accuracy. For the spin-$1/2$ square-lattice $J_1$-$J_2$ Heisenberg model on periodic lattices at $J_2/J_1=0.5$, DuoNQS can simulate $20\\times20$ sites on a single GPU and reach at least a 14.77-fold speedup over the best baseline per variational step. Finite-size scaling shows suppressed magnetic and valence-bond orders with an algebraic decay of spin correlations, implying a gapless quantum spin liquid. Through symmetry-preserving autoregressive modeling, DuoNQS opens new avenues for exploring large-scale quantum many-body systems.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49755",
    "title": "Fractional quantum Hall liquid-superfluid transition for bosons in the lowest Landau level",
@@ -15,12 +62,12 @@
    "primary_category": "cond-mat.mes-hall",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Bosons in the lowest Landau level (LLL) have long been known, theoretically, to exhibit the fractional quantum Hall effect (FQHE).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Bosons in the lowest Landau level (LLL) have long been known, theoretically, to exhibit the fractional quantum Hall effect (FQHE).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Bosons in the lowest Landau level (LLL) have long been known, theoretically, to exhibit the fractional quantum Hall effect (FQHE). In an exact-diagonalization study of bosons on a lattice with on-site interaction for a range of filling factors including $\\nu=1/2$, $2/3$, $3/4$, and $1$, we find a transition from the FQHE to a superfluid phase with increasing hopping strength at a fixed interaction strength. We argue that the superfluid phase arises when, because of lattice effects, some states of the LLL become inaccessible. Unlike previous studies in which superfluidity emerges from a dispersive LLL, we observe that superfluid correlations can emerge even when the lowest single-particle multiplet remains exactly degenerate.",
    "source": "arxiv"
@@ -36,12 +83,12 @@
    "primary_category": "cond-mat.quant-gas",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We propose a protocol that allows a hydrodynamic attractor to be identified in a homogeneous Fermi gas near unitarity, without reconstructing the full dynamical trajectory.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We propose a protocol that allows a hydrodynamic attractor to be identified in a homogeneous Fermi gas near unitarity, without reconstructing the full dynamical trajectory.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We propose a protocol that allows a hydrodynamic attractor to be identified in a homogeneous Fermi gas near unitarity, without reconstructing the full dynamical trajectory. Within a relaxation-time description, a bidirectional exponential ramp of the scattering length keeps the Knudsen number fixed during time evolution, yielding an exact fixed-point solution for the normalized bulk pressure. A family of stable fixed points defines the constant-Kn attractor, whose inverse is linear in Kn. Measurable through Tan's contact, the attractor predicts two complementary linear relations: between the inverse asymptotic plateau and Kn, and between the inverse effective relaxation time of the transient evolution and Kn. The simultaneous observation of both linearities would provide direct and stringent evidence for hydrodynamic attractor behavior in near-unitary cold atoms.",
    "source": "arxiv"
@@ -1052,52 +1099,6 @@
     "why": "A systematic classification of mixed-state topological phases was described in the text as lacking so far, so a general framework addresses a real gap. The claimed link to gapless phases, if it holds, would let results from one area be carried over to the other; the text itself reports checks only in 1+1d and 2+1d."
    },
    "abstract": "Topological phases of gapped and gapless quantum many-body systems at zero temperature have been explored extensively, leading to numerous classification results. For mixed states, such as those produced by decoherence and open-system dynamics, a systematic analysis has so far been lacking. In this paper, we propose a general framework from the Symmetry Topological Field Theory (SymTFT) to classify mixed-state topological phases in any spatial dimension, enriched by general, including non-invertible, microscopic symmetries. The crucial feature is that despite their different physical interpretations, both gapless topological phases and topological mixed-state phases are characterized by the same data, namely a condensable algebra in the SymTFT for the microscopic symmetry $\\mathcal{C}$. Consequently, there is a one-to-one correspondence between gapless and mixed-state topological phases. We evidence this proposal concretely in 1+1d, where it agrees with known classifications of mixed topological phases, and 2+1d, where we recover the classification of mixed topological orders in terms of pre-modular categories, and extend it to mixed symmetry-enriched topological orders. Our general results, including the gapless-mixed one-to-one correspondence, are based on enforcing the microscopic symmetry as a strong symmetry of the channels that are used to relate different mixed states. However, in the case of group symmetries, we show that the classification based on weakly symmetric channels can also be derived as a consequence. We furthermore propose that connectivity of mixed phases under strongly symmetric local quantum channels is captured by maps between condensable algebras.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01370",
-   "title": "Scatterings of ultracold atoms in mixed dimensions",
-   "url": "https://arxiv.org/abs/2612.01370",
-   "authors": [
-    "Chenzheng Yu",
-    "Shina Tan"
-   ],
-   "label": "arXiv:2612.01370v1",
-   "primary_category": "cond-mat.quant-gas",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Ultracold atoms: atomic gases cooled to within millionths of a degree of absolute zero, used as controllable quantum test systems.\n- Scattering: how two particles deflect or change state when they collide; a cross section measures how likely that is.\n- Scattering length (a): a single number summarizing the strength of the short-range interaction between two atoms; its inverse 1/a tunes the interaction.\n- Resonance: a sharp enhancement of a collision quantity at particular interaction strengths.\n- Harmonic trap: a confining potential shaped like a spring, which can squeeze motion to two or one effective dimensions when the trap is tight.\n- Elastic vs. inelastic: whether colliding particles keep their internal energy state or change it.\n- Low-energy regime: collisions at very small kinetic energy, where only the simplest scattering parameters matter.",
-    "difficulty": "research-level",
-    "one_liner": "A theoretical study of two-body collisions between ultracold atoms where one atom moves freely in three dimensions and the other is trapped in a quasi-two- or quasi-one-dimensional harmonic well, computing elastic and inelastic cross sections and scattering parameters at low energy.",
-    "plain": "The paper looks at what happens when two atoms cooled to near absolute zero collide, but one atom is confined by a trap so it can only move freely in fewer dimensions, while the other roams in three. The authors define the collision measures for this \"mixed-dimension\" setup and compute them numerically. They report a series of resonances (sharp peaks in the collision response) as the strength of the interaction is varied, and give approximate formulas for where these peaks occur.",
-    "why": "Mixed-dimension collisions are a setting where cold-atom experiments can probe few-body physics in controlled geometries, so the results may guide such experiments. The text does not describe specific experiments, so the practical reach is unclear from the abstract alone."
-   },
-   "abstract": "Based on previous studies in Y. Nishida and S. Tan, Phys. Rev. Lett. 101, 170401 (2008) and Phys. Rev. A 82, 062713 (2010), we investigate the scatterings of two ultracold atoms in mixed dimensions (with one atom being free to move in three dimensions, while the other atom being confined by some harmonic potential to quasi-two-dimensions or quasi-one-dimension), with particular emphasis on the low-energy regime. We define the elastic and the inelastic scattering cross sections and many scattering parameters in mixed dimensions, find their relationships, and numerically compute them. These numerical results demonstrate the presence of a series of resonances as one varies $1/a$, where $a$ is the atomic scattering length. We show approximate formulas for the resonance positions when $a$ is positive and much smaller than the harmonic confinement length $l_\\perp$. For $|a|\\ll l_\\perp$ we expand the scattering cross sections and the scattering parameters in powers of $a$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01899",
-   "title": "Half-integer non-Abelian topological insulators",
-   "url": "https://arxiv.org/abs/2612.01899",
-   "authors": [
-    "Hanchao Wu",
-    "Huisheng Xu",
-    "Luqi Yuan",
-    "Liang Jin"
-   ],
-   "label": "arXiv:2612.01899v1",
-   "primary_category": "cond-mat.mes-hall",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Topological insulator: a material that is an insulator in its interior but conducts along its edges or surfaces, with the edge behavior protected by the bulk band structure.\n- Energy bands and gaps: electron energies in a crystal form bands separated by gaps; topology is classified per gap.\n- Bloch bands and geometric (Berry-type) phase: a phase acquired by electron wavefunctions as the crystal momentum is varied around a loop; it can be used to define topological invariants.\n- Non-Abelian: the band states can mix under transformations, so the phases do not simply commute; this makes the invariants richer than the simple abelian case.\n- Inversion symmetry: a spatial mirror-like symmetry through a point; many known topological classifications rely on it.\n- Half-integer topology: an invariant that takes half-whole-number values, so a single Hamiltonian can have unpaired edge states; the combined pair gives a whole number.\n- Bulk-boundary correspondence: the principle that bulk topological invariants predict edge states.\n- Non-Hermitian analytic continuation: extending a Hamiltonian into complex or non-Hermitian form to reveal hidden structure.\n- Temporal interface: a sudden change in the system over time, used to study scattering of waves.",
-    "difficulty": "research-level",
-    "one_liner": "The paper introduces \"half-integer\" non-Abelian topological phases in band structures that lack inversion or related symmetries, using a unified framework that pairs a Hamiltonian with its inversion counterpart, a quantized geometric-phase sum rule, and a gap-resolved bulk-boundary correspondence counting edge states.",
-    "plain": "The paper studies a kind of topological order in the energy bands of electrons in crystals, which can force special states to appear on the edges of a material. Earlier methods could not handle these cases without extra symmetry because the relevant geometric phases were not quantized. The authors pair a system with its mirror-image (inversion) version, show that a combined quantity is a whole number, and test the idea on a tunable multiband lattice model.",
-    "why": "It extends non-Abelian topological band theory to settings without the symmetries that previously made it tractable, and it links edge-state counts to a gap-by-gap rule. The text reports model-level predictions such as switching of edge-state localization and temporal-interface scattering signatures, but it does not show experimental realization, so practical impact is uncertain."
-   },
-   "abstract": "Integer non-Abelian topological phases with inversion symmetry or related combined symmetries have expanded the scope of topological band theory; however, further exploration of non-Abelian topology without these symmetries has been hindered by non-quantized geometric phases arising from tangled Bloch bands. Here, we discover half-integer non-Abelian topological phases and develop a unified framework by treating a Hamiltonian and its inversion counterpart on equal footing. We demonstrate that the geometric phases of corresponding bands obey a quantized sum rule; the combined description admits an integer-valued topological characterization, whereas either Hamiltonian alone can exhibit half-integer topology associated with unpaired edge states. Through non-Hermitian analytic continuation, we reveal the geometric origin of half-integer topology and establish a gap-resolved bulk-boundary correspondence predicting the number of edge states in each band gap. Applying this framework to a tunable multiband lattice model, we demonstrate unique half-integer topological phenomena, including topological-phase-transition-induced switching of edge state localization and arrangement-dependent interface phenomena. Temporal-interface scattering provides signatures of these transitions. Our findings pave the way for the characterization and manipulation of half-integer non-Abelian topology, opening new opportunities for engineering topological matter.",
    "source": "arxiv"
   }
  ]

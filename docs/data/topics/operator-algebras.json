@@ -1,7 +1,51 @@
 {
  "slug": "operator-algebras",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50072",
+   "title": "Strong Convergence and Extension Theory of Reduced Brown Algebras",
+   "url": "https://arxiv.org/abs/2612.50072",
+   "authors": [
+    "Amudhan Krishnaswamy-Usha",
+    "Malay Mandal"
+   ],
+   "label": "arXiv:2612.50072v1",
+   "primary_category": "math.OA",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We study finite-dimensional approximations and strong convergence in reduced Brown algebras.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study finite-dimensional approximations and strong convergence in reduced Brown algebras. A strongly convergent block-Haar random matrix model yields the MF property. For $n\\geq2$, we show that the Brown--Douglas--Fillmore extension semigroup of the reduced Brown algebra is not a group. We extend these conclusions to reduced quantum homomorphism algebras under suitable assumptions on the tracial source. Using a Weyl-unitary realization and uniform rapid decay estimates, we strengthen Baraquin's convergence in $*$-distribution of the traces of powers of the defining unitary matrix to strong convergence. We also obtain exact formulas for the reduced norms of these traces. Finally, we bound the rate at which the norms of polynomials in these traces converge.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50377",
+   "title": "The strong Atiyah conjecture for graphs of groups with arbitrary edge groups",
+   "url": "https://arxiv.org/abs/2612.50377",
+   "authors": [
+    "Nidhal Mghirbi",
+    "Seth Douglas"
+   ],
+   "label": "arXiv:2612.50377v1",
+   "primary_category": "math.GR",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We prove the strong, algebraic and center-valued Atiyah conjectures for groups of bounded torsion obtained from finite groups by directed unions and graphs of groups with arbitrary edge groups.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove the strong, algebraic and center-valued Atiyah conjectures for groups of bounded torsion obtained from finite groups by directed unions and graphs of groups with arbitrary edge groups. We also identify the regular closure of the group algebra with its universal localization at the matrices invertible over the affiliated operators. This proves Conjecture 7.2 of S\\'anchez-Peralta. The same conclusions hold with Linnell's class as the starting class. The proof expresses a von Neumann rank as a minimum over edge projections. We find a minimizing projection over the regular closure of the edge algebra by adjoining free letters centralizing a subgroup and differentiating linear relations in a universal localization. Applications include exact ranks over subgroups of $\\mathrm{GL}_2(\\mathbb{Q})$ and invariance of ranks under automorphisms of the complex field.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.51090",
    "title": "GP-Crystallization of ${U}_{q,\\mathbbm{1}}(n)$, ${U}_{q,\\Theta}(3)$",
@@ -13,12 +57,12 @@
    "primary_category": "math.QA",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "The crystallization of quantum groups provides a framework for studying the limiting structures of quantized function algebras as the deformation parameter tends to zero.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The crystallization of quantum groups provides a framework for studying the limiting structures of quantized function algebras as the deformation parameter tends to zero.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The crystallization of quantum groups provides a framework for studying the limiting structures of quantized function algebras as the deformation parameter tends to zero. In this paper, we investigate the crystallization of quantum unitary groups, focusing on both the standard quantum unitary group $U_q(n)$ and its multiparameter deformation $U_{q,\\Theta}(3)$. For the standard quantum unitary group, we study the limiting behaviour of its irreducible representations as $q\\to 0^+$. By establishing the existence of suitable operator-norm limits of the matrix generators, we obtain the defining relations of the crystallized $C^*$-algebra $C(U_0(n))$. We further describe its irreducible representations in terms of the corresponding representations of $C(SU_0(n+1))$ and establish that $C(U_0(n))$ is a type-I $C^*$-algebra. We also construct a comultiplication and counit on this algebra, making it a $C^*$-bialgebra, and show that the resulting structure does not satisfy the axioms of a compact quantum group. We then consider the multiparameter quantum unitary group $U_{q,\\Theta}(3)$. We investigate the limiting relations arising from the deformation and derive commutation relations involving the phase parameters. These relations provide the algebraic framework for studying the crystallized structure of the multiparameter quantum unitary group. Our results extend the study of crystallization of quantized function algebras of type $A$ to quantum unitary groups and provide a starting point for understanding how multiparameter deformations influence the algebraic structure at the crystallization limit.",
    "source": "arxiv"
@@ -34,12 +78,12 @@
    "primary_category": "math.OA",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Let $G$ be a discrete group with central subgroup $H$, and $X$ a real or complex central $H$-modular operator space.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $G$ be a discrete group with central subgroup $H$, and $X$ a real or complex central $H$-modular operator space.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $G$ be a discrete group with central subgroup $H$, and $X$ a real or complex central $H$-modular operator space. We continue the study of the induced operator space $X_G$ begun in two joint works, one with Kalantar and the other with Alam. If $(G,H)$ is admissible, Aut$_H(G)$ is amenable and $X$ is $H$-ergodically representable, then every reasonable $G$-ification of $X$ is standard. Hence if in addition $G$ is amenable, $X$ has a unique reasonable $G$-ification. We also extend to discrete groups most of the remaining results on $G$-ifications from the earlier paper with Kalantar. For example, we consider the analogue of the classical imprimitivity theorem, namely the problem of recognizing the $G$-ifications among $G$-modular operator spaces. We develop a theory of weak* $G$-ifications of dual operator spaces. Even for amenable groups certain features of the norm theory can fail, such as uniqueness of the weak* standard $G$-ification. However, we are usually able to obtain quite interesting variants. For example, for von Neumann algebras we obtain, without any amenability hypothesis, a largest $W^*$-algebra $G$-ification, given by a balanced weak* tensor product, and a smallest weak* standard one. The latter is characterized among weak* standard $W^*$-algebra $G$-ifications by faithfulness of the canonical conditional expectation.",
    "source": "arxiv"
@@ -870,51 +914,6 @@
     "why": "It settles a question about when free group algebras become indistinguishable after a suitable tensor product, which bears on the broader classification program for C*-algebras. The text does not say how far the result extends beyond the stated cases, so its wider significance is uncertain from the abstract alone."
    },
    "abstract": "Let $\\mathcal{W}$ be the Razak--Jacelon algebra, that is, the unique $\\mathcal{Z}$-stable simple separable nuclear monotracial C$^*$-algebra that is $KK$-equivalent to $\\{0\\}$. We show that $\\mathcal{W}\\otimes C_r^*(\\mathbb{F}_{n+1})$ and $\\mathcal{W}\\otimes ((C_r^*(\\mathbb{F}_n), \\tau_{C_r^*(\\mathbb{F}_n)})*(C([0,1]), \\tau_{\\mathrm{Leb}}))$ are isomorphic for any $n\\in\\mathbb{N}$, where $\\tau_{C_r^*(\\mathbb{F}_n)}$ is the unique tracial state on $C_r^*(\\mathbb{F}_n)$ if $n\\geq 2$ and the tracial state on $C_r^*(\\mathbb{F}_1)=C(\\mathbb{T})$ induced by the Haar measure on $\\mathbb{T}$ if $n=1$, and $\\tau_{\\mathrm{Leb}}$ is the tracial state on $C([0,1])$ induced by the Lebesgue measure on $[0,1]$. Combining this result with a recent result of Shlyakhtenko, we see that $\\mathcal{W}\\otimes C_r^*(\\mathbb{F}_{n})$ and $\\mathcal{W}\\otimes C_r^*(\\mathbb{F}_{m})$ are isomorphic for any $n, m\\geq 2$. As a corollary, we also show that $\\mathcal{O}_2\\otimes C_r^*(\\mathbb{F}_{n})$ and $\\mathcal{O}_2\\otimes C_r^*(\\mathbb{F}_{m})$ are isomorphic for any $n, m\\geq 2$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01294",
-   "title": "Cotype $2$ for Hardy quotients of noncommutative $L^1$-spaces",
-   "url": "https://arxiv.org/abs/2612.01294",
-   "authors": [
-    "Yi Gao",
-    "Jinghao Huang",
-    "Ran Xu",
-    "Yunpeng Zhu"
-   ],
-   "label": "arXiv:2612.01294v1",
-   "primary_category": "math.OA",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Von Neumann algebra: a large algebra of bounded operators on a Hilbert space, the noncommutative analogue of measurable functions.\n- Noncommutative L^1 space: the operator-algebra version of the space of integrable functions, built from a von Neumann algebra and a trace or state.\n- Subdiagonal algebra: a subalgebra with an analyticity-type structure, generalising the algebra of bounded analytic functions on the disc.\n- Hardy space H^1: the subspace of L^1 consisting of \"analytic\" elements; the quotient L^1/H^1 is the object studied.\n- Cotype: a Banach-space geometry notion measuring how much averages of vectors can be controlled in norm; cotype 2 is a specific, fairly mild and well-behaved level of this.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that Hardy quotients L^1(M)/H^1(M) attached to subdiagonal algebras in an arbitrary von Neumann algebra M have cotype 2, answering questions of Randrianantoanina (1998) and Pisier and Xu (2003).",
-    "plain": "This paper studies a certain quotient space built from noncommutative integrability (an extension of the classical L^1 space of integrable functions to operator settings) modulo a \"Hardy\" subspace of analytic-type elements. The authors show that this space has a geometric property called cotype 2, which constrains how its vectors can be averaged in a norm-controlled way. The result settles two open questions that earlier researchers had posed.",
-    "why": "The text settles questions raised by two earlier papers in this area, which is the main reason it matters to specialists. Beyond that, the text does not say what further applications it has; the connection to wider operator theory or harmonic analysis is not stated in the given passage."
-   },
-   "abstract": "We prove that for every subdiagonal algebra in an arbitrary von Neumann algebra $M$, the associated Hardy quotient $L^1(M)/H^1(M)$ has cotype $2$. This answers questions posed by Randrianantoanina (1998) and by Pisier and Xu (2003).",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01201",
-   "title": "Solidity and ultrapowers of tracial von Neumann algebras",
-   "url": "https://arxiv.org/abs/2612.01201",
-   "authors": [
-    "Xinyan Cao"
-   ],
-   "label": "arXiv:2612.01201v1",
-   "primary_category": "math.OA",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Von Neumann algebra: a self-adjoint algebra of bounded operators on a Hilbert space, the setting for quantum probability and operator theory.\n- II_1 factor: a von Neumann algebra with a faithful, finite trace that has no nontrivial centre and no minimal projections in the usual sense; a continuous, \"infinite-dimensional matrix\" type object.\n- Tracial von Neumann algebra: a von Neumann algebra equipped with a faithful normal tracial state, which gives a way to measure size and define a 2-norm.\n- Amenable vs nonamenable: a loose notion of \"averageable\" symmetry; amenable algebras are the tame ones, nonamenable ones are the more rigid, complicated ones.\n- Solidity and semisolidity: structural properties saying that the relative commutant or certain subalgebras are amenable in a controlled way.\n- Ultrapower (with respect to a free ultrafilter): a limit construction that builds a larger algebra from a sequence of copies, used to test properties \"at infinity\".\n- Subfactor and weak spectral gap: a smaller II_1 factor inside a larger one, and a rigidity condition on how its unitaries behave.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies solidity and semisolidity of II_1 factors and tracial von Neumann algebras, their behaviour under taking ultrapowers, and related rigidity properties of subfactors.",
-    "plain": "This paper is about a classification-style question in the theory of operator algebras, which are infinite-dimensional analogues of matrix algebras with a notion of \"trace\" playing the role of averaging. The authors ask whether a structural property called solidity can be checked using a single \"ultrapower\" construction instead of all of them, and how that property constrains smaller pieces sitting inside such algebras. The text reports that the answers are yes for several of these questions, and it also gives an example of an algebra that fails to be solid while still having a specific rigidity feature.",
-    "why": "The results sharpen the relationships between solidity, semisolidity, and their ultrapower versions, which are central tools for deciding when subalgebras of these algebras are rigid. The text does not discuss applications beyond this area, so its wider significance is uncertain to me."
-   },
-   "abstract": "In this paper, we first prove that a type $\\mathrm{II}_1$ factor is solid if and only if it is $\\omega$-solid for any free ultrafilter $\\omega$ on $\\N$. We also prove that semisolidity and $\\omega$-semisolidity are equivalent for tracial von Neumann algebras. Among $\\mathrm{II}_1$ factors with separable predual, we show that unitary orbits of embeddings of nonamenable factors into solid factors are closed in the pointwise $\\|\\cdot\\|_2$-topology and that every unital nonamenable subfactor of a solid factor has weak spectral gap. Finally, we construct a non-solid type $\\mathrm{II}_1$ factor $M$ such that for every nonzero projection $p\\in M$, each irreducible nonamenable subfactor of $pMp$ remains irreducible in $(pMp)^\\omega$.",
    "source": "arxiv"
   }
  ]

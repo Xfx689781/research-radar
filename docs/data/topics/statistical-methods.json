@@ -1,7 +1,68 @@
 {
  "slug": "statistical-methods",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50951",
+   "title": "Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings",
+   "url": "https://arxiv.org/abs/2612.50951",
+   "authors": [
+    "Sophie M. Woodward",
+    "James C. Kitch",
+    "Mauricio Tec",
+    "Francesca Dominici",
+    "Claudio Battiloro"
+   ],
+   "label": "arXiv:2612.50951v1",
+   "primary_category": "stat.ME",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Estimating exposure-response functions (ERFs) for continuous treatments is a central problem in causal inference.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Estimating exposure-response functions (ERFs) for continuous treatments is a central problem in causal inference. Existing methods are typically developed for a fixed treatment type and do not address few-shot settings, where a new, sparsely observed treatment is of interest. In many such settings, structured but complex multimodal attributes of the new treatment, such as text descriptions of environmental exposures or graph-structured representations of chemical properties, may be available. Pretrained foundation models, including large language and vision models, can now encode these attributes as embeddings, i.e., as low-dimensional vectors in which treatments with similar properties plausibly lie close together. Here, we study ERF estimation for a new, sparsely observed continuous treatment by borrowing information from multiple datasets involving other treatments, confounders, and outcomes. Viewing each treatment type as a task, we propose a transfer framework that combines task-specific outcome models using weights based on embeddings of treatment attributes. Our method is lightweight, interpretable, and compatible with distributed or privacy-constrained settings. A theoretical analysis characterizes how task similarity, sample size, and covariate shift determine when borrowing across tasks is beneficial. Finally, experiments on synthetic and real-world data demonstrate the effectiveness of our framework for estimating ERFs of new treatments in few-shot settings.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.51038",
+   "title": "Performant and transportable risk models for coronary heart disease from EHR data",
+   "url": "https://arxiv.org/abs/2612.51038",
+   "authors": [
+    "Aahlad Puli",
+    "Shreyas Bhave",
+    "Mark Goldstein",
+    "Mert Ketenci",
+    "Pierre Elias",
+    "Sumit Chopra",
+    "Glenn Fishman",
+    "Stuart Katz",
+    "John Dodson",
+    "Yindalon Aphinyanaphongs",
+    "Hao Zhang",
+    "Carmel Pe'er",
+    "Shalmali Joshi",
+    "No\\'emie Elhadad",
+    "Adler Perotte",
+    "Rajesh Ranganath"
+   ],
+   "label": "arXiv:2612.51038v1",
+   "primary_category": "cs.LG",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Clinical guidelines recommend risk scores to guide preventive care for coronary heart disease (CHD).",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Clinical guidelines recommend risk scores to guide preventive care for coronary heart disease (CHD). The current approach for building risk scores, which produced widely used ones such as Framingham, PCE, and the recent PREVENT, relies on experts to impose constraints on the set of inputs to the score and the survival curve that is estimated. These constraints exclude informative features and may limit performance when the underlying assumptions do not hold. We introduce COronary heart Disease risk Evaluation with Transformers (CODET), a score built by relaxing the expert-imposed constraints. CODET uses an expanded input space with features that are available in the electronic health record (EHR) from typical patient-provider interactions, which avoids additional screening burden. CODET uses deep survival analysis powered by the SetTransformer++ architecture, which relaxes the distributional assumptions made by previous CHD risk scores. At both a large metropolitan hospital system where CODET is trained and a similarly large external system, CODET is well-calibrated and consistently outperforms expert-recommended scores at discriminating risk levels, with gains that persist across race, sex, and ethnicity strata. These results position CODET as a viable alternative to existing CHD risk scores, operating without changing clinical workflows.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49754",
    "title": "Causal Inference of Conditional Average Main and Interaction Effects for Full Factorial Designs with Three Levels",
@@ -15,12 +76,12 @@
    "primary_category": "stat.ME",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "This paper develops causal inference for conditional average effects in three-level full factorial designs, using potential outcomes to identify and estimate heterogeneous treatment effects.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper develops causal inference for conditional average effects in three-level full factorial designs, using potential outcomes to identify and estimate heterogeneous treatment effects.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper develops causal inference for conditional average effects in three-level full factorial designs, using potential outcomes to identify and estimate heterogeneous treatment effects. We first propose the definitions of conditional average main effects (CAMEs) and conditional average interaction effects (CAIEs) between two factors for three-level designs using Kronecker products and permutation matrices. The causal estimation of CAMEs and CAIEs is then obtained under equal-replication complete randomization. In addition, we establish finite-sample unbiasedness, exact variance decompositions, conservative Neymanian variance estimators, and asymptotic normality, providing standardized statistics with limiting variances bounded above by unity. Numerical simulations verify these theoretical properties, while two real experimental datasets illustrate how the framework uncovers conditional sign reversals, intermediate-level extrema, and interaction heterogeneity missed by traditional analysis of variance and two-level designs.",
    "source": "arxiv"
@@ -39,12 +100,12 @@
    "primary_category": "stat.ME",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We develop a high-dimensional integrated covariance estimator for noisy, asynchronously observed high-frequency asset returns with weak factors and unknown asset groups.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We develop a high-dimensional integrated covariance estimator for noisy, asynchronously observed high-frequency asset returns with weak factors and unknown asset groups.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We develop a high-dimensional integrated covariance estimator for noisy, asynchronously observed high-frequency asset returns with weak factors and unknown asset groups. Global factors and microstructure noise can mask group-specific signals. We learn the groups by modeling lower-frequency asset characteristics as a group-structured tensor time series. Group principal component analysis (GPCA) pools intraday returns within groups to reduce idiosyncratic noise and recover weak group factors of heterogeneous strength. Under group separation and regularity conditions, GPCA with the estimated groups attains the convergence rates of the oracle that knows the groups. When the average group size grows faster than the idiosyncratic sparsity, grouping reduces the error bound for weak group factors relative to direct PCA, even when the true global component is removed for the latter. An extension, GPCA-TSR, relaxes loading orthogonality and allows the loadings to vary within groups. In the baseline simulations, GPCA approaches oracle accuracy and has lower covariance estimation errors than return-based benchmarks. For S\\&P~100 stocks over 2015--2024, GPCA-TSR delivers the lowest out-of-sample minimum-variance portfolio volatility at all nine gross-exposure bounds and the highest Sharpe ratio at six.",
    "source": "arxiv"
@@ -928,53 +989,6 @@
     "why": "Seizure detection is a practical problem where labeled events are scarce and classes are unbalanced, and the paper addresses both through a theory-backed approach. The text does not say how the method compares with current clinical or widely used detectors beyond the listed methods, so its practical value is not yet established."
    },
    "abstract": "Distinguishing seizure from non-seizure events in multichannel scalp electroencephalography (EEG) requires methods that capture evolving relationships within and across channels. These relationships can change over short intervals, while limited labeled events and unequal class sizes complicate classification. Motivated by this problem, we develop a framework that connects multivariate time series approximation, coefficient estimation, and feature-based classification. We first establish that a general class of multivariate locally stationary processes admits a time-varying vector autoregressive (VAR) approximation with smoothly varying coefficient matrices and a lag order that grows logarithmically with the series length. We then develop sieve-based estimators for the VAR coefficient matrices and establish their consistency. Building on these results, we construct discriminative classification features that summarize temporal changes in the estimated coefficient matrices, with the matrix norm and classification threshold selected from labeled training data. Numerical simulations demonstrate strong performance under class imbalance and temporally localized differences in dependence, together with robustness over the noise levels considered. In the analysis of the Siena Scalp EEG Database, the proposed method achieves the highest accuracy, F1 score, and seizure sensitivity among the methods compared.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00241",
-   "title": "Multilevel Markov Chain Monte Carlo for a Class of Partially Observed Diffusions with Noiseless Observations",
-   "url": "https://arxiv.org/abs/2612.00241",
-   "authors": [
-    "Riccardo Saporiti",
-    "Fabio Nobile",
-    "Ajay Jasra"
-   ],
-   "label": "arXiv:2612.00241v1",
-   "primary_category": "stat.CO",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Diffusion: a random process that evolves continuously over time, like a jittering particle or a fluctuating asset price.\n- Partially observed: only some quantities are measured, not the full state.\n- Noiseless observation: the measurement is exact, with no added measurement error, which forces the hidden process onto a constrained set at observation times.\n- Time-discretization: approximating a continuous process by steps in time, which introduces simulation error.\n- Bayesian estimation / posterior distribution: combining prior beliefs with data to get a probability distribution over unknown parameters and states.\n- Markov chain Monte Carlo (MCMC): a method that generates random samples from a complicated probability distribution by a chain of random moves.\n- Particle filter: a method that tracks many weighted guesses (\"particles\") of a hidden state as data arrive.\n- Multilevel method: combining cheap coarse approximations with fewer expensive fine ones to reduce total computing cost.\n- Mean-square error and computational effort: the typical squared error of the estimate, and the total computing work needed to reach it.",
-    "difficulty": "research-level",
-    "one_liner": "The paper develops multilevel Markov chain Monte Carlo methods, built on a particle filter from Zhumekenov et al., for Bayesian inference on partially observed diffusions observed through noiseless, low-frequency linear data, and conjectures a computational cost of O(ε^-2 log(ε)^2) for mean-square error O(ε^2).",
-    "plain": "The paper looks at a statistical estimation problem: we have a randomly evolving system (a diffusion, such as a drifting price or a moving particle) that we cannot see directly, and we only get exact readings of some function of it at widely spaced times. The authors design a computational method for estimating the most plausible values of the system's parameters and states given those readings. They state a conjecture about how much computing effort the method needs for a target accuracy, and say that numerical examples support it.",
-    "why": "Estimating hidden states from exact but sparse measurements is a recurring problem in finance, physics, and biology, and cost-reduction methods like multilevel estimation can matter when simulations are expensive. The result is a conjecture backed by numerical examples, not a proven theorem, so its strength should be judged accordingly."
-   },
-   "abstract": "In this paper, we consider Bayesian estimation of partially observed diffusions and associated parameters when the data are observed at regular and low-frequency time intervals as linear and noiseless functions of the diffusion at the given time point. This problem is particularly challenging because it constrains the diffusion process, at observation times, to particular manifolds defined by the noiseless data. Moreover, in most applications one must also time-discretize the diffusion process, further complicating matters. Using the particle filter of Zhumekenov et al. (arXiv:2601.08411), we develop new multilevel Markov chain Monte Carlo algorithms to estimate expectations of the posterior distribution. We conjecture that to achieve a mean-square error in estimation of $\\mathcal{O}(\\epsilon^2)$ for $\\epsilon>0$, the computational effort required is $\\mathcal{O}(\\epsilon^{-2}\\log(\\epsilon)^2)$. Several numerical examples support this claim.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01135",
-   "title": "Forecasting Network-Linked Functional Time Series",
-   "url": "https://arxiv.org/abs/2612.01135",
-   "authors": [
-    "Wenjun Yang",
-    "Haixu Wang",
-    "Han Lin Shang",
-    "Jingjing Wu"
-   ],
-   "label": "arXiv:2612.01135v1",
-   "primary_category": "stat.ME",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Functional time series: each time point's data is an entire curve (e.g., mortality rate as a function of age), not a single number.\n- Graph/network: a set of nodes (regions) with links between pairs that are neighbors or otherwise related.\n- Additive model: the prediction is written as a sum of separate parts, here a within-region temporal part and a cross-region graph part, which makes the decomposition interpretable.\n- Regularization: a penalty added during fitting that discourages overly complex solutions and helps the two parts capture different information.\n- Estimation error bound: a mathematical guarantee on how far the estimate may be from the truth in finite samples; the text says the bound shrinks as the number of forecast time points grows, under stated assumptions.",
-    "difficulty": "research-level",
-    "one_liner": "Proposes a graph-temporal functional additive model (GTFAM) that forecasts collections of functional time series linked by a graph, splitting predictions into within-node temporal and cross-node graph components, with an estimation error bound and simulation and Japanese mortality experiments.",
-    "plain": "This paper looks at forecasting data where each observation is a whole curve, such as age-specific death rates, recorded over time for many connected places like neighboring regions. The authors build a model that predicts each region's future curve using both its own history and the patterns of nearby regions. Their method is shown to beat several benchmark approaches in simulations and is applied to Japanese prefecture mortality data, where it performs competitively and gives an easy-to-read breakdown of the prediction.",
-    "why": "Many real datasets (health, climate, economics) combine curves with geographic or network structure, and existing forecasting tools often ignore that structure. The approach is a methodological contribution; the text does not indicate its adoption beyond the presented experiments."
-   },
-   "abstract": "Functional time series often arise in network-linked settings. A representative example is the collection of age-specific mortality curves observed over time across geographically connected regions. Each region corresponds to a node in a graph, and connections between neighboring regions represent potential dependence in the mortality patterns. We refer to collections of functional time series connected through a graph as network-linked functional time series. Existing forecasting methods, however, typically either ignore the network structure or are not designed for functional observations on a graph. To address this, we develop a graph-temporal functional additive model (GTFAM) that combines a within-node temporal component with a cross-node graph component to forecast future functional observations. Regularization encourages the two components to capture distinct predictive information. We study the finite-sample properties of the proposed estimator by establishing an estimation error bound. Under suitable assumptions, this bound decreases as the number of forecast time points increases. Simulation studies show that GTFAM improves forecasting accuracy relative to several benchmarks. In an application to Japanese prefecture-level age-specific mortality data, the model achieves competitive forecasting performance while providing an interpretable decomposition.",
    "source": "arxiv"
   }
  ]

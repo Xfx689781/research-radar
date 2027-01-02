@@ -1,7 +1,49 @@
 {
  "slug": "algebra",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49833",
+   "title": "Optimal colourings of Cayley tables of finite groups",
+   "url": "https://arxiv.org/abs/2612.49833",
+   "authors": [
+    "Mulin Tang"
+   ],
+   "label": "arXiv:2612.49833v1",
+   "primary_category": "math.GR",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Let $\\chi(L)$ denote the least number of partial transversals required to partition a Latin square $L$ of order $N$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $\\chi(L)$ denote the least number of partial transversals required to partition a Latin square $L$ of order $N$. It is conjectured that $\\chi(L)\\leq N+2$ for every Latin square of order $N$. We consider this problem for the Cayley table $L_G$ of a finite group $G$. Let $G$ be a finite group of order $N$ and let $P$ be a Sylow $2$-subgroup of $G$. When $P$ is nontrivial and cyclic, we prove that $\\chi(L_G)=N+2$ and construct a colouring with $N$ colour classes of size $N-1$ and two of size $N/2$. Otherwise, the Hall--Paige theorem gives $\\chi(L_G)=N$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50201",
+   "title": "Wilde's conjecture and applications",
+   "url": "https://arxiv.org/abs/2612.50201",
+   "authors": [
+    "Lee Tae Young"
+   ],
+   "label": "arXiv:2612.50201v1",
+   "primary_category": "math.GR",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We prove Wilde's conjecture on zeros of characters, order of elements and character ratios of finite groups.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove Wilde's conjecture on zeros of characters, order of elements and character ratios of finite groups. The proof is elementary and does not depend on the classification of finite simple groups. We also present several consequences of the conjecture, including several results related to open conjectures in character theory, an improvement of divisibility problem of number of solutions of equations in finite groups. We also give a solution of an open question concerning Hurwitz numbers, and give an extension using Wilde's conjecture.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50612",
    "title": "Matching, interchangeable and totally compatible products on Lie algebras",
@@ -13,12 +55,12 @@
    "primary_category": "math.RA",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We propose two definitions of matching pairs of anti-commutative products depending on permutations of the two products, one based on the Jacobi identity and the other one on the Leibniz identity, which are Lie analogues of $\\sigma$-matching associative products.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We propose two definitions of matching pairs of anti-commutative products depending on permutations of the two products, one based on the Jacobi identity and the other one on the Leibniz identity, which are Lie analogues of $\\sigma$-matching associative products.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We propose two definitions of matching pairs of anti-commutative products depending on permutations of the two products, one based on the Jacobi identity and the other one on the Leibniz identity, which are Lie analogues of $\\sigma$-matching associative products. We show that together they give rise to only two different notions: matching and total compatibility. We then study matching, interchangeable and totally compatible products on a Lie algebra $L$, treating separately the cases where $L$ is centerless and where $L$ is perfect. Whenever an inclusion between two of these classes is strict, we find the smallest dimension in which it is strict. We also show that all the matching products on a Lie algebra with trivial second scalar cohomology are Lie brackets determined by linear maps $[L,L]\\to L$, and that in characteristic zero this remains true for perfect centerless Lie algebras of dimension at most $10$, while in dimension $11$ there is a matching product that is not determined by such a map. As a consequence, we describe all such products on finite-dimensional simple Lie algebras over an algebraically closed field of characteristic zero. We also give a complete description of matching, interchangeable and totally compatible products on the Witt algebra. Finally, for several classes of Lie algebras we classify the matching products up to isomorphism.",
    "source": "arxiv"
@@ -34,12 +76,12 @@
    "primary_category": "math.RT",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Let $\\mathfrak{g}$ be a finite-dimensional reductive Lie algebra over an algebraically closed field of characteristic zero.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $\\mathfrak{g}$ be a finite-dimensional reductive Lie algebra over an algebraically closed field of characteristic zero.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $\\mathfrak{g}$ be a finite-dimensional reductive Lie algebra over an algebraically closed field of characteristic zero. We prove that the fraction division ring of $U(\\mathfrak{g})$ is a Weyl division ring over its centre if and only if every simple factor of $[\\mathfrak{g},\\mathfrak{g}]$ has type $A$. The same criterion holds for rational canonical coordinates on $\\mathfrak{g}^*$. Both assertions persist under extension of scalars and adjunction of free canonical pairs.",
    "source": "arxiv"
@@ -886,49 +928,6 @@
     "why": "The work gives a structured, algebraic way to organize nested cumulants through tree combinatorics, which may be useful to researchers in probability and combinatorial algebra. The text does not show how far the approach extends beyond the cases treated, so its wider reach is unclear."
    },
    "abstract": "We construct leaf-restriction Hopf algebras on reduced forests subject to local admissibility bounds, without contracting edges, and characterize coassociativity by an explicit compatibility condition. Admissible leaf partitions yield a cancellation-free antipode formula and a basis of the space of primitive elements that freely generates the Hopf algebra as a commutative algebra. The maximum admissible block number $\\mathcal N_\\lambda(\\tau)$ determines the reduced-coproduct depth of $\\tau$ and satisfies a recursion for reduced and mixing trees. As an application, we recover nested cumulants by evaluating the primitive elements associated with the blocks of admissible leaf partitions. Under approximate factorization, we bound the filtered degree of each such value in terms of the leaf degrees and the maximum admissible block number.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01590",
-   "title": "Stable wildness and tame quotients of free metabelian Lie algebras",
-   "url": "https://arxiv.org/abs/2612.01590",
-   "authors": [
-    "Alexei G. Miasnikov",
-    "Ivan P. Shestakov"
-   ],
-   "label": "arXiv:2612.01590v1",
-   "primary_category": "math.RA",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Lie algebra: a vector space with a bracket operation [x,y] satisfying antisymmetry and the Jacobi identity; \"free\" means generated by letters with no extra relations.\n- Metabelian: the commutator of commutators vanishes (the algebra is two steps from abelian).\n- Automorphism: a structure-preserving bijection of an algebra onto itself; IA automorphisms act trivially on the abelianization V = M_n/M_n'.\n- Tame: generated by a standard set of elementary automorphisms; wild: not so generated.\n- Stably tame: remains tame after adding extra free generators.\n- Equivariant homomorphism: a map that commutes with the linear change-of-basis action GL(V).\n- Exterior square Λ²V: a standard vector-space construction built from V.\n- K_1 class and Fox Jacobian: algebraic tools for measuring the invariant; not needed in detail for the main message.\n- Derived length: how many nested commutator steps until the algebra becomes abelian.",
-    "difficulty": "research-level",
-    "one_liner": "The paper defines a GL(V)-equivariant invariant ω from IA automorphisms of the free metabelian Lie algebra M_n to Λ²V, uses it to detect stably wild automorphisms, and identifies the quotient of IA automorphisms by tame ones with Λ²V for n ≥ 5.",
-    "plain": "This paper studies symmetry-like transformations of a particular algebraic structure built from n letters, the free metabelian Lie algebra, and asks which of them can be built from simple elementary steps (\"tame\") and which cannot (\"wild\"). The authors attach to each transformation an invariant, an element of a fixed vector space, that is zero exactly when the transformation is tame in a stable sense. Using this invariant, they show that certain specific transformations are wild, and that for n at least 5 the wild part is exactly measured by that vector space.",
-    "why": "Whether an automorphism is tame is a classical, hard question in algebra, and the paper gives a computable invariant that settles many cases, including showing that some explicit maps are not tame and that lifting to a larger solvable Lie algebra is possible only for tame maps. The connections to group and algebra automorphism theory are stated in the text, but the wider significance beyond this specialist setting is not something the text itself establishes."
-   },
-   "abstract": "Let $M_n$ be the free metabelian Lie algebra of rank $n$ over a field $F$, and let $V=M_n/M_n'$. To every IA automorphism $\\varphi$ of $M_n$ we attach an element $\\omega(\\varphi)\\in\\Lambda_F^2V$: the trace of a relative $K_1$ class of a noncommutative Fox Jacobian whose coefficient algebra has square-zero commutator ideal. The map $\\omega$ is a $GL(V)$-equivariant homomorphism, vanishes on tame automorphisms, and is compatible with adjoining free generators. Consequently the cubic Chein automorphism $w\\mapsto w+[[t,z],w]$, fixing the other free generators, is stably wild for every $n\\geq 3$, and so is the four-variable Lie analogue of Anick's automorphism. An exponential automorphism $exp(\\operatorname{ad}m)$ has invariant $-(n-1)m_2$, where $m_2$ is the quadratic component of $m$. For $n\\geq 5$, explicit finite commutator identities together with Umirbaev's generation theorem show that $\\omega$ identifies the quotient of IA automorphisms by tame IA automorphisms with $(\\Lambda_F^2V,+)$; in particular, $exp(\\operatorname{ad}m)$ is then tame exactly when $(n-1)m_2=0$. In every rank, an automorphism is stably tame if and only if $\\omega$ vanishes on its IA part; for $n\\geq 5$ every primitive element of $M_n$ is tame, whereas some primitive systems of $n-1$ elements are not. For free Lie algebras and free metabelian groups the analogous invariants vanish identically, and $\\omega$ obstructs lifting automorphisms of $M_n$ already to the free solvable Lie algebra of derived length three; for $n\\geq 5$, an automorphism of $M_n$ lifts to that algebra if and only if it is tame. Finally, for $n\\geq 4$ we approximate the cubic Chein automorphism to every finite degree by words of eight elementary automorphisms, all fixing $t$ and $z$. All results hold over arbitrary fields.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02126",
-   "title": "Brauer's problem 21",
-   "url": "https://arxiv.org/abs/2612.02126",
-   "authors": [
-    "Xiang Fan"
-   ],
-   "label": "arXiv:2612.02126v1",
-   "primary_category": "math.GR",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Finite group: a group with finitely many elements, such as the symmetries of a finite object.\n- Prime p and p-groups: groups whose size is a power of a prime p.\n- Block: an indivisible piece of a group's modular representation theory, grouping related representations.\n- Defect group: a p-subgroup attached to a block that measures its p-part \"size\".\n- Ordinary irreducible characters: basic building blocks of how a group acts as linear transformations over the complex numbers.\n- Brauer's problems: a list of open questions posed by Richard Brauer that guide the field.\n- Hethelyi–Külshammer conjecture: a proposed lower bound on the number of characters in a block of positive defect, here given as 2√(p−1).\n- Quasisimple groups and primitive linear groups: standard building-block families of finite groups used in the proof.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives an explicit bound on the order of defect groups of a finite group block in terms of its number of ordinary irreducible characters (answering Brauer's Problem 21), and proves the Hethelyi–Külshammer conjecture for primes p ≥ 14401.",
-    "plain": "This is about the internal structure of finite symmetry-like groups, studied through modular representation theory, which splits a group's behaviour into pieces called blocks. The paper shows that if a block has only a given number of basic \"character\" building blocks, then its defect groups (a measure of how much prime-power symmetry it carries) cannot be too large, and it gives an explicit size limit. It also proves a lower bound on how many such characters a block must have when its defect is positive, for sufficiently large primes.",
-    "why": "Brauer's problems are a long-standing list of central questions in representation theory, so settling one with an explicit bound is a meaningful step. The text does not describe wider applications, so its reach beyond this area is unclear."
-   },
-   "abstract": "For a block of a finite group, we bound the order of its defect groups explicitly in terms of the number of its ordinary irreducible characters, answering Brauer's Problem~21. We also establish the H\\'ethelyi--K\\\"ulshammer conjecture for $p\\geqslant14401$: every $p$-block of positive defect contains at least $2\\sqrt{p-1}$ ordinary irreducible characters. The proof uses primitive linear groups and blocks of quasisimple groups.",
    "source": "arxiv"
   }
  ]

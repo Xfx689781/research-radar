@@ -1,6 +1,6 @@
 {
  "slug": "ai-news",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
   {
    "uid": "news:a1e8725328a24e73",
@@ -2570,109 +2570,6 @@
     "why": "Large AI labs and investors backing a company this quickly signals strong interest in how AI agents will interact with websites. The text is too brief to say whether Ora's approach would change that, so its real significance is unclear."
    },
    "abstract": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:34c5bbb61c7db5c5",
-   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-   "authors": [
-    "Julie Bort"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- \"Open-weight\" model: the trained model's learned settings are published, so others can download, inspect, and run it on their own computers or servers, instead of only using it through a company's website or API.\n- \"Proprietary\" model: a model kept private by its maker, accessed only through the maker's service.\n- \"Prompts\" and \"data\": the questions, instructions, and documents a user feeds into an AI system.\n- \"Enterprise exhaust\": the article's term for the data trail a business leaves when using AI tools, such as prompts and usage information.\n- AWS (Amazon Web Services): Amazon's cloud computing arm, which rents computing and software services to businesses.\n- The article's framing of a \"U.S. (not Chinese)\" model reflects a wider competition among AI developers across countries.",
-    "difficulty": "introductory",
-    "one_liner": "Amazon Web Services (AWS) has released Ergo, its first in-house open-weight AI model, which the article presents as a U.S.-made alternative meant to keep enterprise prompts and data away from proprietary model makers.",
-    "plain": "Amazon's cloud division has put out a new AI model called Ergo, and says it is its first model built in-house that anyone can download and run. The article says the aim is to give businesses an American option that does not require them to send their questions and data to companies that keep their models private.",
-    "why": "Companies worry that the data they type into AI tools may be collected or reused, so a downloadable model they can run themselves could matter to them. The text is short and does not give details on how Ergo performs or how it is licensed, so its wider significance is unclear."
-   },
-   "abstract": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:a05883d786b6e98b",
-   "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-   "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-   "authors": [
-    "Jagmeet Singh"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Reliance Industries is a large Indian conglomerate; Jio is its telecom and digital services unit, chaired by Mukesh Ambani.\n- Accenture is a global consulting and IT services company that works with many large companies.\n- \"Enterprise AI\" means AI tools sold to businesses (for example, for operations or customer work), not to consumers.\n- A \"venture\" here means a joint business arrangement between two companies; the article does not say how ownership is split.\n- The article is brief and gives no product names, timelines, or revenue figures beyond the $480M total.",
-    "difficulty": "introductory",
-    "one_liner": "Reliance Jio and Accenture are forming a $480M venture that would use Reliance's businesses to build and test AI products and use Accenture's global customer base to sell them, with Jio reportedly targeting the U.S. enterprise AI market.",
-    "plain": "Jio, the telecom arm of India's Reliance group led by Mukesh Ambani, is teaming up with the consulting and technology firm Accenture on a joint business worth $480 million. The idea, as described, is that Reliance's own companies would serve as a testing ground for new AI tools, and Accenture's large roster of corporate clients would be the sales channel. The article's headline says the target is businesses in the United States.",
-    "why": "It shows how a large Indian conglomerate is trying to move into business-focused AI services in the U.S., a market where big consulting firms are already active. The article is short and gives few details, so it is unclear how the venture will work in practice or how large its returns might be."
-   },
-   "abstract": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:574d73863e278ecf",
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "url": "https://openai.com/index/openai-aws-reinvent-2026",
-   "authors": [],
-   "label": "OpenAI News",
-   "primary_category": "openai.com",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- OpenAI develops AI models such as the GPT series behind ChatGPT.\n- AWS is Amazon's cloud computing service, where companies rent computing power and software.\n- \"Enterprises\" means large businesses and organizations.\n- \"Cyber defenses\" means protections against hacking, data theft and similar attacks.\n- \"Bringing AI into production\" means moving AI from testing into everyday, live use.\n- re:Invent is AWS's large annual conference, where this was announced.",
-    "difficulty": "introductory",
-    "one_liner": "A short announcement says OpenAI and Amazon Web Services (AWS) are expanding their partnership to help enterprises improve cyber defenses and move AI into production use.",
-    "plain": "Two large tech companies, OpenAI (maker of ChatGPT) and Amazon's cloud division AWS, say they are widening their working relationship. The stated goals are helping businesses protect themselves against cyber threats and getting AI tools running in real day-to-day operations. The text gives no details on how this will work.",
-    "why": "Partnerships like this show where large AI providers and cloud hosts are putting their effort, especially into security and business adoption. The text is too thin to say what the expansion concretely includes, so its real significance is unclear."
-   },
-   "abstract": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:91808a9b191a5835",
-   "title": "Huang defends China chip strategy, denies national security violations",
-   "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-   "authors": [
-    "Rebecca Bellan"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Nvidia is a major maker of graphics processors (GPUs) used to train and run AI systems.\n- Export controls are U.S. government rules that limit sending advanced technology to certain countries, including China, to protect national security.\n- Congressional testimony is sworn or formal statements given to lawmakers during a hearing; it is not a court verdict.\n- A \"suspected intelligence asset\" means a person believed by investigators to be secretly helping a foreign government's spy agency; the article does not establish that this is true.\n- The article is a short news summary, so specifics of the allegations and Huang's full answers are not available here.",
-    "difficulty": "introductory",
-    "one_liner": "Nvidia CEO Jensen Huang, in congressional testimony, defended his company's sales of AI chips to China and denied export-control violations, while addressing his ties to a suspected Chinese intelligence asset.",
-    "plain": "Nvidia's chief executive, Jensen Huang, told a U.S. congressional hearing that selling advanced AI chips to China was justified and that his company did not break rules limiting such exports. He also responded to questions about his relationship with someone suspected of working for Chinese intelligence. The article is brief and does not give details of the testimony beyond these points.",
-    "why": "Lawmakers are scrutinizing how the most powerful AI chips reach China, which bears on U.S. trade policy and national security. The article gives no detail on any formal findings or charges, so its outcome is unclear."
-   },
-   "abstract": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-   "source": "rss"
-  },
-  {
-   "uid": "news:4bf7fccf283ba4cb",
-   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-   "authors": [
-    "Tim Fernholz"
-   ],
-   "label": "AI News & Artificial Intelligence | TechCrunch",
-   "primary_category": "techcrunch.com",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Starmind: the name given in the article for a planned constellation (a large group of coordinated satellites); the text does not describe its purpose beyond this.\n- SpaceX: the rocket and satellite company run by Elon Musk.\n- Nvidia: a major maker of the graphics processors (chips) widely used to train and run AI systems.\n- Chip configuration: the particular mix and arrangement of chips planned for the satellites; the article does not specify it.\n- The $19 billion figure is a headline claim about yearly spending or value on chips launched; the article does not explain its basis.\n- Source is a single brief news item with no quoted officials or primary documents provided.",
-    "difficulty": "introductory",
-    "one_liner": "A short news item reporting that SpaceX and Nvidia disclosed the chip setup planned for Elon Musk's proposed \"Starmind\" satellite constellation, with a headline claim of about $19 billion of chips launched into space each year.",
-    "plain": "The article is about a plan to put large numbers of computer chips into orbit as part of a future network of satellites called Starmind. According to the text, SpaceX and the chipmaker Nvidia have now said which chip arrangement they intend to use. The text itself is only two sentences long, so it gives no details on how the chips would work, how many satellites there would be, or how the figures were calculated.",
-    "why": "Plans to run computing hardware in orbit would be a notable shift in where AI processing happens, if they go ahead. The text is too thin to judge how realistic the plan is, so treat the headline dollar figure and the timeline as unconfirmed."
-   },
-   "abstract": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
    "source": "rss"
   }
  ]

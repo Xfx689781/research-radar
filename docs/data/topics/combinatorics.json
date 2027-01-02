@@ -1,7 +1,51 @@
 {
  "slug": "combinatorics",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49578",
+   "title": "The size of matchings in 1-planar graphs with minimum degree 7",
+   "url": "https://arxiv.org/abs/2612.49578",
+   "authors": [
+    "Sai Chen",
+    "Wei Li"
+   ],
+   "label": "arXiv:2612.49578v1",
+   "primary_category": "math.CO",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "A matching in a graph is a set of pairwise vertex-disjoint edges.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "A matching in a graph is a set of pairwise vertex-disjoint edges. A graph is $1$-planar if it admits a drawing in the plane in which each edge is crossed at most once. In 2022, Biedl and Wittnebel [\\textit{J.~Graph Theory}, 99 (2022), pp.~\\mbox{217--230}] established tight lower bounds on the matching number of simple $1$-planar graphs with minimum degrees $3$, $4$ and $5$. For simple $1$-planar graphs with order $n$, they conjectured lower bounds of $\\frac{3n+4}{7}$ and $\\frac{11n+12}{23}$ on the matching number for $1$-planar graphs with minimum degrees $6$ and $7$, respectively. Subsequently, Huang et al.~[\\textit{SIAM J.~Discrete Math.}, 36 (2022), pp.~\\mbox{2570--2584}] confirmed the first conjecture by showing that $\\frac{3n+4}{7}$ is the best possible lower bound on the matching number of simple $1$-planar graphs of order $n$~\\mbox{($n\\ge36$)} with minimum degree~$6$. In this paper, we prove the second conjecture by verifying that every simple $1$-planar graph of order $n$~\\mbox{($n\\ge92$)} and minimum degree~$7$ has a matching of size at least $\\frac{11n+12}{23}$, and this lower bound is tight.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50272",
+   "title": "Inflating divisible design graphs of Kabanov type by balanced generalized weighing matrices",
+   "url": "https://arxiv.org/abs/2612.50272",
+   "authors": [
+    "Keita Ishizuka",
+    "Hadi Kharaghani"
+   ],
+   "label": "arXiv:2612.50272v1",
+   "primary_category": "math.CO",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Ionin and Kharaghani inflated symmetric designs built from the hyperplanes of an affine space by balanced generalized weighing matrices and obtained strongly regular graphs.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Ionin and Kharaghani inflated symmetric designs built from the hyperplanes of an affine space by balanced generalized weighing matrices and obtained strongly regular graphs. We extend this inflation to symmetric divisible designs and apply it to Kabanov's divisible design graphs of $\\mathrm{AG}(e,p)$, $p$ an odd prime: after a rearrangement of the blocks, it applies when the bijections are the maps $z\\mapsto c-z$. As a result, whenever $\\kappa=(p^e-1)/(p-1)$ is a prime power, every difference set $S$ in $\\mathbb{Z}_p$ and every $t\\ge1$ give a divisible design graph on $p^e(\\kappa^{4t}-1)/(\\kappa-1)$ vertices, which is proper for $|S|\\ge2$. The smallest new example has parameters $(765,384,240,192,85,9)$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50482",
    "title": "Decomposing planar graphs of girth at least 5 into a forest and a subcubic forest",
@@ -16,12 +60,12 @@
    "primary_category": "math.CO",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We prove that the edges of every planar graph of girth at least 5 can be partitioned into two forests, one of which is subcubic.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We prove that the edges of every planar graph of girth at least 5 can be partitioned into two forests, one of which is subcubic.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We prove that the edges of every planar graph of girth at least 5 can be partitioned into two forests, one of which is subcubic. This settles the last open case of a problem posed by He et al. [J. Graph Theory 41 (2002), 307-317]. Moreover, if the graph is connected with a fixed embedding in the plane, then we can choose the forest with no degree restriction to be a spanning tree that contains every edge incident with either of two prescribed vertices on a common face. We also answer two related questions in the negative, one posed by Mies and the other by Merker and Postle.",
    "source": "arxiv"
@@ -39,12 +83,12 @@
    "primary_category": "math.CO",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We introduce folding theory, a new method for studying monochromatic embeddings.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We introduce folding theory, a new method for studying monochromatic embeddings.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We introduce folding theory, a new method for studying monochromatic embeddings. We fold the target graph step by step and then restore it in reverse order, using the number of extensions at each step to study the existence and number of monochromatic embeddings. As a first application, we prove that for any fixed number of colours $r\\geq 2$ and any sequence of positive integers $t=t(n)$, the ordered Ramsey number of the $t$-th power $P_n^t$ of a monotone path satisfies $R_{<}^{r}(P_n^t)=n^{r+o(1)} \\Longleftrightarrow t=o(\\log n)$. Here $R_{<}^{r}$ denotes the $r$-colour ordered Ramsey number. In particular, for fixed $t$, this result proves the multicolour conjecture of Gir\\~ao, B. Janzer and O. Janzer on the ordered Ramsey numbers of powers of paths. As a second application, we group vertices into layers by degree and use simultaneous recovery to prove that the two-colour Ramsey multiplicity constant of any graph $G$ with $E\\geq 2$ edges and degeneracy $d$ satisfies $C(G)\\geq 2^{-O(E(\\log E+\\log^2(2+d)))}$. Since $d\\leq E$, we can combine this estimate with the random colouring bound $C(G)\\leq 2^{1-E}$ to obtain, uniformly over all graphs $G$ with $E$ edges as $E\\to\\infty$, $C(G)=2^{-E^{1+o(1)}}$, thereby proving Fox's conjecture on two-colour Ramsey multiplicity.",
    "source": "arxiv"
@@ -892,50 +936,6 @@
     "why": "The paper answers two specific questions posed by Lecomte, so it settles open cases rather than opening a broad new area. The improved ratio bound for square grids is a concrete asymptotic result, but the text does not indicate wider applications."
    },
    "abstract": "The bowtie, formed by two triangles sharing a vertex, attains both the minimum order and the minimum size among isolate-free graphs whose target Ramsey number exceeds their ordinary Ramsey number. Its ordinary and target Ramsey numbers are 9 and 10, respectively. The first square grid with a strict gap is the $3\\times3$ grid. Its ordinary Ramsey number is 12 and its target Ramsey number is at least 14. These results answer two questions of Lecomte. Among graphs with five vertices and six edges, the bowtie is the unique counterexample up to isomorphism. Reproducible computations establish the five-edge cases needed for minimality and the ordinary Ramsey upper bound for the grid. Lean checks a finite lemma for the bowtie upper bound and parts of the lower-bound arguments. A general lower bound for targets of bounded maximum degree gives a strict gap for every sufficiently long two-row ladder and improves the asymptotic lower bound on the ratio of target to ordinary Ramsey numbers for square grids from $4/3$ to $\\sqrt{17}/3$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00253",
-   "title": "Ramsey theory for trees without amalgamation",
-   "url": "https://arxiv.org/abs/2612.00253",
-   "authors": [
-    "Stevo Todorcevic",
-    "Spencer Unger"
-   ],
-   "label": "arXiv:2612.00253v1",
-   "primary_category": "math.LO",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Ramsey theory: in any sufficiently large structure, some regular sub-pattern must appear.\n- Infinite structures: the rational numbers and the Rado graph are standard countable examples.\n- Big Ramsey degrees: a count of how many distinct \"types\" a substructure can take under colouring; Devlin proved these are finite for the rationals.\n- Amalgamation: a property saying that finite pieces can be consistently glued together; its failure is the main obstacle the paper addresses.\n- Trees: branching structures used here as the basic objects for the infinite-dimensional theory.",
-    "difficulty": "research-level",
-    "one_liner": "A研究 of infinite-dimensional Ramsey theory for trees, applied to spaces of copies of the rationals and the Rado graph, with a topological characterization behind a known result on big Ramsey degrees of the rationals and an abstract Ramsey theorem for a weaker notion of Ramsey property that does not satisfy amalgamation.</one_liner>\n<parameter name=\"plain\">This paper is about Ramsey theory, the study of how order is forced to appear inside large structures. It works with tree-shaped objects and with two standard infinite structures, the rational numbers and the Rado graph. The text says the authors prove several theorems in this area, give a topological description that supports a known result about the rationals, and identify one natural case where a general Ramsey principle still holds under a weaker condition.",
-    "plain": "",
-    "why": "The text gives only the abstract, so its importance is hard to judge from here. It appears to connect combinatorics of infinite structures with topology and with Devlin's theorem on the rationals, which is a recognized result in the field."
-   },
-   "abstract": "We prove some theorems about the infinite dimensional Ramsey theory of trees and apply the ideas to the study of spaces of copies of the rationals and the Rado graph. We also prove a topological characterization underlying the first author's proof of Devlin's theorem that the rationals have finite big Ramsey degrees. Finally, we give a natural instance where a version of the first author's ``Abstract Ramsey Theorem\" holds for a weak notion of Ramsey where underlying finite approximations fail the amalgamation axiom.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00648",
-   "title": "A new characterization of designs and an associated LP bound",
-   "url": "https://arxiv.org/abs/2612.00648",
-   "authors": [
-    "Michael Kiermaier",
-    "Lukas Klawuhn"
-   ],
-   "label": "arXiv:2612.00648v1",
-   "primary_category": "math.CO",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Design (t-design): a family of objects where every small group of t points, or every overlap pattern up to level t, appears equally often.\n- Semilattice: a partially ordered structure of subsets, used here to organize how objects intersect.\n- Intersection distribution: the fractions of pairs of objects that overlap in each possible amount.\n- Cauchy--Schwarz inequality: a basic inequality bounding averages of products, used to derive the constraints.\n- Linear programming (LP) bound: an upper limit on a set's size found by optimizing a linear objective under linear constraints.\n- Delsarte's LP bound: a classical, spectral-method version of this kind of limit for codes and designs, based on an association scheme.\n- Association scheme: a symmetric structure with eigenvalue data that the spectral method uses.",
-    "difficulty": "research-level",
-    "one_liner": "The paper characterizes t-designs in regular semilattices via an averaged intersection distribution and a Cauchy--Schwarz-derived inequality system, yielding a combinatorial LP bound on simple t-design size and relating it to Delsarte's LP bound in the Delsarte-regular case.",
-    "plain": "The paper studies \"designs,\" which are carefully balanced collections of objects (such as sets of blocks or codewords) spread so that certain overlap patterns occur evenly. The authors show that a balance condition at a given level can be checked with a single equality taken from a family of inequalities, a criterion they say appears new even for classical designs. They use this to build a bound on how large such a balanced collection can be, obtained purely by counting rather than by spectral (eigenvalue) methods.",
-    "why": "The result gives a counting-based route to size limits for designs, and in the Delsarte-regular setting the paper says this bound is never stronger than Delsarte's LP bound. It is also said to apply to regular semilattices that lack an association scheme structure, where spectral tools may not be available, though the text does not show how broadly it applies in practice."
-   },
-   "abstract": "We study designs in regular semilattices through their averaged intersection distribution. By a Cauchy--Schwarz argument, we obtain a system of inequalities such that equality at level $t$ is equivalent to the $t$-design property. This single-equality criterion appears to be new even for classical combinatorial designs. It also leads to an entirely combinatorial linear programming bound on the size of a simple $t$-design, analogous to Delsarte's spectral bound. In the more restrictive Delsarte-regular setting, we identify the averaged intersection distribution as the $\\nu$-transform of the inner distribution and relate the resulting $\\nu$-distribution explicitly to Delsarte's dual distribution. This shows that Delsarte's LP bound is at least as strong as the new combinatorial bound. The latter can nevertheless yield non-elementary results and remains available for regular semilattices without an association scheme structure.",
    "source": "arxiv"
   }
  ]

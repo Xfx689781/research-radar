@@ -1,7 +1,55 @@
 {
  "slug": "reinforcement-learning",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.51113",
+   "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+   "url": "https://arxiv.org/abs/2612.51113",
+   "authors": [
+    "Ziyang Xu",
+    "Haitian Zhong",
+    "Hao Zhou",
+    "Hao Qin",
+    "Chenhan Jin",
+    "Shengze Xu",
+    "Tieyong Zeng"
+   ],
+   "label": "arXiv:2612.51113v1",
+   "primary_category": "cs.LG",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading ri…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Theorem: under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality and gives zero expected pre-optimizer on-policy gradient (off-policy PPO clipping breaks it), exposing 150x/158x asymmetric noise KL blowups across two families. Second, we introduce sign-symmetric frozen-reference perturbation credit (instantiated with premise edits as Premise-Lift RLVR) via one frozen-reference pass on an unlabelled edit (zero CoT grading, rollouts, or extra weights). Across 44 runs on four 4B-8B models, Premise-Lift yields replicated Qwen3-8B gains (+6.4 pp vs. Dr.GRPO; beating GRPO and all controls) and strong Qwen3-4B gains vs. Dr.GRPO (+13.4 pp; directional vs. GRPO), with modest gains on Llama-3.1-8B/Qwen2.5-7B. Even meaning-preserving edits capture the bulk gain (+7.4 pp); semantic flips and frozen anchoring add directional gains.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50958",
+   "title": "Non-Identifiability of Volatility and Stochasticity: Implications for Exploration and Its Interpretation",
+   "url": "https://arxiv.org/abs/2612.50958",
+   "authors": [
+    "Yueyang Liu"
+   ],
+   "label": "arXiv:2612.50958v1",
+   "primary_category": "cs.LG",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "In the classical stationary bandit model, where each arm's latent mean is fixed over time, the joint distribution of rewards uniquely determines their decomposition into latent means and zero-mean noise.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In the classical stationary bandit model, where each arm's latent mean is fixed over time, the joint distribution of rewards uniquely determines their decomposition into latent means and zero-mean noise. In Gaussian and Bernoulli restless bandits, the same reward process can admit a continuum of decompositions that divide reward variability between volatility, changes in the latent mean, and stochasticity, the noise around it. We show that the choice of decomposition can affect how much and how often the latent mean changes, as well as the variance and shape of its posterior, while leaving its posterior mean unchanged. In two-armed Gaussian bandits with independent noise, changing the decomposition of the same reward process can make Thompson sampling explore more and an upper confidence bound (UCB) algorithm explore less. In Bernoulli bandits, even when each arm's noise variance is held fixed, the choice of decomposition can change the behavior of Thompson sampling alone, UCB alone, both, or neither. Conversely, different exploration rules under different decompositions can induce the same joint distribution of actions and observed rewards, limiting what researchers can infer about human exploration.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50227",
    "title": "JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models",
@@ -18,12 +66,12 @@
    "primary_category": "eess.SP",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Continuous user equipment (UE) tracking is required by many location-based services in 5G and 6G networks, but transmitting the positioning reference signal (PRS) in every slot occupies a large amount of time-frequency resources.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Continuous user equipment (UE) tracking is required by many location-based services in 5G and 6G networks, but transmitting the positioning reference signal (PRS) in every slot occupies a large amount of time-frequency resources.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Continuous user equipment (UE) tracking is required by many location-based services in 5G and 6G networks, but transmitting the positioning reference signal (PRS) in every slot occupies a large amount of time-frequency resources. This raises the question of how to allocate the PRS across base stations (BSs) and slots to track the UE with fewer resources. We study this problem where a central controller decides in each slot how many subcarriers each BS uses for the PRS, with the goal of minimizing a weighted sum of the PRS cost and the tracking error. We formulate it as a partially observable Markov decision process and decompose it into an estimation subproblem and a policy optimization subproblem. Since the UE mobility and the site-specific channel are unknown, we propose JEPA-Loc, which learns a world model based on the joint embedding predictive architecture (JEPA). The world model keeps a latent belief state of the UE, from which the position and the tracking error are predicted. The allocation policy is then trained by proximal policy optimization on trajectories imagined by the world model. Ray-tracing simulations show that JEPA-Loc achieves lower tracking errors than the baseline trackers across all considered PRS sizes and requires fewer PRS resources to achieve the same tracking accuracy.",
    "source": "arxiv"
@@ -40,12 +88,12 @@
    "primary_category": "cs.LG",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "A math model can give the right answer long before it stops writing.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A math model can give the right answer long before it stops writing.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A math model can give the right answer long before it stops writing. With a fixed token budget, should we finish all responses to some prompts or select responses within each group? We decompose the group-centered policy gradient by how many completions each term requires. This yields an unbiased estimator and a criterion for when finer selection helps. In a frozen audit of 768 groups of eight math responses, reallocating tokens across prompts reduces gradient mean squared error by 29.50% relative to PAIR at similar cost. A learned prior and one draw per prompt reduce it by 39.04%. Finer selection reduces the remaining error by 2.54% (97.5% CI $[-1.24,6.30]$). At a 384-token cap, a stratified prior for unboxed responses reduces group-centered residual variance by 13.22% in replay. Online, we combine one draw per prompt with a binary first-box prior at a 719-token cap. At half budget, our mean accuracy across three seeds exceeds that of full generation by 4.952 percentage points. At full budget we lead both baselines on one seed and trail both on another. A gradient safeguard stops the third run at 73.568% of budget.",
    "source": "arxiv"
@@ -969,55 +1017,6 @@
     "why": "Restless bandits model practical settings such as wireless channel access, federated learning client selection, and recommendations, where options change even when not chosen. The shift from a weak, fixed-arm benchmark to a dynamic, belief-based benchmark is the paper's main conceptual move; its practical impact beyond the simulations is not established by the text."
    },
    "abstract": "We study the restless multi-armed bandit (RMAB) problem, where at each time a player chooses one of K arms, observes its state, and receives a reward, while all arms evolve according to unknown Markovian dynamics. This problem class has been applied to a variety of problems, including spectrum access with time-varying channels, federated learning with client selection over unreliable links, and recommendation systems with evolving user preferences. Solving the RMAB problem is mathematically intractable even when the arm dynamics are known, making it particularly challenging in the unknown dynamics setting. Existing approaches for unknown dynamics typically employ weak regret benchmarks, comparing performance against the best fixed arm selected in hindsight. In this work, we move beyond the conventional weak regret framework by establishing a learning framework centered on the myopic policy, a dynamic, belief-dependent strategy. We introduce a regret criterion relative to a myopic genie with full knowledge of the underlying dynamics and develop the Myopic Learning for Restless Bandits (MLRB) algorithm to learn this policy under unknown dynamics and partial observability. The algorithm integrates adaptive exploration, online estimation of Markovian dynamics, and belief-state tracking to enable dynamic arm selection. We establish a finite-time regret bound and show that MLRB achieves logarithmic regret with respect to the myopic genie under appropriate conditions. Simulation results show that MLRB significantly outperforms state-of-the-art methods, validating the effectiveness of our approach.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02008",
-   "title": "$\\delta$-APO: Domain Adaptive Policy Optimization for Large Multimodal Learning",
-   "url": "https://arxiv.org/abs/2612.02008",
-   "authors": [
-    "Thanh-Dat Truong",
-    "Huu-Thien Tran",
-    "Vinh-Tiep Nguyen",
-    "Ashley Dowling",
-    "Bhiksha Raj",
-    "Khoa Luu"
-   ],
-   "label": "arXiv:2612.02008v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Large multimodal models (LMMs): AI systems that take in images and text and generate text responses.\n- Distribution shift: when the data a model meets at deployment differs from what it was trained on.\n- Unsupervised domain adaptation: adjusting a model to a new data setting using no labels for the new data.\n- Reinforcement learning and policy gradients: updating a model based on reward signals for its outputs.\n- Group Relative Policy Optimization (GRPO): a training method that scores a group of sampled responses against each other rather than using a separate value model.\n- Maximum Mean Discrepancy (MMD): a statistical distance that measures how different two sets of data representations are.\n- Reward model: a learned scoring function; this method avoids needing one.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes δ-APO, a reward-based policy optimization method that adapts large multimodal models to unlabeled target domains using sequence-level rewards derived from Maximum Mean Discrepancy objectives, without a learned reward model.",
-    "plain": "Large AI models that handle both images and text often perform worse when deployed on data that looks different from their training data, and the new data has no answer labels. This paper describes a way to adjust such a model using labeled examples from the original data and unlabeled examples from the new setting. The authors report state-of-the-art results on several multimodal adaptation benchmarks, though the text does not give the detailed numbers.",
-    "why": "Adapting models to new settings without labels is a practical problem for deployed AI systems, so the approach may be of interest to that community. The text does not show how large the gains are or how the method compares beyond the summary claim, so its significance should be judged after reading the full experiments."
-   },
-   "abstract": "Large Multimodal Models (LMMs) encounter distribution shifts when deployed in environments without target response annotations. Unsupervised domain adaptation addresses this setting, but adapting variable-length responses requires feedback that guides transfer while preserving multimodal correctness. To address this problem, we propose Domain-Adaptive Policy Optimization DAPO or ($\\delta$-APO), which derives sequence-level rewards from labeled source pairs and unlabeled target inputs without a learned reward model. Our $\\delta$-APO approach presents two complementary signals: a domain discrepancy reward that guides target behavior toward correct source behavior, and a compatibility reward that discourages input-inconsistent alignment. Both arise as analytical witnesses of explicit Maximum Mean Discrepancy objectives over frozen reference-model representations. Group Relative Policy Optimization uses these rewards to update the LMM without human preferences or a learned value function. We establish that the dual rewards recover the adaptation policy gradient, characterize compatibility separation, and derive a target-risk bound under behavior sufficiency. Experimental results across different multimodal domain adaptation benchmarks show the State-of-the-Art (SOTA) performance of our proposed method.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00694",
-   "title": "Instability of Meta-Learning Intrinsic Rewards for Policy Gradient Reinforcement Learning",
-   "url": "https://arxiv.org/abs/2612.00694",
-   "authors": [
-    "Dilith Jayakody",
-    "Domenic Rosati",
-    "Janarthanan Rajendran"
-   ],
-   "label": "arXiv:2612.00694v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Reinforcement learning: an agent learns by trying actions and getting reward signals.\n- Policy gradient: a method that directly adjusts the agent's action-choosing rule based on reward.\n- Extrinsic vs. intrinsic reward: real task reward from the environment vs. an internally generated bonus meant to encourage exploration or learning.\n- Meta-learning: learning the learning signal itself, here the intrinsic reward function.\n- Value function: a learned estimate of future reward, used to judge actions; its errors produce the \"value loss.\"\n- Shared encoder: one neural network component feeding both the policy and value networks, so their updates interact.\n- Phasic policy gradient: a variant that separates policy and value training to reduce such interference.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that meta-learned intrinsic rewards (LIRPG-style) can collapse policy learning in high-dimensional domains with a shared policy-value encoder, and that decoupling policy and value optimization via phasic policy gradient methods is one simple remedy.",
-    "plain": "Some AI training methods let a program learn its own \"bonus\" signals, called intrinsic rewards, to guide it when real rewards are rare or late. This paper finds that these learned bonuses can fail badly in complex, high-dimensional settings: when training relies on the bonuses alone, the agent's performance falls to near-random. The authors trace the cause to the bonuses changing constantly and densely, which creates large, noisy value-estimate errors that drown out the updates that should improve the agent's policy.",
-    "why": "Meta-learned intrinsic rewards are a growing research direction, and this paper points to a specific, reproducible failure mode in methods built on LIRPG. The proposed fix, separating the policy and value updates, is simple, though the text alone does not show how broadly it generalizes."
-   },
-   "abstract": "Meta-learned intrinsic rewards are a powerful tool for shaping policy learning in reinforcement learning, particularly when extrinsic rewards are sparse, delayed, or unavailable. Learning Intrinsic Rewards for Policy Gradient (LIRPG) RL methods introduced this paradigm and serves as the foundation on which subsequent meta-learned intrinsic reward methods are built. While LIRPG and LIRPG-based methods have shown strong results in low-dimensional domains, their behavior in high-dimensional domains, where the policy and value networks use a shared encoder, remains poorly understood. In this work, we analyze meta-learned intrinsic rewards in high-dimensional domains and uncover a consistent failure mode, particularly when training with intrinsic rewards alone, where performance collapses to near-random behavior. We identify the root cause as dense, non-stationary intrinsic rewards inducing large and high-variance value losses that dominate shared encoder updates, suppressing policy learning. We further demonstrate that decoupling policy and value optimization, using existing phasic policy gradient methods, is one simple and effective approach to addressing this issue.",
    "source": "arxiv"
   }
  ]

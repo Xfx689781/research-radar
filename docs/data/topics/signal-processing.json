@@ -1,7 +1,54 @@
 {
  "slug": "signal-processing",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49575",
+   "title": "Wireless Sensing for Sleep Bruxism Monitoring: What Radar Measures and What Needs Validation",
+   "url": "https://arxiv.org/abs/2612.49575",
+   "authors": [
+    "Yueyue Guo",
+    "Yuanhao Cui",
+    "Qiankai Shen",
+    "Xiaojun Jing",
+    "Jie Yang",
+    "Zhiyong Feng"
+   ],
+   "label": "arXiv:2612.49575v1",
+   "primary_category": "eess.SP",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Sleep bruxism involves jaw-muscle activity during sleep.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Sleep bruxism involves jaw-muscle activity during sleep. Grinding moves the jaw and deforms the overlying skin, whereas sustained clenching may involve limited jaw displacement. Facial electrodes can make repeated overnight assessments burdensome. Radar and Wi-Fi can remotely detect changes in radio-frequency signals reflected by moving tissue, including contributions from chest motion (respiration and cardiac motion), throat motion (swallowing), and other body movements. We therefore examine how to distinguish jaw motion from these competing sources and group detections from successive analysis windows into a single candidate jaw-motion event. The tutorial relates current assessment methods to physical changes accessible to wireless sensing. Numerical examples then explain how motion direction, overlapping reflections, and signal processing shape measurements. In 40 awake adults, we tested whether selected 2-s radar spectrograms could distinguish instructed grinding, other movements, and stillness in participants held out from training. Temporal sequence models achieved mean Macro-F1 scores of 88.32%-89.26%, outperforming the model that averaged features over the whole window (78.09%). An evidence ladder and validation protocol chart a path from controlled recognition to continuous overnight and multi-night monitoring. Although respiratory and cardiac motion can complicate jaw-motion attribution, we propose testing whether including them alongside jaw-motion measurements improves agreement with independently scored sleep events. Reliable nightly monitoring requires well-defined candidate-event boundaries, validation against an independent sleep reference, and explicit accounting of usable sleep observation time.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49244",
+   "title": "Quantum-Limited Polarimetric Detection of Fluctuating Targets Under Coherent-State Illumination",
+   "url": "https://arxiv.org/abs/2612.49244",
+   "authors": [
+    "Salman Liaquat"
+   ],
+   "label": "arXiv:2612.49244v1",
+   "primary_category": "quant-ph",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Quantum radar analyses of fluctuating targets commonly assume a scalar reflectivity and leave open how polarization diversity and polarization-time coding enter the quantum-limited detection problem.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Quantum radar analyses of fluctuating targets commonly assume a scalar reflectivity and leave open how polarization diversity and polarization-time coding enter the quantum-limited detection problem. This article analyzes a monostatic radar that transmits coherent states with an arbitrary polarization-time code and observes a zero-mean Gaussian (Swerling~I) scattering matrix in isotropic thermal background. For known target covariance, orientation, and interpulse phases, detection reduces to discriminating two commuting multimode thermal states, and photon counting in the signal eigenmodes attains the Helstrom limit. Exact finite expressions are derived for the error probability and for the receiver operating characteristic with randomized thresholds. A total photon-count receiver that uses neither the orientation nor the interpulse phases approaches this limit asymptotically. The diversity order equals the rank of the signal covariance and is at most three for reciprocal targets. At high signal-to-noise ratio, photon counting requires $10\\log_{10}[(1+N_B)\\ln(1+1/N_B)]$~dB less signal than optimal heterodyne reception under the same illumination, where $N_B>0$ is the background photon number per mode. Orthogonal codes, including the Alamouti code, are asymptotically optimal for every full-rank target covariance. For one representative covariance and $N_B=0.1$, polarization diversity saves 10.6~dB relative to single-channel detection at a detection probability of 0.99 and a false-alarm probability of $10^{-6}$. These results are idealized benchmarks and imply neither an entanglement-assisted advantage nor a hardware performance prediction.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49714",
    "title": "A Review of Interpretable AI for Anti-Jamming and Clutter Suppression in Digital Array Radar",
@@ -18,12 +65,12 @@
    "primary_category": "eess.SP",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Anti-jamming and clutter suppression in digital array radar are increasingly challenged by complex electromagnetic environments and cognitive electronic warfare.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Anti-jamming and clutter suppression in digital array radar are increasingly challenged by complex electromagnetic environments and cognitive electronic warfare.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Anti-jamming and clutter suppression in digital array radar are increasingly challenged by complex electromagnetic environments and cognitive electronic warfare. The performance of conventional analytical methods is limited by model mismatch, whereas purely data-driven deep learning methods often suffer from limited interpretability, poor generalization, and substantial training data requirements. These limitations can be mitigated by incorporating prior knowledge of radar physics into explainable artificial intelligence (AI) models. This article presents a comprehensive review of interpretable methods for anti-jamming and clutter suppression in digital array radar. The echo separation mechanisms of waveform-diverse radar, frequency diverse array radar, and multiple-input multiple-output radar are systematically compared. The statistical characteristics of ground, weather, and sea clutter are examined, together with the waveform correlation and spatial coherence of various types of interference. According to how physical knowledge is incorporated into neural networks, existing methods are classified into three categories, namely, physics-guided representation and constraint networks, model-driven learning and algorithm unrolling networks, and domain knowledge-embedded networks. For each category, the mechanisms through which physical knowledge enhances interpretability are analyzed, and representative methods are compared across different radar applications. Finally, key technical challenges and promising research directions are identified for the development of next-generation intelligent radar systems.",
    "source": "arxiv"
@@ -42,12 +89,12 @@
    "primary_category": "eess.SP",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Deep Learning (DL) has emerged as a promising paradigm for wireless receivers, enabling Joint Channel Estimation and Signal Detection (JCESD) with superior performance over conventional methods.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Deep Learning (DL) has emerged as a promising paradigm for wireless receivers, enabling Joint Channel Estimation and Signal Detection (JCESD) with superior performance over conventional methods.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Deep Learning (DL) has emerged as a promising paradigm for wireless receivers, enabling Joint Channel Estimation and Signal Detection (JCESD) with superior performance over conventional methods. However, their black-box nature and high computational complexity hinder transparency, reliability, and practical deployment. To bridge this gap, we introduce X-CEED, an Entropy-CAM-based explainable artificial intelligence (XAI) framework. By integrating Shannon entropy measure, X-CEED effectively suppresses noisy and low-informative inputs, kernels, and layers while isolating critical decision-making features. The results reveal that DL-based JCESD reliably leverages pilot symbols to extract high-level representations from data symbols for Log-Likelihood Ratio (LLR) estimation. Furthermore, these explanations guide an XAI-assisted structural optimization process to efficiently compress the employed architecture. Experimental results demonstrate that X-CEED reduces the computational complexity of DenseNet and DeepRx JCESD models by 70.13% and 86.34%, respectively, while fully preserving bit error rate (BER) performance. These findings establish X-CEED as an interpretable and complexity-efficient solution for reliable DL-based physical-layer design.",
    "source": "arxiv"
@@ -976,52 +1023,6 @@
     "why": "Small medical datasets limit how well AI tools can be trained, so a way to expand them could matter for monitoring progressive neurological conditions. The text reports gains mainly on the most under-represented severity class, but it does not show how well these results hold on larger or independent datasets, so the practical value remains unclear."
    },
    "abstract": "The artificial intelligence introduction to signal processing is constrained by the scarcity of labelled data, particularly for gait analysis which has a great impact in bio-measurement and progressive neurological conditions such as Parkinson's disease. Synthetic data augmentation, in which artificial training samples are generated to expand the effective dataset, offers a route around this constraint. This study develops a novel gait multi-conditional Wasserstein generative adversarial network (G2AN) with gradient penalty to generate synthetic vertical ground reaction force gait signals conditioned on Hoehn & Yahr severity stage and evaluate them as augmentation for downstream Parkinson's disease classification. Synthetic-data augmentation raised binary Parkinson's disease detection accuracy from 65% to 85% and four-class severity staging accuracy from 32% to 76%, with the largest gains observed on the most under-represented severity class. The approach suggests that generative augmentation may offer a tractable route to improving severity classification on extremely small gait datasets.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00290",
-   "title": "Steering a Hive: Scale-Free Beamforming for Very Large Antenna Arrays",
-   "url": "https://arxiv.org/abs/2612.00290",
-   "authors": [
-    "Raghu Mudumbai",
-    "Bradley Hamilton",
-    "Soura Dasgupta"
-   ],
-   "label": "arXiv:2612.00290v1",
-   "primary_category": "eess.SP",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Beamforming: combining signals from many antennas so they add up constructively in the direction of a desired signal.\n- Antenna array: a set of antennas whose signals are processed together; larger arrays can gain more signal strength.\n- Zero-forcing: a beamforming approach that chooses weights to cancel interference from other sources.\n- Channel knowledge: information about how the radio signal travels from source to antenna; the method here does not need it in advance.\n- Distributed processing: each element computes locally, rather than one central unit handling all the raw data.\n- Scale-free: the amount of communication and computation per element and at the center does not grow with the number of elements.",
-    "difficulty": "research-level",
-    "one_liner": "A distributed, scale-free scheme in which a very large antenna array adaptively learns zero-forcing beamforming weights from only aggregate feedback from the array processor, with no prior channel knowledge.",
-    "plain": "Large groups of antennas can focus on a wanted radio signal and ignore interference, but the central computer that combines their signals becomes a bottleneck as the group grows. This paper proposes a design where each antenna works on its own and the central processor only sees summary information for the whole array, never the raw signals from individual antennas. The authors show, with an iterative algorithm, that the antennas can learn the right combining weights this way using only a small amount of feedback.",
-    "why": "As arrays grow, the cost of computing and moving data at a central point rises, so a design whose processing does not depend on array size could matter for very large systems. The text does not show how it performs against classical methods or in real hardware, so its practical significance is uncertain."
-   },
-   "abstract": "We consider the general problem of a very large antenna array that seeks to detect a desired signal by optimally combining the signals received by each array element at an array processor without prior channel knowledge. While large arrays can deliver proportionally large beamforming gains, the array size is limited in practice by computational and bandwidth requirements that grow with the number of elements with classical array processing techniques. We propose a novel method to overcome this bottleneck that imposes a constraint that the array must always function as a hive collective. Specifically, we require that the array processor can only access aggregate information from the array as a whole and has no access to the raw received signals or other local information at individual array nodes. Likewise, all information from the array processor must be addressed to the array as a whole and be independent of the array size. Thus individual array nodes are rendered entirely invisible to each other and to the array processor. This ensures that all processing in the array is completely scale-free. We demonstrate this concept with an iterative optimization algorithm that allows the array elements to adaptively learn the optimal zero-forcing beamforming weights in a distributed fashion guided by a small amount of feedback from the array processor without requiring any prior channel knowledge.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00882",
-   "title": "Blind Equalization for Underwater Acoustic Channels Using Bernoulli Sparse Variational Autoencoders",
-   "url": "https://arxiv.org/abs/2612.00882",
-   "authors": [
-    "Kaixuan Cong",
-    "Jun Tao",
-    "Yulin Wang"
-   ],
-   "label": "arXiv:2612.00882v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Equalizer: a filter at the receiver that cancels distortion introduced by the channel.\n- Blind equalization: equalizing without known reference symbols sent for calibration.\n- Underwater acoustic (UWA) channel: sound-based link in water, with strong multipath echoes and low signal-to-noise ratio.\n- Sparse channel: most of the possible echo delays carry no energy; only a few do.\n- Variational autoencoder (VAE): a neural network that learns a compressed probabilistic model of data and is trained by maximizing an evidence lower bound (ELBO).\n- Bernoulli variable: a yes/no switch, here indicating whether each channel path is active.\n- Constant modulus algorithm (CMA): a classic blind equalizer that exploits the fact that transmitted symbols have constant amplitude.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a Bernoulli sparse variational autoencoder (BS-VAE) equalizer for blind equalization of underwater acoustic channels, using a closed-form sparsity term in the training objective and reporting better results than CMA and existing VAE equalizers.",
-    "plain": "Underwater sound is a poor way to send data: echoes and distortion smear signals, especially when the noise is high. This paper tries to undo that smearing without sending known training signals, using a neural-network model that assumes the underwater channel is \"sparse,\" meaning only a few of its paths really matter. The authors report that their method beat a classic baseline (the constant modulus algorithm) and earlier neural versions in their experiments.",
-    "why": "Underwater communication matters for ocean monitoring and submarine networks, where pilot signals are costly and channels are hard to model. The text does not give the size of the gains or the test conditions, so the strength of the result is hard to judge from this abstract alone."
-   },
-   "abstract": "Blind equalization for underwater acoustic (UWA) communications remains challenging in highly dispersive and low signal-to-noise ratio (SNR) channels. Motivated by the success of variational autoencoder (VAE) blind equalization in wireless communications, we propose a VAE equalizer tailored for UWA communications. It makes use of the sparse property of UWA channels by introducing Bernoulli-distributed channel-support variables into the physical generative model, and is named the Bernoulli sparse variational autoencoder (BS-VAE) equalizer. An analytically tractable evidence lower bound (ELBO) with a closed-form sparsity regularization term, is derived. It was employed to drive the training of the equalizer. Pool experimental results showed the proposed BS-VAE equalizer consistently outperforms conventional constant modulus algorithm (CMA) and existing VAE blind equalizers.",
    "source": "arxiv"
   }
  ]

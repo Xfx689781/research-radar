@@ -1,7 +1,55 @@
 {
  "slug": "information-theory",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49229",
+   "title": "Inter-Session Coding in Undirected Networks: One Unicast, One Multicast",
+   "url": "https://arxiv.org/abs/2612.49229",
+   "authors": [
+    "Xindan Zhang",
+    "Sirui Liu",
+    "Zongpeng Li",
+    "Xiying Fan",
+    "Baochun Li"
+   ],
+   "label": "arXiv:2612.49229v1",
+   "primary_category": "cs.IT",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Network coding allows intermediate nodes to combine the information they receive before forwarding it.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Network coding allows intermediate nodes to combine the information they receive before forwarding it. Intra-session coding combines information only within a single session, whereas inter-session coding allows information from different sessions to be combined so that a single transmission can serve multiple sessions. We show that in undirected networks, inter-session coding can offer a throughput advantage over intra-session coding alone even with just one unicast and one multicast. Our key idea is to merge two of three unicasts into a single multicast and connect the multicast receivers to the original network in a way that preserves the coding advantage. This construction transforms any undirected three-unicast network with a coding advantage into an undirected network with two sessions in which inter-session coding offers a throughput advantage. We use this construction to obtain a 28-vertex network with one unicast and one multicast with three receivers. We prove that the throughput advantage of inter-session coding over intra-session coding alone is $98/97$. After removing one of the multicast receivers, we show that inter-session coding still offers a throughput advantage of $162/161$ and characterize the capacity regions with and without inter-session coding. Finally, we prove that for one unicast and one multicast with $k$ receivers, the throughput advantage of inter-session coding is at most $2-1/k$.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50120",
+   "title": "Decision-Feedback-Based Differential Space-Time Line Coding for Non-Constant Modulus Constellations",
+   "url": "https://arxiv.org/abs/2612.50120",
+   "authors": [
+    "Han-Gyeol Lee",
+    "Jingon Joung",
+    "Hamid Jafarkhani"
+   ],
+   "label": "arXiv:2612.50120v1",
+   "primary_category": "cs.IT",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Differential space-time line coding (DSTLC) is a full spatial diversity technique for noncoherent communication with a single transmit antenna and multiple receive antennas.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Differential space-time line coding (DSTLC) is a full spatial diversity technique for noncoherent communication with a single transmit antenna and multiple receive antennas. In DSTLC encoding, a power scaling factor for power normalization incurs amplitude ambiguity, limiting the use of non-constant modulus constellations. To address this limitation, this paper proposes a decision-feedback-based DSTLC scheme that estimates the power scaling factor from previously detected symbols at the receiver. The amplitude ambiguity can be resolved by using the estimated power scaling factor to compensate for power normalization at the receiver, and the proposed decision-feedback-based DSTLC scheme can use non-constant modulus constellations, including quadrature amplitude modulation. To evaluate the effect of error propagation on the performance, the approximate symbol error rate and mean error burst length are analyzed using a finite-state Markov model of the decision-feedback process. In addition, lower and upper bounds on the symbol error rate prove that the proposed scheme achieves full spatial diversity under quasi-static channels. The analyses show that the proposed scheme is robust against error propagation. Numerical results over time-varying channels verify the accuracy of the analyses and confirm that, for higher-order constellations, the proposed scheme can outperform conventional DSTLCs using phase-shift keying and amplitude and phase-shift keying, as well as differential space-time block coding using quadrature amplitude modulation.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50020",
    "title": "Arithmetic Coding as a Tool for Accelerating Constrained Codes",
@@ -13,12 +61,12 @@
    "primary_category": "cs.IT",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We propose a constrained coding method that exponentially reduces the encoding and decoding time complexity compared to previously known approaches.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We propose a constrained coding method that exponentially reduces the encoding and decoding time complexity compared to previously known approaches.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We propose a constrained coding method that exponentially reduces the encoding and decoding time complexity compared to previously known approaches. The proposed method combines arithmetic coding with a compact floating-point representation of the conditional probabilities used during the coding process, achieving a redundancy of at most 3 bits and a per-symbol time complexity of O(log^3 n) without performing arithmetic operations on $O(n)$-bit integers.",
    "source": "arxiv"
@@ -35,12 +83,12 @@
    "primary_category": "cs.IT",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Two length-twelve binary words share all repeats, their counts and maximum disjoint counts.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Two length-twelve binary words share all repeats, their counts and maximum disjoint counts.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Two length-twelve binary words share all repeats, their counts and maximum disjoint counts. Five compression measures (LZ76, LZ77, LZW, Re-Pair and Sequitur) agree in both reading directions, yet the assembly indices (ASIs) are seven and eight. Over growing alphabets the additive gap can grow linearly with word length. All five measures reverse the ASI ranking for a second pair. At length fifteen the reversal survives all Re-Pair digram ties and both LZ77 overlap conventions. Across 28,000 tRNA shuffles, the Spearman correlation of ASI with LZW is 0.863 when pooled, but its mean within source sequences stays below 0.02 in either reading direction.",
    "source": "arxiv"
@@ -896,54 +944,6 @@
     "why": ""
    },
    "abstract": "We develop a common-refinement theory for the existence of binary sequences with ideal periodic autocorrelation, equivalently, cyclic Hadamard difference sets. Using affine multiplier orbits, we represent projections between quotient compressions by nonnegative integer matrices. Compatibility among several compressions requires a common bounded integer preimage, with binary coordinates at the full-group level. A generating function characterizes the feasible image and yields modular-gap, lattice, and simultaneous-refinement obstructions. Combining these conditions with exact finite enumeration, we rule out periods 9215, 8835, and 9135, three of the seven cases below 10,000 listed as open by Baumert and Gordon. The proofs use full-group, multilevel, and direct common refinements, respectively. For period 9215, we exhibit a compression modulo 485 that satisfies all 484 nonzero contracted correlation equations, multiplier invariance, and the prescribed projections modulo 5 and 97. Its orbit values violate the full-group binary-image condition. In a restricted uniform scan of periods below 10,000, terminal refinement eliminates 300 of the 838 candidates that survive a baseline based on affine multiplier symmetry and the first two contracted moments.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01165",
-   "title": "Approaching the Bit Limit: Lossless Latent Compression with Rate-Verifiable Environments",
-   "url": "https://arxiv.org/abs/2612.01165",
-   "authors": [
-    "Yu-Chieh Chao",
-    "Weyl Lu",
-    "Yubei Chen",
-    "Zhi Ding"
-   ],
-   "label": "arXiv:2612.01165v1",
-   "primary_category": "cs.CV",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Entropy (in information theory): the average amount of information, in bits, needed to describe data; it sets a floor on how much lossless compression can achieve.\n- Coding rate: the number of bits used per input after compression.\n- Lossless compression: reconstructing the exact original information, with no loss in what matters.\n- Latent representation: the compact internal numbers a neural network computes from an input.\n- Quantized bottleneck: a narrow layer that rounds its values to a finite set, so they can be stored as bits.\n- Rate regularization: a training penalty that pushes the model to use fewer bits.\n- Semantic segmentation and classification: tasks of labeling each pixel of an image, or assigning an image one category.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds controlled visual environments with exactly computable semantic entropy and uses them to test Progressive Lossless Latent Compression (PLLC), a latent-space method that compresses the intermediate representations of downstream task models while preserving their performance.",
-    "plain": "The paper asks how much a compressor can shrink the internal data a vision model uses, without hurting the model's task, and how close that can get to the true minimum. Because natural images have an unknown minimum size, the authors first made simple synthetic image sets where the minimum amount of task-relevant information is known exactly. They then propose a method that gradually tightens compression, and report that it keeps task accuracy near the original model's level at rates near that known minimum, and also keeps performance on real Caltech-101 classification and Cityscapes segmentation.",
-    "why": "Learned compression has mostly been judged by comparing methods against each other, not against a known limit, so a test setting where the limit is known could make such comparisons more precise. The real-data results only show that performance was kept; the text does not establish how far the rates are from the true minimum there, so the wider significance is still uncertain."
-   },
-   "abstract": "Classical compression theory follows a rate-verification paradigm: prove a lower bound on the achievable coding rate, then design codes that approach this bound. Learned image compression has largely advanced through empirical comparison instead, partly because the entropy of natural images is unknown and the distance to the optimal rate cannot be directly measured. This paper proposes a step toward bringing rate verification back into learned compression. We construct a series of simple controlled visual environments whose task-relevant semantic entropy is exactly computable, making it possible to evaluate learned compressors by their distance to a known lower bound. These environments are not intended to match the full complexity of natural images; rather, they provide rate-verifiable testbeds for developing and diagnosing compression methods before transferring them to real-world data. Within this framework, we propose Progressive Lossless Latent Compression (PLLC), a unified latent-space method that compresses latent representations of downstream task models. PLLC first learns a quantized bottleneck that meets reference performance, defined as the downstream performance of the original task model before the compression module is inserted. It then progressively strengthens rate regularization. In controlled classification and segmentation environments, this strategy preserves reference performance at coding rates approaching the known semantic entropy lower bounds. We then apply PLLC to real-world Caltech-101 classification and Cityscapes segmentation, where the exact minimum rates for preserving task performance are unknown. On both benchmarks, PLLC compresses the latent representations while maintaining the original task models' downstream performance.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2611.37930",
-   "title": "Weight-$6$ Generalized Bicycle Codes with Growing Dimension and Minimum Distance",
-   "url": "https://arxiv.org/abs/2611.37930",
-   "authors": [
-    "Thamadathil Aswanth",
-    "Sakshi Dang",
-    "Gyanendra K. Verma",
-    "Navin Kashyap"
-   ],
-   "label": "arXiv:2611.37930v1",
-   "primary_category": "quant-ph",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum error-correcting codes: schemes that spread one logical quantum bit over many physical qubits so that errors can be detected and fixed.\n- CSS framework: a construction that builds quantum codes from two classical parity-check matrices.\n- Block-circulant matrices: matrices made of cyclic shift blocks, which allow compact algebraic description.\n- Stabilizers and logical operators: the checks the code measures, and the operations that act on the protected information.\n- Minimum distance: the smallest number of errors that can turn one valid codeword into an undetectable logical error; larger distance means stronger protection.\n- LDPC (low-density parity-check): codes where each check involves only a few bits.\n- Dimension and blocklength: the number of logical bits encoded and the total number of physical bits; Theta(n^{1/3}) means both grow at that rate as n increases.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives a polynomial description of generalized bicycle quantum codes, derives a minimum-distance formula in terms of polynomial weights, and constructs infinite weight-6 families with dimension and distance both growing as n^{1/3}.",
-    "plain": "This paper is about a family of error-correcting codes meant to protect information stored in quantum computers. The authors rewrite these codes using polynomials, which lets them describe exactly which checks and logical operations exist and how small the smallest undetectable error can be. They use this to build infinite families of codes where each check involves only six bits, and where both the number of protected bits and the error-correction strength grow with the code length.",
-    "why": "Codes whose checks touch few bits (low-density) are easier to build in hardware, so families with growing distance and dimension are a relevant step for quantum error correction. The text does not compare these codes to other known families or report hardware or performance results, so its practical significance is unclear from this text alone."
-   },
-   "abstract": "Generalized Bicycle (GB) codes form an important class of quantum error-correcting codes constructed within the Calderbank-Shor-Steane (CSS) framework using block-circulant matrices. In this work, we study the polynomial description of GB codes to obtain explicit characterizations of their stabilizers and logical operators, and derive a formula for the minimum distance in terms of polynomial weights. Using this framework, we prove a distance lower bound for a broader construction and prove equality in two parameter regimes. We present explicit constructions of infinite families of GB codes with weight-$6$ stabilizer generators, arising from an asymmetric $(2,4)$ split of row weights in the two circulant blocks. These constructions preserve the low-density parity-check (LDPC) property and achieve dimension and minimum distance both growing as $\\Theta(n^{1/3})$, where $n$ denotes the blocklength.",
    "source": "arxiv"
   }
  ]

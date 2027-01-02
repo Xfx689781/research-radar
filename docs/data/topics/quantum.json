@@ -1,7 +1,59 @@
 {
  "slug": "quantum",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49829",
+   "title": "Entanglement-assisted conditional non-Hermitian sensing with trapped ions",
+   "url": "https://arxiv.org/abs/2612.49829",
+   "authors": [
+    "B. Wang",
+    "W. -F. Yuan",
+    "G. -Y. Ding",
+    "W. -Q. Ding",
+    "H. -J. Du",
+    "J. -C. Li",
+    "F. Zhou",
+    "J. -Q. Zhang",
+    "T. -P. Xiong",
+    "M. Feng"
+   ],
+   "label": "arXiv:2612.49829v1",
+   "primary_category": "quant-ph",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Quantum metrology explores the ultimate precision limits allowed by quantum mechanics, enabling next-generation sensing technologies.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Quantum metrology explores the ultimate precision limits allowed by quantum mechanics, enabling next-generation sensing technologies. Quantum entanglement and non-Hermitian dynamics, particularly near exceptional points, have emerged as two powerful but distinct paradigms for advancing quantum metrology. However, whether entanglement can further enhance the dissipation-enabled sensitivity of non-Hermitian systems has remained experimentally unexplored due to its fragility under dissipation. Here, we experimentally demonstrate that entanglement can provide an additional advantage in the conditional quantum Fisher information of a non-Hermitian sensor. Using a trapped-ion platform, we implement non-Hermitian quantum sensing in a minimal entanglement system, i.e., a two-qubit system, enabling a direct comparison between separable and entangled initial states under identical local non-Hermitian evolutions. We show that entanglement enhances the quantum Fisher information relative to an optimized pure-product benchmark within specific interrogation-time windows. This enhancement, observed for both multiplicative and non-multiplicative Hamiltonian parameters, indicates that entanglement is compatible with non-Hermitian sensing and can further improve its conditional sensitivity. We further attribute this enhancement to nonlocal correlations that contribute an inter-qubit covariance term to the parameter-generator variance under non-Hermitian dynamics. The operational metrological gain per initial preparation additionally depends on the survival probability associated with postselection. Our work establishes a framework where quantum correlations and non-Hermitian dynamics can be jointly exploited for enhanced quantum sensing.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50416",
+   "title": "Fast and Scalable Generation of GHZ States via Machine Learning",
+   "url": "https://arxiv.org/abs/2612.50416",
+   "authors": [
+    "Zekai Wen",
+    "Yong-Chun Liu"
+   ],
+   "label": "arXiv:2612.50416v1",
+   "primary_category": "quant-ph",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "The Greenberger-Horne-Zeilinger (GHZ) state possesses unique quantum entanglement properties and holds great potential for the development of quantum information science and quantum metrology.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The Greenberger-Horne-Zeilinger (GHZ) state possesses unique quantum entanglement properties and holds great potential for the development of quantum information science and quantum metrology. Existing preparation methods, however, are generally slow, lack scalability, or have limited experimental feasibility. Here we propose a machine-learning framework for the fast and scalable generation of GHZ states. Using a single trained model, we generate smooth, continuous control protocols that prepare GHZ states with near-unit fidelity across a wide range of system sizes. Our analysis reveals strongly nonadiabatic dynamics and a three-stage mechanism of critical stretching, nonadiabatic transport, and terminal capture. We further identify a smooth, low-dimensional control manifold and demonstrate robust zero-shot extrapolation to larger system sizes. This work highlights the potential of machine learning in quantum optimal control, providing an efficient new pathway for the large-scale, fast preparation of many-body entangled states.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50858",
    "title": "Quantum Machine Learning through Quantum Jumps with Provable Guarantees",
@@ -15,12 +67,12 @@
    "primary_category": "quant-ph",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Machine learning has attracted considerable interest as a potential application of quantum computing.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Machine learning has attracted considerable interest as a potential application of quantum computing.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Machine learning has attracted considerable interest as a potential application of quantum computing. However, training variational quantum models remains challenging and often computationally expensive. Here, we introduce quantum jump learning (QJL), a gradient-free framework for quantum machine learning with provable guarantees. For a fixed data encoding, QJL iteratively updates the quantum state through a local trace-preserving channel without requiring circuit optimization or postselection. We prove exponential convergence of the averaged dynamics, relate the prediction risk of the stationary state to the spectrum of the data Hamiltonian, and derive a uniform generalization bound. We further introduce a gradient-free search that adjusts the encoding schemes by comparing predictions across separate QJL runs without differentiating through the quantum evolution. Numerical simulations and experiments on a superconducting quantum processor demonstrate competitive performance on MNIST, Fashion-MNIST, and CIFAR-10 classification tasks. QJL combines rigorous theoretical guarantees with efficient experimental implementation, opening a path toward efficient, gradient-free quantum machine learning.",
    "source": "arxiv"
@@ -39,12 +91,12 @@
    "primary_category": "quant-ph",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "In realistic quantum architectures, the unitary operations that maximize the extractable work from a quantum system are often restricted to the underlying physical implementation.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In realistic quantum architectures, the unitary operations that maximize the extractable work from a quantum system are often restricted to the underlying physical implementation.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In realistic quantum architectures, the unitary operations that maximize the extractable work from a quantum system are often restricted to the underlying physical implementation. Clifford ergotropy (CE) addresses this restriction by limiting the allowed operations to global Clifford unitaries. We introduce the notion of k-local Clifford ergotropic gap (CEG) defined as the difference between the global and k-local Clifford ergotropies, and global Clifford ergotropic capacity (GCEC), which is defined as the ergotropy that remains after the Clifford anti-ergotropy is subtracted from the CE. For stabilizer states, we prove that the CEG reduces to the difference between the sum of the von-Neumann entropies of all k marginals and that of the entire state. We derive the conditions under which CEG identifies the locations of one or two error qubits in a stabilizer code state, thereby connecting thermodynamics with error correction. We illustrate that the proposed prescription works for the [[5,1,3]] code. Importantly, this finding can be beneficial for quantum error correction -- combining CEG with syndrome measurements allows us to determine both the locations and types of errors affecting upto two qubits, which single-shot syndrome measurements alone cannot achieve. Moreover, for single-and two-qubit states, a larger GCEC certifies that a stabilizer state is not absolutely stabilizer and, when expressed in terms of correlation functions, can detect entangled states in specific classes of two-qubit states.",
    "source": "arxiv"
@@ -1088,56 +1140,6 @@
     "why": "Small-data classification is a common practical problem, so a quantum method that beats classical baselines there would be of interest. The text reports wins in most comparisons, but it covers only five datasets and small test sets, so the result is best read as preliminary evidence rather than a general advantage."
    },
    "abstract": "In this work, we propose a quantum machine learning approach based on adaptive quantum kernels and evaluate its classification performance on five small, real-world datasets. The training procedure consists of two stages. First, cross-validation selects the number of circuit layers and the regularization parameter. Second, kernel classifier optimization determines the circuit parameters and classifier weights. We show that this second stage is crucial for improving the classification performance. After optimization, the quantum model achieves higher mean test balanced accuracy than the selected classical baseline on four datasets and comparable performance on the remaining dataset. When all classical methods considered are included in the comparison, the quantum model achieves higher test balanced accuracy in 20 of the 25 comparisons across datasets and train-test splits (80% of cases).",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02250",
-   "title": "Scaling Laws for Neural Quantum Error Decoding",
-   "url": "https://arxiv.org/abs/2612.02250",
-   "authors": [
-    "Zhai Wang",
-    "Muchun Yang",
-    "Boyu Jin",
-    "Di Luo"
-   ],
-   "label": "arXiv:2612.02250v1",
-   "primary_category": "quant-ph",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum error correction (QEC): encoding logical information across many noisy physical qubits so errors can be detected and fixed.\n- Syndrome: the pattern of parity-check measurement results that signals where errors likely occurred.\n- CSS codes: a family of quantum codes built from two classical parity-check codes, with bit-flip and phase-flip checks handled separately.\n- Independent Pauli noise: each qubit independently suffers simple bit-flip, phase-flip or both errors with some probability p.\n- Mutual information: a measure, in bits, of how much knowing one variable reduces uncertainty about another.\n- Toric, 2D color and bivariate-bicycle codes: specific code constructions tested in the paper.\n- Recurrent neural network (RNN): a neural network with internal memory, used here as a decoder; its width is the size of that memory.\n- Scaling law: a formula showing how a quantity changes with a parameter, here the noise rate p.",
-    "difficulty": "research-level",
-    "one_liner": "The paper derives low-noise scaling laws for the mutual information between syndromes and logical outcomes in CSS quantum codes under independent Pauli noise, and uses the geometric coefficient to motivate memory (RNN width) choices for generative neural decoders.",
-    "plain": "Quantum computers make errors, and a decoder must read the error-check measurements (syndromes) to infer what went wrong and whether the stored logical information was affected. This paper asks how much information those checks carry about the logical outcome as the physical error rate changes, and how that depends on the layout of the code. It reports that, at low noise, this information scales like p·log2(1/p), with a coefficient that counts single faults touching both sides of a chosen cut in the code.",
-    "why": "Choosing how large a neural decoder needs to be is a practical question for quantum error correction, and the paper proposes a link between code geometry, noise and decoder memory. The text does not show how well the proposed width relations perform beyond the calibration described, so their practical value remains to be tested."
-   },
-   "abstract": "We derive geometric and noise scaling laws for predictive information in quantum error correction (QEC) and use them to guide the design of generative neural decoders. For finite Calderbank-Shor-Steane (CSS) codes under independent Pauli noise, the mutual information across a cut in the joint syndrome-logical distribution has a leading low-noise term proportional to $p\\log_2(1/p)$. Its coefficient is a channel-weighted count of single faults affecting both sides of the cut, linking code geometry and noise to a necessary memory bound for recurrent neural network (RNN) decoders. Exact and Monte Carlo calculations test the information scaling for toric, 2D color, and bivariate-bicycle (BB) codes. We use the geometric coefficient and noise dependence to calibrate empirical RNN-width relations and select candidate widths for generative decoding under specified likelihood-based performance criteria. Together, these scaling law results connect the physical fault structure of quantum error correction codes to practical choices of neural decoder capacity.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2507.01246",
-   "title": "Quantum Machine Learning for State Tomography Using Classical Data",
-   "url": "https://arxiv.org/abs/2507.01246",
-   "authors": [
-    "Shabnam Jabeen",
-    "Dmytro Kurdydyk",
-    "Aadi Palnitkar",
-    "Mihir Talati",
-    "Jeffrey Yan",
-    "Jinghong Yang"
-   ],
-   "label": "arXiv:2507.01246v2",
-   "primary_category": "quant-ph",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Quantum state: the full description of a quantum system, which grows exponentially in size with the number of qubits.\n- Quantum state tomography: reconstructing that state from repeated measurements in different bases.\n- Variational quantum circuit: a parameterized quantum circuit whose settings are tuned by a classical optimizer, as in machine learning.\n- NISQ (noisy intermediate-scale quantum) devices: current quantum hardware with limited qubits and substantial errors.\n- Fidelity: a 0-to-1 score of how closely the reconstructed state matches the true one.\n- GHZ state and spin chain ground state: standard benchmark states of multiple entangled qubits.\n- Measurement basis: the set of directions in which a qubit is measured; \"incomplete\" bases means not all standard directions are used.",
-    "difficulty": "research-level",
-    "one_liner": "A variational quantum circuit is trained on classical measurement outcomes to reconstruct unknown quantum states, with simulation and hardware tests on IBM and IonQ devices and a partial-basis variant.",
-    "plain": "Quantum computers need a way to figure out what quantum state they have produced, which is done by \"tomography\": measuring the system many ways and piecing the results together. This paper proposes a machine-learning method that works only from ordinary measurement results, rather than needing direct access to the quantum state, so it can run on today's noisy hardware. The authors report simulated reconstructions of several kinds of states and tests on real IBM and IonQ machines, with fidelities (a closeness score, where 1 is perfect) of 90% or higher in various scenarios.",
-    "why": "State reconstruction gets harder as systems grow, so a method that runs on current hardware and uses only classical data is relevant to practical quantum computing. The text does not give details on how well the approach scales beyond the small cases tested, so its long-term significance is unclear."
-   },
-   "abstract": "Reconstructing quantum states from measurement data represents a formidable challenge in quantum information science, especially as system sizes grow beyond the reach of traditional tomography methods. While recent studies have explored quantum machine learning (QML) for quantum state tomography (QST), nearly all rely on idealized assumptions, such as direct access to the unknown quantum state as quantum data input, which are incompatible with current hardware constraints. In this work, we present a QML-based tomography protocol that operates entirely on classical measurement data and is fully executable on noisy intermediate-scale quantum (NISQ) devices. Our approach employs a variational quantum circuit trained to reconstruct quantum states based solely on measurement outcomes. We test the method in simulation, achieving high-fidelity reconstructions of diverse quantum states, including GHZ states, spin chain ground states, and states generated by random circuits. The protocol is then validated on quantum hardware from IBM and IonQ. Additionally, we demonstrate accurate tomography is possible using incomplete measurement bases, a crucial step towards scaling up our protocol. Our results in various scenarios illustrate successful state reconstruction with fidelity reaching 90% or higher. To our knowledge, this is the first QML-based tomography scheme that has been implemented on real quantum processors using exclusively classical measurements. This work establishes the feasibility of QML-based tomography on current quantum platforms and offers a scalable pathway for practical quantum state reconstruction.",
    "source": "arxiv"
   }
  ]

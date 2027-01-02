@@ -1,7 +1,55 @@
 {
  "slug": "ml-theory",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50893",
+   "title": "Neighborhood Growth and the Sample Complexity of Differentially Private Learning",
+   "url": "https://arxiv.org/abs/2612.50893",
+   "authors": [
+    "Haorui Yu",
+    "Boru Deng",
+    "Xingyu Liu"
+   ],
+   "label": "arXiv:2612.50893v1",
+   "primary_category": "cs.LG",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We characterize the cost of private learning by counting neighbors of realizable samples.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We characterize the cost of private learning by counting neighbors of realizable samples. Let $k_*$ be the supremum of the positive integers $k$ for which some finite nonempty set $S$ of such samples (multisets of a common length $m\\ge1$) has the following property. If one predictor makes at most a $1/64$ fraction of errors on the pooled records of $\\varnothing\\ne A\\subseteq S$, then changing at most $\\lfloor m/k\\rfloor$ records in members of $A$ reaches at least $k|A|$ members of $S$. For every nonempty class of total binary concepts on a nonempty domain, the sample complexity of $(1,n^{-p})$-differentially private PAC learning is $\\Theta_p(k_*\\log(1+k_*))$ for fixed $1<p<\\infty$. This holds for both realizable and agnostic learning, with error (respectively, excess error) and failure probability fixed at $1/10$. We allow arbitrary predictors, require replacement privacy on all inputs and consider countably supported populations. Varying the edit radius and the expansion factor independently gives a growth curve. Its restriction to a fixed unlabeled sample recovers the VC bound. The full curve determines the cost of pure privacy and gives a composition law for products. For thresholds on $N$ points the approximate privacy bound above is of order $u\\log(eu)$, where $u=1+\\log^*N$. A reduction to thresholds yields matching bounds for every class of VC dimension one.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49904",
+   "title": "Geometric Transfer Beyond a Common Feature Space: Statistical Estimation under Heterogeneous Federated Domain Generalization",
+   "url": "https://arxiv.org/abs/2612.49904",
+   "authors": [
+    "Shusen Yang",
+    "Jie Shen",
+    "Yifan Sun",
+    "Zongben Xu",
+    "Jianqing Fan"
+   ],
+   "label": "arXiv:2612.49904v1",
+   "primary_category": "stat.ME",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "As statistical studies span increasingly diverse populations, integrating data from multiple domains has become growing important for estimating models that generalize to unseen domains.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "As statistical studies span increasingly diverse populations, integrating data from multiple domains has become growing important for estimating models that generalize to unseen domains. Estimation is difficult when data remain local and vary in both feature space and distribution. We call this new statistical problem heterogeneous federated domain generalization (HFDG) and study it under generalized linear mixed-effects models (GLMMs), which naturally accommodate diverse responses and correlated observations. We propose the Adaptation and Riemannian Comparison (ARC) distance, a new measure that effectively quantifies differences across heterogeneous domains on a common statistical scale. We further develop HFDG-GLMMs, a federated algorithm that exploits heterogeneity itself as a statistical basis for generalization to unseen domains by capturing systematic variation that no single domain can reveal. We develop a comprehensive statistical theory establishing the existence and consistency of the shared geodesic structure and its restricted Fr\\'echet barycenter. Beyond minimax rate optimality and asymptotic normality, our analysis reveals a fundamental limit on estimation accuracy imposed by the effective number of sources. Specifically, we derive the curvature--radius bound quantifying how intrinsic model geometry affects generalization to unseen domains. Extensive experiments with simulations and real data studies demonstrate the predictive accuracy and communication efficiency of HFDG-GLMMs.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50950",
    "title": "The Sample Complexity of Private PAC Learning",
@@ -14,12 +62,12 @@
    "primary_category": "cs.LG",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We propose stable radius a new combinatorial measure for hypothesis classes that exactly characterises the sample complexity of approximate differentially private PAC learning.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We propose stable radius a new combinatorial measure for hypothesis classes that exactly characterises the sample complexity of approximate differentially private PAC learning.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We propose stable radius a new combinatorial measure for hypothesis classes that exactly characterises the sample complexity of approximate differentially private PAC learning. This resolves an open question asked in several prior works including Nissim et al. (2026).",
    "source": "arxiv"
@@ -37,12 +85,12 @@
    "primary_category": "cs.LG",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Assessing and certifying the performance of a learned model under distribution shifts is essential for its deployment.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Assessing and certifying the performance of a learned model under distribution shifts is essential for its deployment.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Assessing and certifying the performance of a learned model under distribution shifts is essential for its deployment. Existing approaches, however, are either empirical, and thus tied to the specific shifts on which they are evaluated, or provide certificates that are limited to unrealistic shifts and often too conservative to be informative. In this work, we derive precise finite-sample upper and lower bounds on the worst-case performance of a model over optimal transport ambiguity sets, which encompass standard Wasserstein ambiguity sets while also allowing us to capture semantic shifts such as rotations and occlusions. Our bounds require solely samples from the training distribution and hold simultaneously for all shift magnitudes, thus quantifying how performance degrades as the shift grows. We do so both with and without held-out data, and show that our bounds are asymptotically tight. We further specialize our results and characterize the out-of-distribution performance of the scenario approach, conformal prediction, and Pick-to-Learn. In experiments across models and tasks, including neural networks, conformal prediction, and the scenario approach, our bounds tightly enclose the true worst-case performance and, whenever existing certificates are available, improve upon them by a wide margin. Taken together, these findings show that assessing and certifying, typically pursued by separate lines of work, can be accomplished by one and the same quantity.",
    "source": "arxiv"
@@ -914,54 +962,6 @@
     "why": ""
    },
    "abstract": "Reward fine-tuning of one-step generators remains challenging, since existing alignment methods typically rely on tractable likelihoods or multi-step sampling trajectories, neither of which is available in one-step generators. To overcome this, recent works adopt drifting frameworks, which can be understood as a forward Euler discretization of a Wasserstein gradient flow (WGF) toward the target distribution. However, the forward Euler scheme is sensitive to the regularity of the energy, guaranteeing enegy decrease only for smooth energies with sufficiently small step sizes. In this work, we propose Backward Drifting, a stable post-training method for one-step generators based on the backward Euler discretization of the WGF, i.e., the JKO scheme. The backward scheme decreases the energy at every step for any step size and requires no smoothness of the energy. By formulating each JKO step as an unbalanced optimal transport problem, we derive a regression objective that requires neither adversarial training nor reward gradients. On 2D synthetic data, Backward Drifting converges stably across step sizes even when the forward method diverges. Across various image scales and rewards, Backward Drifting performs competitively with existing reward-gradient-free methods. In particular, it achieves state-of-the-art performance on SANA-Sprint with GenEval as the target reward.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00236",
-   "title": "Fine-Grained Analysis of Adam's Implicit Bias Near the Minimizer Manifold",
-   "url": "https://arxiv.org/abs/2612.00236",
-   "authors": [
-    "Kaixin Zhang",
-    "Haodong Wen",
-    "Xinghan Li",
-    "Kaifeng Lyu"
-   ],
-   "label": "arXiv:2612.00236v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "This paper derives the limiting dynamics and implicit bias of Adam and related adaptive methods when the second-moment decay scales as 1-β2 = Θ(η^α) with 1 ≤ α < 2, extending prior work on the α = 2 regime and analyzing convergence near a manifold of loss minimizers.",
-    "plain": "Training a neural network means nudging its settings until the error is small, and many settings can achieve that. This paper studies which of those low-error settings Adam, a widely used training method, tends to settle into, and how fast it gets there. It covers a range of how Adam's internal averaging speed is tied to the step size, and it finds the typical behavior in those settings, with a special case at one boundary showing a different outcome.",
-    "why": "Adam is used almost everywhere in practice, yet its implicit bias (which solution it tends to pick among many) is much less understood than that of plain stochastic gradient descent. The work extends an existing characterization to a wider and more practical parameter regime, and it introduces an analysis framework for coupled processes on different timescales that may apply beyond Adam.</why>\n<parameter name=\"background\">- Loss minimizer manifold: a set of parameter settings that all fit the training data equally well, rather than a single point.\n- Implicit bias: the tendency of a training algorithm to prefer certain solutions among those that fit the data.\n- Sharpness: how steeply the loss curves around a solution; flatter solutions are often linked to better generalization.\n- Adam: an adaptive optimizer that keeps running averages of gradients (β1) and squared gradients (β2) to scale each parameter's step.\n- Learning rate η: the step size; β2 decay scaling with η controls how fast the squared-gradient average changes relative to the parameters.\n- Timescales: the parameters and Adam's preconditioner move at different speeds, which makes analysis harder.\n- Stochastic differential equation limits: continuous-time approximations of noisy training, used to describe long-run behavior as η shrinks.</background>\n<parameter name=\"difficulty\">research-level"
-   },
-   "abstract": "The implicit bias of stochastic gradient descent (SGD) has been widely studied. But the implicit bias of Adam, one of the most widely used adaptive gradient methods (AGMs), remains less well understood. A key difficulty is that the model parameters and the adaptive preconditioner evolve on different timescales, depending on how $1-\\beta_2$ scales with the learning rate $\\eta$, where $\\beta_2$ is the second-moment decay coefficient. Under the scaling $1-\\beta_2=\\Theta(\\eta^2)$, termed the \"2-scheme\", Li et al. (2025) characterized Adam's dynamics near a manifold of loss minimizers and showed that Adam implicitly reduces a form of sharpness different from that associated with SGD. In practice, however, $1-\\beta_2$ can be much larger than $\\eta^2$, motivating the study of the scaling $1-\\beta_2=\\Theta(\\eta^\\alpha)$ with $\\alpha < 2$. In this work, we resolve the case where $1 \\leq \\alpha < 2$. We derive the limiting dynamics of AGMs, including Adam, over $O(\\eta^{-2})$ iterations and characterize the resulting implicit bias with $1 \\leq \\alpha < 2$, along with the convergence guarantees for approaching and remaining near the minimizer manifold. Under label noise, we recover the sharpness characterization of the 2-scheme for $1 < \\alpha < 2$, while an additional drift arising from third-order terms leads to a different implicit bias at $\\alpha=1$. To obtain these results, we develop a new framework for analyzing coupled stochastic dynamics with multiple timescales near a manifold. Technically, this framework generalizes the ideas of Katzenberger (1991) and sheds light on the limiting behavior characterization of a broader class of stochastic processes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00622",
-   "title": "Conformal Structure Optimisation under a Matched Guarantee",
-   "url": "https://arxiv.org/abs/2612.00622",
-   "authors": [
-    "Fanyi Wu",
-    "Zihan Yu",
-    "Samuel Kaski",
-    "Michele Caprio"
-   ],
-   "label": "arXiv:2612.00622v1",
-   "primary_category": "cs.LG",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Conformal prediction: a model-agnostic method that wraps any predictor to produce sets of possible answers with a guaranteed long-run coverage rate.\n- Prediction set size (efficiency): smaller sets that still meet the coverage target are better.\n- Bayesian posterior predictive distribution: a probability distribution over future outcomes, obtained by combining a model with observed data.\n- Highest predictive density (HPD) region: the smallest set of outcomes that holds a chosen share of the probability; it can split into several pieces when the distribution has multiple peaks (multimodal).\n- PAC guarantee: a promise that coverage holds with high probability over the data sample, not just on average.\n- Data splitting: dividing data into training and calibration parts, which affects both model quality and guarantee strength.\n- Model misspecification: when the assumed model does not match the true data-generating process.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes a framework for Bayesian conformal prediction that builds prediction sets from highest predictive density regions of multimodal posterior predictive distributions, and compares conformal optimisation strategies under a shared PAC coverage guarantee.",
-    "plain": "Prediction tools often return a range of likely outcomes rather than a single guess, and the question is how to make that range as tight as possible while still being reliable. This paper studies a way of shaping those ranges using Bayesian models that can express several distinct possible outcomes at once. It reports that, in the four settings tested, these shapes cut the range size by up to 47%, with the biggest gains when the possible outcomes are clearly separated.",
-    "why": "Smaller yet still reliable prediction ranges matter wherever uncertainty must be stated, such as in medical or engineering decisions. The text does not show how the results would carry over to real applications beyond the simulated or tested settings it describes, so that link remains unclear."
-   },
-   "abstract": "Conformal prediction (CP) is a widely used model-free uncertainty quantification technique that provides prediction sets with finite sample statistical coverage guarantees. While CP guarantees marginal coverage, the size and shape of its prediction sets depend on the choice of non-conformity scores and the underlying predictive model. When the underlying predictive model is complex or multimodal, incorporating the highest predictive density (HPD) regions derived from Bayesian posterior predictive distributions can give more adaptive and substantially smaller prediction sets. However, it remains unclear when and to what extent HPD regions improve CP set efficiency, and how different conformal optimisation strategies affect this improvement. Here, we provide a systematic construction and optimisation framework for Bayesian CP under multimodal predictive distribution, and study when HPD set geometry produces material efficiency gains. We also evaluate different conformal optimisation approaches under the same PAC coverage guarantee and quantify their relative efficiency across unimodal, multimodal, overlapping distributions, and under model misspecification. Across the four settings, HPD candidates reduce CP set size by up to 47%. The gain will be the most obvious when the multimodal distribution is well-separated. Our results also demonstrate that Bayesian CP-set efficiency depends jointly on HPD geometry, statistical coverage, data splitting allocation, and the characteristics of the optimisation parameters.",
    "source": "arxiv"
   }
  ]

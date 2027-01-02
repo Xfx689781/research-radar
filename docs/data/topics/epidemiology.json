@@ -1,6 +1,6 @@
 {
  "slug": "epidemiology",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
   {
    "uid": "medrxiv:10.64898/2026.12.30.26371767",
@@ -1613,60 +1613,6 @@
     "why": "Education is linked to later health and income, so knowing where gaps arise can point to where support might help. The study's distinct pattern across sexual identity groups suggests that one-size-fits-all assumptions may miss something, though the reported confidence intervals for several key estimates cross 1, so the findings are less certain than the summary wording implies."
    },
    "abstract": "Background Sexual minority (SM) youth experience profound inequities in victimisation and mental health with long-term adverse consequences, possibly including higher education attainment (HEA). No UK study has examined sexual identity differences in HEA (degree completion) including the mediating roles of mental health and victimisation. Methods Data was from the UK-wide Millennium Cohort Study (N=12,782, SM:22%). Generalised Structural Equation Modelling examined dual parallel mediating roles of mental health (psychological distress) and victimisation in associations (age 17) between sexual identity and HEA (age 23), while accounting for baseline mental health and victimisation at age 14. Results: Adolescent psychological distress, but not victimisation, was the primary driver of subsequent educational inequities. For bisexual individuals, psychological distress was the total mediator, fully accounting for reduced total odds of HEA (Bisexual: indirect OR: 0.70, 95% CI:0.57-0.84; Other SM identities: indirect OR: 0.79, 0.66-0.91). Conversely, for gay/lesbian youth, high psychological distress resulted in a negative indirect effect (indirect OR: 0.81, 0.69-0.93) i.e., suppression that obscures an underlying academic premium, resulting in a significant positive direct effect (direct OR: 1.50, 0.99-2.01; total OR:1.19, 0.75-1.64). Multivariable logistic regression confirmed this negative confounding, with odds of HEA increasing from 1.36 (0.98-1.89) to a significant 1.54 (1.10-2.15) after controlling for psychological distress. In a hypothetical scenario, eliminating psychological distress (counterfactual predictive margins) would increase HEA by 6-8% across all groups (e.g., heterosexual:32% to 40%; gay/lesbian:41% to 48%) Conclusion: The longitudinal mechanisms linking sexual identity to HEA vary significantly by SM-subgroup. Adolescent psychological distress fully mediates the academic disadvantage in bisexual youth, but functions as a suppressor masking the underlying academic resilience of gay and lesbian individuals.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.27.26369133",
-   "title": "Prescribing of glucagon-like peptide-1 receptor agonists for type 2 diabetes by severe mental illness status: a UK primary care cohort study, 2005-2025",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369133v1",
-   "authors": [
-    "Wu, S. M.",
-    "Picton, S.",
-    "Richards-Belle, A.",
-    "Launders, N.",
-    "Osborn, D. P. J.",
-    "Hayes, J. F."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.27.26369133 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Type 2 diabetes: a long-term condition where the body does not regulate blood sugar well; treated in stages, with extra drugs added at each \"intensification\" step.\n- GLP-1 receptor agonists: a class of injectable or tablet diabetes drugs that also lower weight; they are increasingly prescribed.\n- Severe mental illness (SMI): conditions such as schizophrenia, other psychoses, bipolar disorder and severe depression.\n- Clinical Practice Research Datalink: a UK database of anonymised GP records used for research.\n- Incident vs prevalent: \"incident\" means newly diagnosed; \"prevalence\" means how many people have it at a given time.\n- Odds ratio (OR): a comparison of the odds of an event between groups; OR above 1 means higher odds, below 1 means lower odds.\n- Discontinuation and continuity: stopping the drug after starting, and staying on it over time.",
-    "difficulty": "research-level",
-    "one_liner": "A UK primary care cohort study (2005–2025, Clinical Practice Research Datalink) describing GLP-1 receptor agonist prescribing for type 2 diabetes by severe mental illness status, including odds of initiation at each treatment step by SMI subtype.",
-    "plain": "People with serious mental illnesses such as schizophrenia, bipolar disorder or severe depression tend to develop type 2 diabetes more often. This study looked at how often a newer diabetes drug class, GLP-1 receptor agonists (often used for weight loss as well as blood sugar), was prescribed to UK patients with and without these conditions over 20 years. Overall prescribing was higher in people with severe mental illness, but for people with schizophrenia or other psychosis the chance of starting the drug was lower than for others once their treatment stage was taken into account.",
-    "why": "The gap suggests that people with psychotic disorders, who have high heart and metabolic risk, may be missing out on a treatment that could help, which matters for equity in diabetes care. The study is observational, so it shows associations in prescribing records rather than why the gap exists; reasons could include clinician choices, patient preferences or side-effect concerns, and the text does not examine these."
-   },
-   "abstract": "Abstract Background: People diagnosed with severe mental illness (SMI) have higher rates of type 2 diabetes mellitus (T2DM), but GLP-1 receptor agonist (GLP-1RA) prescribing in this population remains poorly understood. Objective: To describe GLP-1RA prescribing for T2DM in UK primary care by SMI status. Methods: Using Clinical Practice Research Datalink data (2005-2025), we described GLP-1RA initiators, incidence, prevalence, treatment-pathway position, discontinuation and prescribing continuity. Among adults with incident T2DM, logistic regression compared receipt of a GLP-1RA versus another antidiabetic at each treatment intensification, by SMI status. Findings: Among 1,145,907 adults with incident T2DM, 320,751 (27.9%) had SMI and 102,041 (8.9%) initiated GLP-1RAs. Initiators had high metabolic burden (median HbA1c 71 mmol/mol, BMI 36.5 kg/m2). Although crude prescribing was higher in SMI overall, associations differed by subtype. At third-line intensification, adjusted odds of GLP-1RA initiation were higher in severe depression (OR 1.16, 95% CI 1.13-1.20) but lower in schizophrenia (OR 0.72, 95% CI 0.62-0.84) and other psychosis (OR 0.82, 95% CI 0.69-0.96), compared to no SMI. Over half discontinued after initiation, around 60% of whom later restarted. Prescribing continuity was highest in bipolar disorder and schizophrenia. Conclusions: Higher overall prescribing in SMI masked lower GLP-1RA initiation among people with schizophrenia or other psychosis despite substantial cardiometabolic risk. Clinical implications: Services should routinely assess GLP-1RA eligibility in people with SMI, particularly those with psychotic disorders, and monitor prescribing across SMI subtypes as eligibility expands. Shared protocols across primary care, diabetes and mental health services may support equitable initiation and sustained treatment.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.28.26369193",
-   "title": "Within-Visit Blood Pressure Change Is Mostly State Variation and Does Not Improve Prediction of Hypertension Beyond Blood Pressure Level: A Prospective Cohort Analysis in UK Biobank",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.28.26369193v1",
-   "authors": [
-    "xu, b.",
-    "Li, Q.",
-    "Yang, T.",
-    "Zheng, J.",
-    "Shen, X.",
-    "Jiao, Q.",
-    "Lai, X.",
-    "Yang, J."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.28.26369193 v1",
-   "primary_category": "epidemiology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Systolic blood pressure (SBP): the top number in a blood pressure reading, in mmHg.\n- Hypertension: persistently high blood pressure, a major risk factor for heart disease and stroke.\n- UK Biobank: a large UK cohort study following many participants over years, with health outcomes recorded.\n- Hazard ratio (HR): how much faster an event happens in one group versus another; 1.20 means about 20% higher rate.\n- Intraclass correlation (ICC): the share of variation that is stable within a person across repeated measurements; near 0 means mostly noise, near 1 means mostly stable.\n- C statistic: a score for how well a model separates people who will and will not have an event; a change under 0.0001 is negligible.\n- Pre-specified vs post hoc: whether analyses were planned in advance or decided after seeing data.",
-    "difficulty": "research-level",
-    "one_liner": "Reanalysis of UK Biobank data finds that the change between two consecutive clinic systolic blood pressure readings is mostly within-person noise, and that its link to incident hypertension is largely explained by blood pressure level and adds no predictive value.",
-    "plain": "Blood pressure is often measured twice at one clinic visit, and an earlier study reported that the gap between those two readings predicted who would later develop high blood pressure. This paper re-tested that claim in a large UK cohort, asking whether the gap is a stable personal trait and whether the link survives proper adjustment for the blood pressure level itself. The authors found the gap mostly reflects changing readings from moment to moment, and that once blood pressure level is accounted for, the gap adds essentially nothing to prediction.",
-    "why": "It challenges a published claim that a simple two-reading difference could flag hypertension risk, which matters if clinics or researchers were considering using it. The text does not show how widely that earlier claim was adopted, so its practical reach is unclear."
-   },
-   "abstract": "Background: A UK Biobank study reported that the difference between 2 consecutive clinic systolic blood pressure (BP) readings predicts new-onset hypertension independently of BP level. Whether it is a stable trait, or survives appropriate BP adjustment, is unknown. Methods: In this prospective cohort, following a protocol written before analysis (pre-specified gate; robustness analyses as pre-run amendments; later analyses post hoc), we estimated the intraclass correlation (ICC) across visits of ?SBP, the systolic change from reading 1 to 2 (gate, ICC ?0.10), reproduced the published association with incident hypertension, decomposed it by BP adjustment including BP from another visit, and assessed added predictive value. Results: Among 39,699 participants remeasured a median 9.4 years later, the ICC of ?SBP was 0.054 (95% CI, 0.043?0.064; 0.11 [0.09?0.13] extrapolated to zero interval), versus 0.56?0.68 for mean SBP. Among 409,437 participants (97,447 events), the top-versus-bottom-quartile hazard ratio (HR) for |?SBP| was 1.20 (1.18?1.22) without BP (published, 1.19); 1.20 with the original lower-reading adjustment; and 1.02 (1.00?1.04) with mean BP. With BP from a later visit, the pooled HR was 1.00 (0.92?1.09). Adjusting for reading 1 or 2 alone gave 0.87?0.94 and 1.08?1.12, reproduced by a no-effect simulation. A residual association with a later-visit baseline (HR 1.10?1.16) persisted after stricter exclusions. Adding |?SBP| changed the C statistic by <0.0001. Conclusions: The 2-reading difference is mostly within-person variation; its association with hypertension is mostly explained by BP level and adds no predictive value. Within this 2-reading paradigm it should not mark reactivity or hypertension risk.",
    "source": "medrxiv"
   }
  ]

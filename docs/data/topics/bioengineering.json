@@ -1,7 +1,63 @@
 {
  "slug": "bioengineering",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.24.776527",
+   "title": "A synthetic cis-regulatory grammar",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776527v1",
+   "authors": [
+    "Mun, E.",
+    "Lin, E.",
+    "Turman, G.",
+    "Zhu, R.",
+    "Elowitz, M. B."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.24.776527 v1",
+   "primary_category": "synthetic biology",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Cis-regulatory grammar allows different arrangements of DNA binding sites to specify an astonishing diversity of gene expression profiles across cell states - a requirement for multicellularity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Cis-regulatory grammar allows different arrangements of DNA binding sites to specify an astonishing diversity of gene expression profiles across cell states - a requirement for multicellularity. It has remained unclear how such a grammar can arise from underlying protein interactions. To address this, we designed a fully synthetic, programmable cis-regulatory grammar based on engineered protein cofactors, multispecific binding, and higher level interactions among bound complexes. In this system, termed MultiReg, rearranging a limited set of binding sites allows predictable programming of combinatorial responses to at least four artificial transcription factors in a single cell, following quantitatively defined grammatical rules. MultiReg reveals cis-regulatory design principles, enables the design of exponentially scalable synthetic cell fate control systems, and provides a foundation for engineering synthetic multicellular systems.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.27.776673",
+   "title": "Fiber-Based Endoscopes for Non-Surgical Interrogation of Enteric Neurophysiology",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776673v1",
+   "authors": [
+    "Cannon, T. M.",
+    "Eberly, G. L.",
+    "Frey, E. J.",
+    "Nagao, K.",
+    "Paniagua, E. V.",
+    "Biglari, N.",
+    "Machen, S.",
+    "Sit, J.",
+    "Weiden, A.",
+    "Sullivan, Z. A.",
+    "Anikeeva, P. O."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.27.776673 v1",
+   "primary_category": "bioengineering",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Optical imaging of neural activity revolutionized the study of brain circuits.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Optical imaging of neural activity revolutionized the study of brain circuits. However, no comparable technologies exist to longitudinally probe enteric nervous system dynamics, limiting our understanding of gastrointestinal physiology. Here we present Fiberscope, a flexible fiber-based endoscopic system for non-invasive procedure-based fluorescence imaging and local chemical interrogation of colon physiology. A polymer optical fiber bundle relays spatially resolved internal fluorescence images to external optics. Two-color imaging allows for simultaneous acquisition of neuronal and vascular signals. A motion detection algorithm enables quantification of local colon motility. We deploy Fiberscopes to monitor enteric neuron activity, vascular permeability, and colonic motility during colitis from onset and through recovery over 3 weeks. We find that changes in colonic physiology persist even after weight recovery, suggesting a possible mechanism for long-term gastrointestinal distress following acute inflammation. The Fiberscope unlocks longitudinal study of enteric neural circuits and gut physiology, empowering future diagnostics and treatments of gastrointestinal conditions.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.23.776386",
    "title": "Engineering a self-regulating butyrate-producing consortium for diagnostics and therapy",
@@ -20,12 +76,12 @@
    "primary_category": "synthetic biology",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Synthetic biology can distribute sensing, computation, and actuation across microbial consortia, reducing the metabolic burden imposed on single-cell living therapeutics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Synthetic biology can distribute sensing, computation, and actuation across microbial consortia, reducing the metabolic burden imposed on single-cell living therapeutics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Synthetic biology can distribute sensing, computation, and actuation across microbial consortia, reducing the metabolic burden imposed on single-cell living therapeutics. In open-loop consortia, however, therapeutic output remains strongly coupled to community dynamics: the delivered dose depends on strain abundance, declines when burdened producer cells are outcompeted, and may accumulate through basal expression even without induction. Here, we present a self-regulating, two-strain Escherichia coli consortium that closes a cross-strain negative-feedback loop around the secreted therapeutic, enabling the delivered molecule to regulate its own synthesis. A controller strain detects heme, an indicator of intestinal bleeding, and releases a quorum-sensing signal that activates production of butyrate, an anti-inflammatory metabolite depleted in inflammatory bowel disease, in a receiver strain. Engineering the receiver in probiotic E. coli Nissle 1917 required placing a seven-gene butyrate-biosynthesis pathway, supported by four genomic metabolic knockouts, under a single quorum-sensing promoter library and balancing the expression of individual enzymes to optimize production. Guided by kinetic modeling and validated in vitro by LC-MS against an open-loop control, the closed-loop consortium demonstrated three key advantages. First, at matched consortium compositions, it maintained uninduced butyrate concentrations at or below the 0.25 mM limit of quantification, compared with 1.1-2.5 mM leakage from the open-loop system. Second, whereas open-loop butyrate titers declined by up to 80% after 48 h, the closed-loop consortium remained functional for at least 72 h. Third, feedback drove earlier saturation and constrained induced production, reducing butyrate output by 6.3-7.3-fold at 48 h while maintaining the ON/OFF ratio, thereby limiting overproduction without sacrificing inducibility. These findings establish distributed negative feedback as a generalizable design principle for the autonomous regulation of diffusible outputs in biomedical and biotechnological microbial systems.",
    "source": "biorxiv"
@@ -44,12 +100,12 @@
    "primary_category": "synthetic biology",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Cell-free protein production offers rapid access to purified recombinant proteins for understanding eukaryotic biology.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Cell-free protein production offers rapid access to purified recombinant proteins for understanding eukaryotic biology.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Cell-free protein production offers rapid access to purified recombinant proteins for understanding eukaryotic biology. However, each cell-free platform works well for a limited range of protein targets. Developing complementary platforms can therefore expand the range of protein products available for diverse applications. Xenopus egg extracts are essentially undiluted cytoplasm from frog eggs and have been used primarily to reconstitute cellular processes such as mitosis. Egg extracts support protein biogenesis, a less widely appreciated capacity that had yet to be harnessed for preparative protein production. Here, we repurpose egg extracts for preparative-scale protein production, developing a workflow that yields purified recombinant proteins from DNA templates in five days. In small droplet reactions, egg extracts produced more green fluorescent protein than the tested commercial wheat germ and rabbit reticulocyte systems. Running a large number of small-droplet reactions in parallel increased the total protein output to preparative scale. Representative proteins obtained through this workflow showed motility or localization consistent with their known biological roles. This workflow makes Xenopus egg extracts a practical source of preparative quantities of purified recombinant eukaryotic proteins.",
    "source": "biorxiv"
@@ -1654,65 +1710,6 @@
     "why": ""
    },
    "abstract": "Leaky ribosomal scanning (LRS) offers a tunable and compact framework for expressing multi-gene constructs in mammalian cells. Yet the modularity of genetic parts in LRS-based circuits is severely limited for proteins containing internal methionines. Removing such methionines typically requires time-consuming and costly screening of mutant libraries. Here, we introduce a computational pipeline for zero-shot methionine removal and demonstrate its ability to generate methionine-free proteins for tunable polycistronic expression. We implement and compare the effectiveness of several protein language models and structure-based methods to predict successful substitutions and then use our pipeline to generate active methionine-free mutants of Renilla Luciferase and five proteins required for the assembly of gas vesicles. We then use these methionine-less genetic parts to compose LRS-based polycistronic circuits for the expression of gas vesicles, achieving an order of magnitude improvement in acoustic contrast compared to previously reported systems. Our zero-shot mutagenesis pipeline facilitates the implementation of more complex synthetic biology in mammalian cells and provides a broader framework for replacing genetically or chemically undesirable amino acids in proteins while preserving their function.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769474",
-   "title": "Dual-Enzyme Nanomotors Cross and Remodel the Vitreoretinal Interface to Support Intravitreal mRNA-LNP Delivery within the Retina",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769474v1",
-   "authors": [
-    "Fraire, J. C.",
-    "Toulis, V.",
-    "de Clerck, K.",
-    "Li, W.",
-    "Prado Morales, C.",
-    "Caelles, A.",
-    "Esporrin Ubieto, D.",
-    "Pujals Riatos, S.",
-    "Lezcano, F.",
-    "Fosch-Tena, A.",
-    "peynshaert, k.",
-    "Marfany, G.",
-    "remaut, k.",
-    "Sanchez, S."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769474 v1",
-   "primary_category": "bioengineering",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Intravitreal injection: delivering a drug into the vitreous, the clear gel filling the eye.\n- Inner limiting membrane (ILM): a thin layer at the retina's inner surface that acts as a barrier.\n- Non-viral vector: a delivery carrier that is not a virus, here lipid nanoparticles (LNPs) carrying mRNA.\n- mRNA: a short-lived genetic message that cells read to make a protein; here a green fluorescent protein (GFP) marker.\n- Nanomotor: a nanoscale particle that moves by converting a chemical fuel into motion; here urease reacts with urea to propel it.\n- Enzymes: proteins that speed up chemical reactions; collagenase breaks down collagen, urease breaks down urea.\n- PLGA: a biodegradable polymer already used in medical devices.\n- Explant: tissue removed from an organism and studied outside the body.",
-    "difficulty": "research-level",
-    "one_liner": "Biodegradable PLGA nanomotors co-loaded with collagenase and urease move under urea fuel, cross the inner limiting membrane in bovine explants and mouse eyes, and help deliver GFP mRNA-LNPs into inner retina after intravitreal injection.",
-    "plain": "The eye's retina is hard to reach with gene medicines injected into the gel-like fluid inside the eye, because a thin membrane at the retina's surface blocks them. This paper tests tiny, biodegradable particles that carry two enzymes: one that uses urea as fuel to push them along, and one that breaks down collagen, a protein that helps form tissue barriers. In lab tissue and mice, the particles crossed the membrane, and when given together with mRNA-carrying fat particles, they helped the mRNA produce a glowing marker protein in inner retinal cells.",
-    "why": "Intravitreal injection is a practical route for eye gene therapy, and this work proposes a way to make non-viral carriers reach the retina more effectively. The text reports short-term safety and 30-day observations in mice, but it does not establish whether the approach would work in people or how it compares with existing delivery methods."
-   },
-   "abstract": "Intravitreal delivery is an attractive route for retinal gene therapy, but the vitreous and inner limiting membrane restrict how non-viral vectors access and distribute cargo within the retina. Here we report biodegradable dual-enzyme PLGA nanomotors (Col/Ur NMs), co-functionalized with collagenase and urease, that act as active modulators of the vitreoretinal interface to support intravitreal mRNA-loaded lipid nanoparticle (LNP) delivery. NMs combine urease-dependent fuel responsiveness with collagenase-mediated matrix remodeling, enhancing transport in collagen-rich and vitreous environments. In the presence of urea, they displayed fuel-dependent motion and enhanced spreading in bovine vitreous explants. In bovine vitreoretinal explants, fuel-activated NMs accumulated at and crossed the inner limiting membrane (ILM), generating localized discontinuities of the barrier, whereas urease-only and collagenase-only systems failed to efficiently cross the barrier. In mouse, intravitreal administration resulted in nanomotor penetration beyond the ILM, without widespread acute cell death, progressive long-term inflammation, or measurable photoreceptor degeneration after 30 days. Co-administration with GFP mRNA-loaded LNPs preserved LNP stability and resulted in transgene expression in the inner retina and ganglion cell layer. These findings establish enzyme-powered NMs as active barrier-modulating adjuvants for spatially controlled intravitreal non-viral gene delivery.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.26.769105",
-   "title": "Comparative Transcriptomic Analysis of a Kluyveromyces marxianus Chassis Expressing Heterologous Proteins with Different Expression Efficiencies",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769105v1",
-   "authors": [
-    "zhao, w.",
-    "Ren, H.",
-    "Zhou, J.",
-    "Yu, Y.",
-    "Lu, H."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.26.769105 v1",
-   "primary_category": "synthetic biology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Heterologous protein: a protein the host cell is not naturally built to make, here introduced into yeast.\n- Chassis: a standardized host organism engineered to serve as a production platform.\n- Transcriptomics: measuring which genes are switched on and how strongly, usually via their messenger RNA.\n- Intracellular vs. secreted: the protein either stays inside the cell or is exported out of it, which is easier to purify.\n- Soluble vs. insoluble: soluble proteins stay dissolved and folded; insoluble ones clump into aggregates, often a sign of poor folding.\n- Translation and protein folding: the cell machinery that builds proteins from amino acids and shapes them into working form.\n- Titer (g/L): the amount of product per liter of culture; the 14.73 g/L figure is an estimate from one 5 L fed-batch run.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds an engineered Kluyveromyces marxianus yeast chassis and uses comparative transcriptomics (genome-wide mRNA profiling) across five heterologous proteins with different expression efficiencies to nominate candidate host genes and pathways for rational optimization.",
-    "plain": "Researchers use yeast as a factory to make useful proteins, but some proteins are made easily while others are made poorly. This study engineered a strain of the yeast Kluyveromyces marxianus and tested five foreign proteins, then compared which yeast genes were active when each protein was produced well versus poorly. The authors point to a few candidate genes and pathways, such as amino acid biosynthesis, translation and protein folding, as possible engineering targets.",
-    "why": "Difficult-to-express proteins limit yeast-based production of food, medical and industrial proteins, so host-side targets could help. The text reports candidate associations, not proven causes, so the engineering suggestions still need testing in follow-up experiments."
-   },
-   "abstract": "Kluyveromyces marxianus (KM) is a promising host for recombinant protein production, yet host transcriptional responses associated with different protein expression efficiencies remain poorly understood. Here, we constructed an engineered KM chassis, FDHY232, by combining multiple expression-enhancing genetic traits and evaluated the production of five heterologous proteins. Human ferritin heavy chain achieved efficient intracellular soluble expression, reaching an estimated titer of 14.73 g/L in 5 L fed-batch cultivation. Feruloyl esterase and {beta}-lactoglobulin variant B were efficiently secreted, whereas bovine lysozyme and human lactoferrin were poorly expressed and predominantly accumulated in intracellular insoluble fractions. Comparative transcriptomic analysis identified 18 candidate genes associated with protein expression efficiency and 29 candidate features distinguishing efficient intracellular expression from secretion. ILV2 and LYS21 were consistently expressed at higher levels in the efficiently expressed protein group, whereas LAA1 and MNN1 were associated with efficient secretion. Functional enrichment analysis revealed negative enrichment of translation and amino acid biosynthesis pathways in the poorly expressed protein group and positive enrichment of protein folding in the efficient secretion subgroup. These findings suggest that enhancing amino acid biosynthesis through ILV2 and LYS21, maintaining translational capacity, and enhancing oxidative folding may improve the production of difficult-to-express proteins. This study provides insights into protein-dependent host transcriptional responses and potential engineering targets for rational chassis optimization in KM.",
    "source": "biorxiv"
   }
  ]

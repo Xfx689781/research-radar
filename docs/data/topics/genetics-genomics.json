@@ -1,7 +1,91 @@
 {
  "slug": "genetics-genomics",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.30.777456",
+   "title": "FishNALM: A Family of DNA Language Models for Economically Important Fish Genomics",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777456v1",
+   "authors": [
+    "Wang, B.",
+    "Cao, Z.",
+    "Fang, Q.",
+    "Wang, S.",
+    "Wei, Y.",
+    "Zhang, W.",
+    "Cheng, Y.",
+    "Sun, Y.",
+    "Shi, M.",
+    "Xia, X.-Q."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.30.777456 v1",
+   "primary_category": "genomics",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "With the rapid growth of fish genomic resources, deciphering regulatory information and identifying functional variants from DNA sequences has become a central challenge in fish functional genomics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "With the rapid growth of fish genomic resources, deciphering regulatory information and identifying functional variants from DNA sequences has become a central challenge in fish functional genomics. However, lineage-specific foundation models for fish genomes are still lacking. Here, we present FishNALM, a family of DNA foundation language models pretrained on genomes from 8 core cyprinid species and 20 diverse fish species. We further established FishGUE, a fish genomics benchmark comprising 17 tasks covering chromatin features, transcription factor binding sites, promoter identification and splice-site recognition. FishNALM showed the best or highly competitive overall performance, with FishNALM-8L reaching an average MCC of 0.853. Further analyses showed particularly strong performance on chromatin-related regulatory tasks, robust promoter prediction across different context lengths and good cross-species generalization in splice-site prediction. Embedding, attention and attribution analyses indicated that FishNALM learned biologically relevant representations of functional regions and element-specific internal response patterns. In zero-shot analyses, FishNALM captured sequence signals associated with mutational consequences and prioritized low-frequency variants in real population data. Together, FishNALM provides a lineage-specific foundation-model framework for molecular phenotype prediction and functional variant interpretation in fish genomes. Pretrained models are publicly available on Hugging Face, together with an online prediction platform.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.26.776853",
+   "title": "A complete near-perfect diploid pig genome illuminates the function and evolution of previously inaccessible regions",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776853v1",
+   "authors": [
+    "Zhou, M.",
+    "Wu, Z.",
+    "Huang, Y.",
+    "Zhang, Z.",
+    "Zhang, M.",
+    "Du, H.",
+    "Chen, J.",
+    "Gong, H.",
+    "Chen, X.",
+    "Hu, J.",
+    "Li, N.",
+    "Zhou, W.",
+    "Lai, C.",
+    "Yao, T.",
+    "Liu, W.",
+    "Sun, Y.",
+    "Chen, Z.",
+    "Chen, D.",
+    "Tong, X.",
+    "Ai, H.",
+    "Zhang, Z.",
+    "Huang, L.",
+    "Zhu, J.",
+    "Zhang, Y.",
+    "Ling, C.",
+    "Tang, S.",
+    "Huang, Y.",
+    "Xiong, S.",
+    "Wei, X.",
+    "Wu, Y.",
+    "Wei, H.",
+    "Huang, J.",
+    "Zhang, X.",
+    "Jiang, T."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.26.776853 v1",
+   "primary_category": "genomics",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We provide Sscrofa_Du2.0, the first complete near-perfect diploid genome assembly of a non-primate mammal, generated from a naturally heterozygous male pig with a high quality value of 100 at k-mer 31.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We provide Sscrofa_Du2.0, the first complete near-perfect diploid genome assembly of a non-primate mammal, generated from a naturally heterozygous male pig with a high quality value of 100 at k-mer 31. We discovered a 50-bp tandem repeats (TR50) as the natural barcodes within the highly complex rDNA regions, enabling the first complete reconstruction of all rDNA arrays using our novel toolkit HiCorr. Comparison studies across families within the Suina suborder revealed ~13.3 million years of TR50 conservation in the suid family and rDNA clustering by chromosomal locus in Sus but by species outside Sus. To elevate the Sscrofa_Du's application value, we performed epigenomic profiling over 150 tissues, revealing regulatory potential in 16.05% of newly resolved regions, which harbored thousands of expression-associated variants. Genome-wide association analyses of as many as 300 complex traits in 2,197 pigs identified 28 previously undetected loci, from which a novel gene ADAM6-2 was disclosed as a potential causative gene for sperm motility, a highly heritable male fertility trait but missed genetic loci in all previous GWASs. Evolutionary characterization of ADAM6-2 across Suina suborder suggested its birth specifically happened to the Sumatran wild boar lineage about 0.96 million years ago, which may associated with the global radiation of Sus scrofa species. This origination was accompanied by the amplification of neighboring immunoglobulin heavy-chain variable (IGHV) gene segments within a recombination suppression region.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.29.777443",
    "title": "Unifying Kinship and Population Differentiation through Genetic Distances",
@@ -13,12 +97,12 @@
    "primary_category": "genetics",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Accurate inference of genetic relatedness is essential in genetic studies and clinical applications.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Accurate inference of genetic relatedness is essential in genetic studies and clinical applications.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Accurate inference of genetic relatedness is essential in genetic studies and clinical applications. Although the KING kinship coefficient is widely used for relationship inference, its estimates can be negative for unrelated individuals from genetically differentiated populations. In this study, we investigated the relationship between KING kinship coefficients and population differentiation using a distance-based approach termed genetic geometry. We demonstrated that the KING kinship estimator can be expressed as {\\hat{\\phi }}_{ij}=1-\\frac{b_{ij}}{w_{ij}}, where b_{ij} and w_{ij} represent the mean between-individual and within-individual genetic distances, respectively. This formulation provides a direct mathematical connection between genetic relatedness and population differentiation, allowing the mean KING kinship coefficient for unrelated individuals from different populations to be approximated by -F_{ST}/\\left(1-F_{ST}\\right), where F_{ST} is Hudson's fixation index. We evaluated this relationship using genome-wide genotype data from 2,583 individuals representing 26 populations in the 1000 Genomes Project. Across 325 population pairs, the predicted and observed mean KING kinship coefficients were strongly correlated (Pearson's r=0.975, P\\lt {10}^{-200}). However, the regression slope was 1.76 rather than the theoretically expected value of 1, indicating a quantitative discrepancy between the approximation and empirical observations. These findings establish genetic geometry as a distance-based framework for understanding the relationship between genetic relatedness and population differentiation, while highlighting the need to account for differences between individual-level and population-level averages.",
    "source": "biorxiv"
@@ -40,12 +124,12 @@
    "primary_category": "genomics",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "CRISPR interference (CRISPRi) is widely used to assign biological functions to individual genes.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "CRISPR interference (CRISPRi) is widely used to assign biological functions to individual genes.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "CRISPR interference (CRISPRi) is widely used to assign biological functions to individual genes. The reliability of such assignments depends on the transcriptional specificity of the perturbation. Across eight single-cell CRISPRi datasets from four publicly available studies, we show that dCas9-KRAB represses neighbours well beyond 1 kb. Collateral repression covaries with on-target knockdown. Across the eight datasets, mean neighbour repression relative to expression-matched distant genes ranged from 33% to 68% within 1 kb and from 6% to 12% at 10 to 20 kb. Repression remained detectable at 20 to 50 kb among protein-coding neighbours classified as independent in the pooled analysis of five cell lines. Nearly a quarter of library targets have another annotated gene within 1 kb of the guide, and such targets are called hits more often and yield more differentially expressed genes, overlapping those of the neighbour's own perturbation. We provide a framework that estimates collateral repression from distance and knockdown and flags the perturbations most exposed to it. Across 16 hit lists from eight datasets, a mean of 46.2% of entries per list met at least one criterion for potential confounding by a neighbouring gene, warranting closer scrutiny of gene-level attribution without establishing misattribution. Our findings reveal a systematic discrepancy between the precision of genomic targeting and the specificity of transcriptional repression, with implications for the design and interpretation of CRISPRi screens and the training of predictive models of cellular responses.",
    "source": "biorxiv"
@@ -1667,60 +1751,6 @@
     "why": "Most earlier genetic studies of brain structure used one number per region, so this approach may capture variation those studies missed. The finding that many loci do not overlap prior large volume and shape studies could help map new biology, though the text does not show what those loci do functionally, and the cell-type and gene results are only preliminary associations."
    },
    "abstract": "Genome-wide association studies of subcortical brain morphology have largely relied on scalar or low-dimensional phenotypes, leaving within-region variation underexplored. We trained a 3D voxel-level contrastive model on T1-weighted brain MRI from 4,586 UK Biobank participants and mean-pooled 128-dimensional voxel embeddings within 16 regions to generate brain-region embeddings (BREs). Multivariate GWAS of regional BREs in 22,878 discovery participants identified 276 aggregate loci, of which 44.6% replicated at Bonferroni-corrected significance in 12,359 independent participants. In a genetically heterogeneous cohort outside the White British cluster (N = 6,470), allelic direction was concordant at 241 of 276 loci (87.3%). Overall, 176 loci (63.8%) did not overlap loci from a large subcortical-volume meta-analysis or a subcortical shape GWAS, and 135 (48.9%) were region-specific. Across regions, cell-type analyses showed positive structural-cell and negative neuronal-cell coefficients, while prioritized genes implicated morphogenetic pathways. These findings reveal region-specific and shared genetic architecture underlying subcortical brain morphology.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.25.769159",
-   "title": "exploreSE: interactive exploration of RNA-Seq data in the context of human genetic evidence",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769159v1",
-   "authors": [
-    "Spitzer, J.",
-    "Krause, C.",
-    "Maniezki, L. M.",
-    "Zimmer, S.",
-    "Gerdes, N.",
-    "Noethen, M. M.",
-    "Hartmann, G.",
-    "Schmidt, S. V.",
-    "Billmann, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.25.769159 v1",
-   "primary_category": "genomics",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- RNA-seq: a sequencing method that counts how much messenger RNA each gene produces, as a proxy for gene activity.\n- Differential expression: statistical comparison of gene activity between conditions (e.g., disease vs. healthy).\n- Dimensionality reduction: methods (such as PCA) that compress many measurements into a few plottable axes to show sample similarity.\n- R / Shiny: R is a statistical programming language; Shiny turns R code into an interactive web app.\n- GWAS: genome-wide association studies linking genetic variants to traits or diseases.\n- Rare-variant burden analysis: testing whether rare genetic variants cluster in a gene among people with a disease.\n- Monogenic disease: diseases caused by a variant in a single gene.",
-    "difficulty": "intermediate",
-    "one_liner": "exploreSE is an R package and Shiny app that lets wet-lab and clinical scientists interactively explore processed RNA-seq differential expression results, dimensionality-reduction plots, and their links to human genetic evidence (GWAS, rare-variant burden, and monogenic disease genes).",
-    "plain": "RNA-seq is a method that measures how active each gene is in a sample. Analysts usually do the statistical processing, but the biologists and clinicians who must interpret the results often lack the coding skills to dig into them. This paper presents exploreSE, a software tool with a point-and-click web interface that lets such researchers look at their data, compare results, and check whether their genes of interest also appear in human genetic disease studies.",
-    "why": "It targets a practical gap: turning finished gene-activity analyses into interpretable findings and follow-up experiments without needing a bioinformatician. Its value depends on how well it works in real projects, which the text alone does not show."
-   },
-   "abstract": "RNA-seq is a central technique for basic and translational biomedical research. While processing and initial analysis are often performed by technology platforms or more specialised analysts, the interpretation and downstream tasks require wet-lab or clinician scientists. We present exploreSE, an R package and Shiny app that helps these scientists make choices about central research questions, results interpretation and follow-up experiments, once a data analyst made the prior statistical choices. Scientists with minimal computational training can explore their data's description, both through dimensionality reduction and expression plotting, investigate and interpret differential expression analysis results, compare effects across results, and integrate their findings in the context of human genetic evidence, i.e. genes implicated by genome-wide association studies, rare-variant burden analyses and monogenic forms of disease.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.28.769752",
-   "title": "Memory genes respond strongly to genetic perturbations and have CpG-depleted promoters",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769752v1",
-   "authors": [
-    "Buschel, I.",
-    "Nahrstedt, V.",
-    "Kuznets-Speck, B.",
-    "Marr, C.",
-    "Goyal, Y."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.28.769752 v1",
-   "primary_category": "genomics",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Gene expression: how much a gene is turned into RNA and protein in a cell.\n- Memory genes: genes whose activity level stays similar in a cell and its daughter cells, rather than resetting.\n- mRNA half-life: how long a messenger RNA molecule lasts before being broken down; longer means slower turnover.\n- Promoter and CpG: the DNA region that switches a gene on; CpG (a C next to a G in DNA) is a chemical marker, and CpG-depleted promoters have fewer of these.\n- Transcriptional bursting: genes switch on and off in short bursts; burst frequency and size are things the paper tested but found not to explain memory.\n- CRISPR screen: a method that knocks out or silences many genes in cells and measures the effect on the rest of the cell's gene activity.\n- Theoretical model: a mathematical description; here a single \"relaxation rate\" governs both stability and responsiveness.",
-    "difficulty": "research-level",
-    "one_liner": "Four methods for detecting memory genes (genes whose expression levels persist across cell divisions) converge on a shared set, which show slow mRNA turnover and CpG-depleted promoters and respond more strongly to CRISPR perturbations than matched controls.",
-    "plain": "Cells that are genetically identical can still differ in how active their genes are, and for some genes these differences are passed on when the cell divides. This paper compares several computational methods for finding such \"memory\" genes on the same cells and finds they agree on a common set. Across many large gene-knockout experiments, these genes tended to react more strongly when disturbed, which the authors link to how slowly their messenger RNA is cleared out of the cell.",
-    "why": "It suggests that a gene's tendency to keep its activity state across generations may help predict how strongly it responds to genetic disruption, a potentially useful guide for interpreting perturbation screens. The text does not show how far this generalises beyond the datasets studied, so its wider significance remains to be tested."
-   },
-   "abstract": "Genetically identical cells in the same environment differ in gene expression. For some genes, differences persist across cell divisions. Available methods identify such memory genes using different statistics and have never been compared on the same cells. What distinguishes memory genes, and how they act within a regulatory network, is unknown. Here we show that four methods converge on a common set of memory genes, which are characterized by slow turnover, with longer mRNA half-lives and CpG-depleted promoters, but not by more frequent or longer bursts. Across 21 CRISPR screens covering 78,210 perturbations and 22 million cells, these genes responded more strongly to perturbation than expression-matched controls, while perturbing them produced no larger response than perturbing any other gene. A theoretical model, validated empirically across datasets, traces their stability and responsiveness to a single relaxation rate. Expression memory therefore has a hitherto unappreciated function: predicting how strongly a gene responds to perturbation.",
    "source": "biorxiv"
   }
  ]

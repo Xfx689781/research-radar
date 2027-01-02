@@ -1,7 +1,86 @@
 {
  "slug": "ecology-evolution",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.30.776958",
+   "title": "Paleolithic selection and mammalian evolution at a GLP-1 receptor residue",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.776958v1",
+   "authors": [
+    "Mezzavilla, M.",
+    "Marcati, N.",
+    "Pili, R.",
+    "Carollo, F.",
+    "Delbrassine, H.",
+    "Facchetti, S.",
+    "Leo, L.",
+    "Biczkowski, A.",
+    "Umapathysivam, M. M.",
+    "Sun, H.",
+    "Zhang, L.",
+    "Patel, N.",
+    "Neville, M. J.",
+    "Mengato, G.",
+    "Ybarra Sanchez, M.",
+    "Perrone, R.",
+    "Gelmetti, B.",
+    "Peca, G.",
+    "Musumeci, L.",
+    "Poti, F.",
+    "Ristow, M.",
+    "Polverini, E.",
+    "Mueller, T. D.",
+    "Karpe, F.",
+    "Sivaramakrishnan, S.",
+    "Gloyn, A. L.",
+    "Novikoff, A.",
+    "Percudani, R.",
+    "Pagani, L.",
+    "Araldi, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.30.776958 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Glucagon-like peptide-1 receptor agonists have transformed the treatment of obesity and type 2 diabetes, yet the evolutionary origins of genetic variation influencing their therapeutic efficacy remain largely unexplored.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Glucagon-like peptide-1 receptor agonists have transformed the treatment of obesity and type 2 diabetes, yet the evolutionary origins of genetic variation influencing their therapeutic efficacy remain largely unexplored. Here we reconstruct the evolutionary history of a common missense variant in the glucagon-like peptide-1 receptor (GLP1R), Gly168Ser (rs6923761), previously associated with differential responses to incretin-based therapies. Using ancient and contemporary human genomes, we identify evidence consistent with positive selection in ancestral West Eurasian populations approximately 45,000-38,000 years ago, followed by a relaxation of selective pressure. Comparative analyses across 236 placental mammals identify the position homologous to human GLP-1R residue 168 as one of the strongest signals of directional amino-acid evolution in the receptor, favouring the same serine state that increased in frequency in Paleolithic humans. In rodents, this amino-acid state is associated with greater adult body mass after accounting for phylogenetic relatedness. Functional analyses reveal lower pancreatic islet GLP1R transcript abundance in Paleolithic haplotype homozygotes, reduced Gs and beta-arrestin recruitment upon introduction of G168S into the ancestral receptor, and enhanced tirzepatide-induced internalisation following agonist washout at the Paleolithic receptor relative to the reference receptor. Additional analyses of human metabolic physiology further suggest differences in postprandial responses. Together, our findings uncover an unexpected connection between mammalian life-history evolution, recent human adaptation and contemporary variation in a major therapeutic target, highlighting the evolutionary dimension of human pharmacogenetic diversity.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.24.776557",
+   "title": "Predictable fold retention reveals biophysical constraints on protein evolution across 332 yeast species",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776557v1",
+   "authors": [
+    "Tian, C.",
+    "Gao, G.",
+    "Wang, T.",
+    "Xiang, G.",
+    "Zhu, Y.",
+    "Cheng, H.",
+    "Zhao, X.",
+    "Nielsen, J.",
+    "Lu, H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.24.776557 v1",
+   "primary_category": "evolutionary biology",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Sequence divergence obscures remote protein relationships, but how well sequence-defined families capture structural diversity across yeast evolution remains poorly understood.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Sequence divergence obscures remote protein relationships, but how well sequence-defined families capture structural diversity across yeast evolution remains poorly understood. We built a structure-aware comparative genomic framework spanning 332 yeast species and predicted structures for nearly two million proteins. Structure-based clustering reconnected sequence-defined singletons or remote homologues, and resolved structural subgroups within sequence-based gene families. By modelling sequence and structural evolution against relative phylogenetic distance, we uncover a pervasive decoupling: pairs with high sequence identity decline exponentially while the underlying folds are retained. To capture this decoupling, we introduce sequence-adjusted fold retention (SAFR), the cross-species median residual of TM-score after adjustment for sequence divergence, revealing differences missed by absolute structural comparison. Notably, a machine learning model demonstrated that SAFR could be predicted by nine protein attributes (R^2 = 0.63), including residue packing and contact organization, therefore displaying that the intrinsic biophysical architecture could shape fold retention. We further found that low-SAFR proteins were concentrated in macromolecular binding and transcriptional regulation, whereas high-SAFR proteins in catalysis and transmembrane transport, establishing the link between SAFR and the distinct functions of proteins. Finally, leveraging this structural resource we identified 33,251 candidate transcriptional regulators. Deletion of Uga3-like candidate genes in two divergent yeasts supported their involvement in {gamma}-aminobutyric acid (GABA) utilization, revealing species-specific phenotypic divergence. Together, our cross-lineage structural landscape demonstrates how biophysical constraints shape protein fold retention and provides a powerful framework for genome-wide functional discovery across diverse lineages.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.23.776522",
    "title": "Reduced gene repertoire in the mitochondrial genome of the CRuMs member Glissandra sp. TS056",
@@ -16,12 +95,12 @@
    "primary_category": "evolutionary biology",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Comparative studies of mitochondrial (mt) genomes are valuable for reconstructing the repertoire of proteins encoded in the ancestral mt genome and, thus, for understanding early eukaryotic evolution.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Comparative studies of mitochondrial (mt) genomes are valuable for reconstructing the repertoire of proteins encoded in the ancestral mt genome and, thus, for understanding early eukaryotic evolution.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Comparative studies of mitochondrial (mt) genomes are valuable for reconstructing the repertoire of proteins encoded in the ancestral mt genome and, thus, for understanding early eukaryotic evolution. Among all mt genomes studied so far, that of Mantamonas sphyraenae, a member of the CRuMs clade, is unique in retaining genes encoding all four subunits of the Sec translocon. This unique trait in the M. sphyraenae mt genome is significant for inferring the early evolution of mt genomes and eukaryotes. However, besides M. sphyraenae, a single mt genome of Diphylleia rotans has been reported for CRuMs members, leaving the overall evolution of gene repertoire in CRuMs mt genomes unclear. In this study, we sequenced the mt genome of a novel Glissandra strain belonging to CRuMs. The newly sequenced mt genome has a gene repertoire similar to but smaller than that of D. rotans and bears unique structural features, including inverted repeats not found in the two CRuMs mt genomes reported prior to this study. This study provides new insights into mt genome diversity within the CRuMs clade.",
    "source": "biorxiv"
@@ -39,12 +118,12 @@
    "primary_category": "evolutionary biology",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Motivation: Many methods have been developed for estimating level-1 phylogenetic networks from phylogenomic data under the Network Multi-Species Coalescent model.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Motivation: Many methods have been developed for estimating level-1 phylogenetic networks from phylogenomic data under the Network Multi-Species Coalescent model.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Motivation: Many methods have been developed for estimating level-1 phylogenetic networks from phylogenomic data under the Network Multi-Species Coalescent model. Of these, CAMUS (Willson and Warnow, ISMB 2026) and BROOQS (Aresti and Mirarab, bioRxiv 2026) are two of the few that can run on large datasets with hundreds of species and thousands of genes. CAMUS first estimates a rooted species tree T from the input gene trees and then uses quartet trees extracted (and then filtered) from the gene trees to determine how to add reticulate edges to T to improve its fit to the gene trees. Yet its design had major aspects that reduce its accuracy: (1) being restricted to producing networks that display the starting tree, (2) the use of an ad hoc technique for filtering quartet trees, and (3) the optimization problem it solves, which leads to overestimating the number of reticulations. Results: Here, we present CATNIP, a new method for phylogenetic network estimation. CATNIP is inspired by CAMUS but changes the design significantly, using both a neural network and iteration, in order to improve the accuracy and overcome the limitations of CAMUS design. Our simulation study shows that CATNIP is more accurate than CAMUS and BROOQS, and more accurate and more scalable than SNAQ and PhyloNet-MPL.",
    "source": "biorxiv"
@@ -1569,59 +1648,6 @@
     "why": "Fish family trees for this group have been disputed for a long time, so a different method and revised characters can change which relationships look solid. The authors also suggest the group may have originated near the Permian-Triassic boundary, earlier than its oldest clear fossils, which would matter for how the group's history is dated; the rate estimates hint at bursts of change, but the authors say links to environmental change are untested."
    },
    "abstract": "Pycnodontiformes were a widespread group of actinopterygians that inhabited marine, brackish, and freshwater environments from the upper Triassic to the Eocene. Despite their extensive evolutionary history, their phylogenetic relationships remain contentious, partly due to preservational limitations and uncertainties in morphological character coding. Additionally, most previous phylogenetic analyses have relied on parsimony-based approaches. Here, reassess a morphological dataset comprising 107 characters and 42 taxa, including revised characters of the hypochordal elements and principal caudal-fin rays, and carry out Bayesian phylogenetic analyses under unpartitioned and anatomically-partitioned schemes. We also estimate divergence times and evolutionary rates. Phylogenetic analysis recovered broadly congruent topologies, with strong support for Mesturidae, Brembodontidae, and Pycnodontidae, although several relationships within the latter remain poorly resolved. Notably, the traditional tribe Pycnodontini was not recovered, with Pycnodus apodus instead placed as the sister to the subfamily Nursallinae. Palaeobalistum orbiculatum was recovered as sister to this clade, while Tepexichthys aranguthyorum was placed within Proscinetinae. The genus Turbomesodon was recovered as paraphyletic, and Micropycnodon kansasensis fell outside Mesturidae. Divergence-time estimates suggest that the evolutionary history of Pycnodontiformes may extend back to the Permian-Triassic boundary, preceding their earliest unequivocal fossil occurrences. The heterogeneous rates of morphological evolution recovered across the phylogeny also suggest possible episodes of accelerated morphological change, although their association with environmental transformations remains to be tested. Our findings refine current hypotheses of Pycnodontiformes relationships and underscore the need of morphological character reassessment and alternative phylogenetic approaches for understanding the evolutionary history of the group.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.30.770173",
-   "title": "Assessing the effect of biogeography on the evolutionary conservatism of species interactions",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770173v1",
-   "authors": [
-    "Ibos, Y.",
-    "Sagnard, A.",
-    "Perez-Lamarque, B."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.30.770173 v1",
-   "primary_category": "evolutionary biology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Phylogenetic signal: the tendency of related species (on an evolutionary family tree) to resemble each other in some trait or behaviour.\n- Species interaction network: a map of which species interact (for example, which microbes live in which animal, or which plants partner with which fungi).\n- Phylosymbiosis: a pattern where the communities of microbes living in hosts mirror the host species' evolutionary relationships.\n- Cophylogenetic signal: a match between the family trees of two groups that interact, such as plants and their fungal partners.\n- Biogeography: how species are distributed across geographic areas, which is itself often inherited through evolution.\n- Permutation test: a statistical check that compares the observed pattern with many versions created by randomly reshuffling the data under a chosen rule.",
-    "difficulty": "research-level",
-    "one_liner": "A permutation framework that shuffles species only within the same biogeographic area tests whether geography alone can produce phylogenetic signal in species interaction networks, illustrated with gut microbiomes and plant-mycorrhizal fungi data and implemented in the R package EVOLI.",
-    "plain": "Species that live close to one another in related groups often interact in similar ways, and this is usually credited to shared traits passed down through evolution. This paper points out that geography can produce the same pattern, because related species tend to share territories and can only interact where they overlap. The authors built a test that reshuffles species only within the same region, so the geographic effect is kept and any remaining pattern can be examined.",
-    "why": "Many studies claim that evolved traits shape who interacts with whom, so a way to rule out geography as an explanation matters for interpreting those claims. The text reports that the test separates geographic effects from others in simulations, and that a gut-microbiome pattern survives the correction while a plant-fungus pattern does not; the wider significance beyond these examples is not established in the text."
-   },
-   "abstract": "Species interactions between two ecological guilds often exhibit phylogenetic structure, a pattern usually attributed to conserved traits. Yet, because species can only interact if they co-occur, and geographic distributions are themselves phylogenetically conserved, biogeography alone can generate (co)phylogenetic signals in interaction networks. This confounding effect is rarely tested. Here, we develop a permutation-based framework to assess the potential contribution of biogeography to phylogenetic structure in interaction networks, by shuffling species among phylogenetic tips only when they share the same biogeographic area. Simulations show that our framework distinguishes scenarios where biogeography contributes to (co)phylogenetic signal from those where it does not. In vertebrate gut microbiomes, phylosymbiosis persists after accounting for biogeography, whereas the weak cophylogenetic signal between plants and mycorrhizal fungi is no longer significant and could be partly attributed to biogeography. Implemented in the R-package EVOLI, our framework helps separate biogeographic constraints from other processes shaping species interactions.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.29.770066",
-   "title": "Founder effects -- the initiation of population dynamics",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770066v1",
-   "authors": [
-    "Scharf, A.",
-    "Anderson, A. M.",
-    "Kornfeld, W. O.",
-    "DiAntonio, G. B.",
-    "Nugent, L.",
-    "Nugent, G.",
-    "Garcia, M.",
-    "Yang, S.",
-    "Schneider, D. L.",
-    "Kornfeld, K."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.29.770066 v1",
-   "primary_category": "ecology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Population dynamics: how the number and age mix of a population change over time through births and deaths.\n- Founder effect: the patterns that arise when a population starts from a small number of individuals.\n- C. elegans: a small soil roundworm widely used as a lab model organism.\n- daf-2 mutation: a change in a gene that affects lifespan, dauer formation (a resistant, non-reproducing larval stage), and egg-laying in worms.\n- Agent-based simulation: a computer model in which each individual is simulated separately and population patterns emerge from their behavior.\n- Steady-state capacity: the population size the environment can sustain long-term, set here by food.",
-    "difficulty": "intermediate",
-    "one_liner": "Using lab populations of the nematode C. elegans and a matched agent-based simulation, this paper examines how founding population size, food supply, and daf-2 loss-of-function traits (lifespan, dauer formation, egg-laying) shape the early growth of a new population.",
-    "plain": "This paper asks how a small group of animals grows when it first settles into a new place, a situation that matters for reintroducing endangered species. The authors used tiny worms (C. elegans) in lab populations and a computer model that mimics them. They found that the starting number of animals and the amount of food both shape early growth, and that worms with a daf-2 gene mutation took longer to build up their population and peaked lower.",
-    "why": "Understanding how a founding population takes off is relevant to reintroduction of species near extinction, though this study uses a single lab organism, so its direct relevance to wild species is not shown here. The combination of lab data with a simulation that reproduces it is a useful way to link individual traits to population-level behavior."
-   },
-   "abstract": "Population dynamics is an emergent property built from the level of individuals; as individuals are born and die, the number, mass, and age structure of individuals in the population fluctuates. Population dynamics are central to some of the most serious and difficult problems faced by humanity, such as the accelerating extinction of species and loss of biodiversity. To understand how traits of individuals and their life course trajectories result in the emergent property of population dynamics, we utilized two tools: 1) A lab population system with the genetic model organism Caenorhabditis elegans; 2) An agent-based computational simulation that realistically models the lab population system. Here we focus on the initiation of a population in a new environment. This phase of population dynamics has many important implications, including reintroduction of species in the wild that are close to extinction. Here we demonstrate that two external factors are important for the initial behavior of the population - the number of animals that initiates the population, and the magnitude of the food in the environment, which establishes the steady state capacity of the system. To address how the traits of individual animals affect this process, we analyzed a loss-of-function mutation of the daf-2 gene; the mutants take much longer to establish a population, and the first maximum peak number is lower. daf-2 mutants display multiple defects, including changes in adult longevity, dauer formation, and egg laying. Using the simulation model, we analyzed virtual worms with some or all of these changes. This analysis suggests that defects in egg-laying and dauer formation are the key drivers of population dynamic changes displayed by the population of daf-2 mutants. This study establishes rigorously how specific traits of individual animals contribute to the emergent property of population dynamics.",
    "source": "biorxiv"
   }
  ]

@@ -1,7 +1,68 @@
 {
  "slug": "climate-earth",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49627",
+   "title": "An end-to-end framework for physical climate risk assessment",
+   "url": "https://arxiv.org/abs/2612.49627",
+   "authors": [
+    "Sujan Lamichhane",
+    "Xiaojia Guo",
+    "Shuai Wang"
+   ],
+   "label": "arXiv:2612.49627v1",
+   "primary_category": "physics.ao-ph",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Central banks and financial supervisors increasingly need to assess how physical climate hazards affect the economy and the financial system.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Central banks and financial supervisors increasingly need to assess how physical climate hazards affect the economy and the financial system. A full chain of risk assessment from climate hazards to financial risk metrics, however, is still rarely reported. Here we propose an end-to-end framework for physical climate risk assessment that links hazard, exposure, vulnerability, direct damage, economic output and credit risk, and in which every step can be refined or simplified. We demonstrate the framework with tropical cyclones in mainland China. We first generate a large set of synthetic tropical cyclone wind fields for the western North Pacific, driven by reanalysis data for the historical period and by ten climate models under three emission scenarios to 2100. We then combine the wind hazard with the exposure to estimate the damage of each cyclone, with Guangdong province as an example. The damage of each cyclone enters a stochastic model of provincial output. From the stochastic model we calculate the probability of a reduction in provincial output, and the probability of default (PD) of a representative firm as a measure of credit risk. It is found that cyclones already raise the probability of a reduction in provincial output in the historical period, and this probability rises further in the future periods under different emission scenarios. For credit risk, cyclone shocks considerably increase the upper tail risk of the PD. The framework provides a prototype of how a physical hazard can be carried through to financial risk metrics for a comprehensive physical climate risk assessment in the financial sector.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49659",
+   "title": "On the Meaning of Uncertainty in Machine-Learning-Based Full-Waveform Inversion",
+   "url": "https://arxiv.org/abs/2612.49659",
+   "authors": [
+    "Sihong Wu (Earth Resources Laboratory",
+    "Department of Earth",
+    "Atmospheric",
+    "Planetary Sciences",
+    "Massachusetts Institute of Technology)",
+    "Mauricio Araya-Polo (TotalEnergies EP Research & Technology USA)",
+    "Laurent Demanet (Earth Resources Laboratory",
+    "Department of Earth",
+    "Atmospheric",
+    "Planetary Sciences",
+    "Massachusetts Institute of Technology",
+    "Department of Mathematics",
+    "Massachusetts Institute of Technology)",
+    "Aim\\'e Fournier (Earth Resources Laboratory",
+    "Department of Earth",
+    "Atmospheric",
+    "Planetary Sciences",
+    "Massachusetts Institute of Technology)"
+   ],
+   "label": "arXiv:2612.49659v1",
+   "primary_category": "physics.geo-ph",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Uncertainty in full-waveform inversion (FWI) arises from multiple sources and affects decisions in subsurface energy and environmental applications.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Uncertainty in full-waveform inversion (FWI) arises from multiple sources and affects decisions in subsurface energy and environmental applications. Advances in machine learning (ML) have enabled flexible approaches to uncertainty quantification (UQ) with rapid prediction. However, how different ML methods represent uncertainty sources in FWI remains insufficiently understood, limiting meaningful comparison and the use of their estimates in subsurface interpretation. This study investigates Monte Carlo (MC) dropout, deep ensembles, a conditional normalizing flow (cNF), and a cNF ensemble in learned two-dimensional acoustic FWI. The methods achieved similar reconstruction accuracy, comparable to multi-scale FWI. The analysis distinguishes epistemic uncertainty about the learned inverse relation from aleatoric variability associated with observation noise and inversion non-uniqueness. For point-estimate networks, MC dropout and deep ensembles provide epistemic proxies through predictor disagreement. A single cNF estimates conditional aleatoric variability, whereas a cNF ensemble represents both kinds of uncertainty. These interpretations are further supported by controlled experiments in which increasing training-set size reduced the epistemic proxies, while stronger observation noise increased the cNF aleatoric estimates. The resulting uncertainty magnitudes are therefore not interchangeable across methods and should be interpreted in light of the uncertainty terms represented by each method. By partitioning predictive uncertainty into aleatoric and epistemic terms, this study provides a framework for understanding the capabilities and limitations of different ML-based UQ methods. It offers a basis for choosing methods suited to the uncertainty sources of interest, and interpreting the reliability of reconstructed subsurface features.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49687",
    "title": "Effective climate simulations underpin AI-based ENSO prediction",
@@ -19,12 +80,12 @@
    "primary_category": "physics.ao-ph",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Artificial intelligence models for climate prediction increasingly rely on large archives of climate simulations, implicitly assuming that more training data yield better forecasts.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Artificial intelligence models for climate prediction increasingly rely on large archives of climate simulations, implicitly assuming that more training data yield better forecasts.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Artificial intelligence models for climate prediction increasingly rely on large archives of climate simulations, implicitly assuming that more training data yield better forecasts. Yet archive size alone does not determine how much forecast-relevant information can be transferred to the observed climate system. Here, we address this problem for El Ni\\~no-Southern Oscillation (ENSO) prediction by developing an observation-constrained framework that attributes forecast-relevant knowledge to individual climate simulations. Applied to a 21-simulation multi-model archive, the framework reveals a highly uneven distribution of predictive knowledge. Neural networks trained using only the three highest-contribution simulations can recover the forecast skill of the full archive, including at long lead times across the boreal spring predictability barrier. In contrast, equally sized low-contribution subsets perform substantially worse, and removing these three simulations causes a loss of long-lead skill that cannot be recovered by training on the remaining 18. Independent physical diagnostics show that the emerged simulations more coherently preserve the progression from upper-ocean heat precursors to subsequent surface ENSO development. These results show that archive expansion improves climate prediction not simply by adding samples, but by increasing the coverage of effective and transferable predictive knowledge. They provide a basis for designing climate-AI training datasets around information content and dynamical fidelity rather than data volume alone.",
    "source": "arxiv"
@@ -44,12 +105,12 @@
    "primary_category": "physics.geo-ph",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accuracy in new regions. We test whether a general-purpose time-series foundation model, pretrained without seismic data, can serve as the basis of a phase picker instead. TimesFM-Picker keeps TimesFM 3.0 frozen and trains only a compact head, with fewer parameters than PhaseNet, to map its internal representations to P- and S-phase probabilities. Evaluated within and across two large benchmark datasets (STEAD and INSTANCE), it achieves higher F1 scores and fewer false alarms than PhaseNet trained on the same traces. The gains are largest for arrivals with a low signal-to-noise ratio and when a picker is applied to the dataset it was not trained on. With a tenth of the training data, TimesFM-Picker approaches or exceeds PhaseNet trained on all of it. Across datasets it also outperforms the pretrained PhaseNet and EQTransformer, which were trained on 16 to 22 times more traces, and it matches or outperforms a fine-tuned seismic foundation model (SeisLM). Inference, however, is more than three orders of magnitude slower than with PhaseNet. General time-series foundation models therefore merit further study in seismology, as backbones in their own right and as a starting point for seismic foundation models.",
    "source": "arxiv"
@@ -991,61 +1052,6 @@
     "why": "It shows where AI weather models are already usable for data assimilation and where they need more work, a step beyond the usual check against gridded reanalyses. The text does not say how these findings will affect operational forecasting, so the practical impact is unclear."
    },
    "abstract": "Machine-learning weather models now forecast the atmosphere about as well as conventional physics-based models when both are compared with gridded reanalyses. Using them in data assimilation, where forecasts are combined with observations to estimate the state of the atmosphere, requires a stricter test: their forecasts must reproduce what real instruments measure when converted into the observed quantities by the same software that the assimilation system uses. We add to the Joint Effort for Data assimilation Integration (JEDI) a generic interface through which a forecast model is run while JEDI computes the simulated observations along the forecast. We use it to compare two versions of the European Centre for Medium-Range Weather Forecasts Artificial Intelligence Forecasting System (AIFS), with 13 pressure levels and 137 model levels, and the hybrid NeuralGCM model with a physics-based model, the Model for Prediction Across Scales (MPAS). Observation-minus-forecast (O-F) departures for radiosondes, aircraft, satellite winds and satellite radiances are computed over daily 30-hour forecasts in July 2026, without assimilating any observations. For cloud-free scenes over the ocean and below the stratosphere, the machine-learning forecasts are as close to or closer to the observations than the physics-based reference for most observation types, and this is not explained by a loss of forecast variability. Elsewhere, the differences come mainly from how the model state is presented to the observation calculations: the number of vertical levels, the height of the model top, how often forecast states are provided, and quantities the models do not predict, cloud in particular. The 137-level AIFS meets our screening criteria for most observation types. The results show which observations each model can already support in data assimilation and which require further development.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02227",
-   "title": "Generative emulation of past and near-future climate variability",
-   "url": "https://arxiv.org/abs/2612.02227",
-   "authors": [
-    "Violette Launeau",
-    "Mathieu Vrac",
-    "Francesco Immorlano",
-    "L\\'eo Lemordant",
-    "Stephan Mandt",
-    "Pierre Gentine"
-   ],
-   "label": "arXiv:2612.02227v1",
-   "primary_category": "physics.ao-ph",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Earth System Model (ESM): a computer model of the climate system; a \"large ensemble\" is many runs of the same model with slightly different starting conditions.\n- Reanalysis: a gridded historical climate dataset that blends observations with a model.\n- Anomaly: the departure of a value from its typical (average) level for that place and month.\n- Bias correction: statistical adjustment that nudges model output toward observed statistics.\n- Extreme-value statistics: methods for describing the size and frequency of rare, high or low values.\n- Flow-matching generative model: a machine-learning method that learns to transform random noise into samples resembling a target dataset, similar in family to diffusion models.\n- Emulator: a fast statistical stand-in for a slower physical model.",
-    "difficulty": "research-level",
-    "one_liner": "The paper trains a flow-matching generative model (Genevra) on an Earth System Model large ensemble to emulate joint monthly temperature and precipitation anomalies conditioned on CO2, aerosols and month, then fine-tunes it on reanalysis to correct mean and rare-event statistics.",
-    "plain": "Climate simulations are expensive to run, so they produce only a limited number of runs, which makes very rare extremes hard to estimate. This paper builds a machine-learning model that learns from existing simulation runs and then adjusts itself using real observation-based records. The authors report that after this adjustment, it matches established statistical correction methods on mean conditions, extreme-value statistics and the link between temperature and precipitation, and can generate far more simulated climate variability than the original runs provide.",
-    "why": "Estimating how often rare extremes will occur is central to climate risk planning, and cheap emulators that can produce many samples could help with that. The text does not show how well the extreme-event samples hold up in practice, and the \"unprecedented sampling\" claim rests on the authors' own evaluation, so its reliability should be judged from the full paper."
-   },
-   "abstract": "Recent climate extremes have exceeded many historical observational records. Yet, estimating changes in those extremes with Earth System Models is limited by their biases and the cost of those simulations, inherently limiting the sampling of the rarest extreme events. To address this gap, we train Genevra, a flow-matching generative model on an Earth System Model large ensemble to learn the joint distribution of monthly temperature and precipitation anomalies as a function of CO2 concentration, aerosols, and month, and fine-tune on reanalysis correcting both mean and rare-event statistics. On mean state, extreme-value statistics and temperature-precipitation dependence, the fine-tuned model performs on par with established statistical bias correction methods. Whereas these methods are limited to the number of realizations the Earth System Model provides, Genevra is able to achieve unprecedented sampling of past and future climate variability at the global scale, including the simulation of rare extreme events.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01953",
-   "title": "A stage-by-stage checklist for responsible AI in weather and climate modelling",
-   "url": "https://arxiv.org/abs/2612.01953",
-   "authors": [
-    "Amirpasha Mozaffari",
-    "Filippo Dainelli",
-    "Marina Casta\\~no",
-    "Llu\\'is Palma",
-    "Alessio Melli",
-    "Oscar Dimdore-Miles",
-    "Bruna Gr\\`avalos Tall\\'o",
-    "Yara Yousef",
-    "Amanda Duarte"
-   ],
-   "label": "arXiv:2612.01953v1",
-   "primary_category": "physics.ao-ph",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Machine learning (ML) / AI: computer methods that learn patterns from data rather than following hand-written physics rules alone.\n- Earth system modelling: computer simulations of the atmosphere, oceans, land, and ice, used to forecast weather and project climate.\n- Model development pipeline: the sequence of steps from choosing data and designing a model, through training and testing, to deployment.\n- Responsible AI: the idea that AI should be built with attention to its environmental cost, who benefits or is harmed, and whether people can understand and rely on it.\n- Checklist: a set of questions a practitioner asks themselves at each stage, with suggested actions.",
-    "difficulty": "introductory",
-    "one_liner": "A practical, stage-by-stage checklist for weather and climate scientists to assess machine learning projects on environmental sustainability, equity and fairness, and trustworthiness and transparency, with examples drawn from existing literature.",
-    "plain": "Machine learning is now used across weather and climate science, but the ethical and environmental principles often discussed for AI are hard to apply in everyday research. This paper turns those discussions into a checklist that researchers can run through at each step of building a model. The checklist covers three areas: the energy and computing cost of a model, fairness to the people and places it affects, and whether the model can be trusted and explained.",
-    "why": "Weather and climate models inform decisions about energy, agriculture, and disaster planning, so how they are built matters beyond the science itself. The text does not report any testing of the checklist, so its practical value is untested from the abstract alone."
-   },
-   "abstract": "As machine learning and artificial intelligence find their way into nearly every aspect of climate, weather, and Earth system modelling, it is worth analysing how our design decisions shape the science, the computational resources required, and the communities affected by our models. A growing body of literature discusses the ethical, equitable, green, transparent, and trustworthy implementation of ML/AI in Earth and environmental sciences, yet translating these principles into day-to-day research practice remains a challenge. Here, we distill these discussions into a practical checklist that ML/AI and Earth science practitioners can use to assess their own applications across three dimensions of responsible AI: environmental sustainability, equity and fairness, and trustworthiness and transparency. For each question, we point to concrete examples and actionable suggestions from recent literature, in order to bridge the gap between aspirational principles and the decisions researchers face at every stage of the model development pipeline.",
    "source": "arxiv"
   }
  ]

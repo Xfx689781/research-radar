@@ -1,7 +1,33 @@
 {
  "slug": "biological-physics",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50557",
+   "title": "Two-length Active Dumbbell diPole model for swimming bacteria in viscous and strongly confined fluids",
+   "url": "https://arxiv.org/abs/2612.50557",
+   "authors": [
+    "Fran\\c{c}ois de Tournemire",
+    "Ruair\\'i P. Phelan",
+    "Alexander Morozov",
+    "Kristian Thijssen",
+    "Gavin Melaugh",
+    "Tyler N. Shendruk"
+   ],
+   "label": "arXiv:2612.50557v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Bacterial swimming is a motility strategy that allows efficient dispersion of cells in bulk fluids and along immersed surfaces.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Bacterial swimming is a motility strategy that allows efficient dispersion of cells in bulk fluids and along immersed surfaces. Idealized models can fail to reproduce essential features since they neglect significant physical complications, such as differences between cell body and flagella interactions or confinement-induced dissipative effects due to nearby boundaries. We propose the Two-length Active Dumbbell diPole (TADPole) as a numerical model that coarse-grains each bacteria while retaining the essential complications of having one length scale associated with the cellular body and another length scale for the much longer flagella. Using a particle-based hydrodynamic solver, this model includes thermal noise, hydrodynamic interactions and the effects of strong confinement to the immediate vicinity of no-slip surfaces through a modification to the multi-particle collision dynamics algorithm to account for hydrodynamic screening through a wall-induced effective friction. We show that the TADPole model allows precise control of the size of the induced hydrodynamic flows on the surrounding fluid and the ability to place the hydrodynamic centre outside of the steric exclusion volume of the cell body. We quantify the effect of surface-associated hydrodynamic screening on these quantities. The simplicity of the TADPole model makes it amenable to simulate more complex biological aspects of swimming motility near surfaces, and allow future studies to model situations for which interactions on the scale of bacterial flagella are significant.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50205",
    "title": "Biophysics-informed neural network (BioPINN) for spatial mapping of tissue fluidity",
@@ -17,12 +43,12 @@
    "primary_category": "physics.bio-ph",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Inferring the mechanical state of a tissue from its cellular configurations remains a challenge in biological physics.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Inferring the mechanical state of a tissue from its cellular configurations remains a challenge in biological physics.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Inferring the mechanical state of a tissue from its cellular configurations remains a challenge in biological physics. Here, we introduce BioPINN, a compact biophysics-informed neural network that distinguishes solid-like and fluid-like regions of a tissue from cell shapes. Physical knowledge enters through the choice of input and training data: BioPINN is trained exclusively on simulated tissues far from the rigidity transition, yet it recovers the unseen phase boundary across a broad range of mechanical parameters. Its predictions are robust to measurement noise and biological variability. Despite being trained on passive tissues, BioPINN detects motility-driven fluidization in a simulated presomitic mesoderm explant and applied without retraining to microscopy images of the \\textit{Drosophila} thorax, maps the evolving spatial pattern of fluid-like and solid-like regions during closure. We provide a freely accessible web application at https://thesahilgit.github.io/biopinn/ which enables users to generate spatial maps of tissue fluidity directly from microscopy images. These results establish a route to inferring collective tissue mechanics from routinely observable cellular structure, without requiring direct mechanical measurements.",
    "source": "arxiv"
@@ -38,12 +64,12 @@
    "primary_category": "cond-mat.mes-hall",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular position without perturbing the cell.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular position without perturbing the cell.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular position without perturbing the cell. Optical indicators report voltage as a brightness, which also depends on expression, illumination, and bleaching. We propose a genetically encoded quantum voltage sensor that reports the membrane potential as a spin resonance frequency instead. The sensing element is the photoexcited triplet of a fluorescent protein, recently shown to work as an optically addressable spin qubit (Feder et al., Nature 645, 73, 2025). The transmembrane field shifts the zero-field splitting of this triplet through the Stark effect, and optically detected magnetic resonance reads the shift out. Exact diagonalization shows that the first-order response is odd under inversion of the molecular frame, so it vanishes for any ensemble without polar order, however well aligned. A sum-over-states estimate places the Stark coefficient between 0.03 and 0.5 MHz per V/um, consistent with a bound from the measured linewidth. A Poisson-Boltzmann calculation shows that a docked barrel admits several times more field than one-dimensional screening predicts, yet the chromophore still sees only 1e-3 to 1e-1 of the core field. The optical cycling manifold can supply up to about 333 photons per cycle (more than an NV center), so photostability poses the limit. At the central coefficient, for an oriented and embedded construct, one action potential is resolved in one snapshot from a 0.55 um pixel, and a 1 mV reading of the resting potential needs a pixel about 18 um across. The proposed sensor establishes a route to calibrated voltage imaging from a genetically targeted position.",
    "source": "arxiv"
@@ -860,57 +886,6 @@
     "why": "Finding targets on DNA quickly underlies gene regulation and gene-editing tools, so the question of when letting go helps the search is practically relevant. The text reports that broad distributions of sliding times appear to be a common feature of efficient search, but the work is theoretical and the text does not show direct experimental tests."
    },
    "abstract": "We investigate the target search process by proteins locating specific target sites along DNA -- a phenomenon fundamental to biological functions such as gene regulation, transcription, replication, recombination, and gene-editing technologies. This process proceeds through a repetitive sequence of stochastic motions: consisting of one-dimensional (1D) sliding along the DNA contour, interspersed with detachment and three-dimensional (3D) excursions in the bulk, and then reattachment to a random location on DNA. Recognizing this sequence of random events as analogous to the resetting processes widely studied in statistical physics, we employ a first-passage-renewal framework and derive general expressions for the mean, and fluctuations of the total search time, which do not depend on the detailed microscopic dynamics of either the 1D or 3D phases. Applying this framework to a generic anomalous and non-Markovian sliding process, we show that intermittent unbinding can always facilitate a search driven by sub-diffusion yielding a finite optimal detachment rate. In contrast, ordinary diffusive sliding does not always exhibit such optimality; its advantage depends sensitively on the reattachment rate and the DNA contour length. Our analysis reveals a fluctuation inequality that links the variability and mean of the sliding time to the mean excursion time, thereby identifying the fundamental conditions under which the target search process becomes efficient. Notably, we find that broad distributions of sliding times emerge as a universal characteristic for optimal search efficiency - a feature emanating from the slow dynamics along the DNA. These results provide a unified theoretical framework connecting intermittent protein-DNA search for both Markovian and non-Markovian sliding mechanism, stochastic resetting, and fluctuation-controlled biological efficiency.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02317",
-   "title": "GPU-parallel flicker spectroscopy of red blood cell populations",
-   "url": "https://arxiv.org/abs/2612.02317",
-   "authors": [
-    "Jorge Barcenilla Gonz\\'alez",
-    "Sandra Montalvo-Quir\\'os",
-    "Claudia Varela-Guisasola",
-    "Carlos del Pozo-Rojas",
-    "Lorena \\'Alvarez P\\'erez",
-    "Jose M. S\\'anchez Vel\\'azquez",
-    "Fernando D\\'iaz de Mar\\'ia",
-    "Francisco Monroy",
-    "Diego Herr\\'aez-Aguilar"
-   ],
-   "label": "arXiv:2612.02317v1",
-   "primary_category": "physics.bio-ph",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Red blood cells have a flexible membrane wrapped around a mesh-like cytoskeleton (a protein scaffold under the membrane).\n- \"Flickering\" means the small, spontaneous wobbling of the cell outline, visible in brightfield microscopy.\n- Helfrich's model is a standard physics description of how curved membranes bend, using a bending rigidity (resistance to bending) and a tension.\n- \"Confinement\" here refers to how much the cytoskeleton restricts membrane motion.\n- Contour tracking follows the cell edge to sub-pixel precision; GPU batching runs many such calculations in parallel on graphics hardware.\n- Quercetin is a plant-derived compound used here as a controlled perturbation of the membrane.\n- The text is an abstract-level summary; methodological details and validation are not included here.",
-    "difficulty": "research-level",
-    "one_liner": "A GPU-parallel extension of contour-based flicker spectroscopy that tracks membrane fluctuations of all eligible red blood cells in a brightfield video and fits a confined Helfrich model to each cell, applied to 4,729 cells from six donors with a quercetin perturbation test.",
-    "plain": "Red blood cells constantly shimmer in a way that reveals how stiff and tense their outer membranes are. This paper describes a method that measures this shimmer in many cells at once from a standard microscope video, instead of one cell at a time. The authors used it on 4,729 cells from six healthy donors and report differences between donors and a measurable change after a membrane-altering compound, quercetin.",
-    "why": "Measuring cell mechanics one cell at a time has limited how many cells can be studied, so a population-scale version could make such measurements practical for large comparisons. The text reports speed and donor-level results, but its relevance to clinical diagnostics or disease is not established here and would need further work."
-   },
-   "abstract": "The spontaneous membrane fluctuations of red blood cells (RBCs), known as flickering, provide access to membrane mechanics within Helfrich's curvature-elasticity framework. However, contour-based flicker spectroscopy has remained predominantly a single-cell technique, limiting its applicability to population-scale studies. Here, we introduce GPU-parallel flicker spectroscopy to interrogate simultaneously all eligible RBCs within a conventional brightfield recording. Combining deep-learning-based cell selection with GPU-batched sub-pixel contour tracking and motion correction, the method preserves the spatial, temporal and modal structure of individual membrane fluctuations. Increasing the number of tracked cells from one to seven increases the tracking time by only 11%. An instrument-corrected, confined Helfrich model yields cell-resolved estimates of effective bending rigidity, tension and cytoskeletal confinement, complemented by spatially resolved descriptors of membrane dynamics. This multiscale representation transforms conventional videomicroscopy into mechanical maps of cell populations. We demonstrate the method on 4,729 RBCs from six healthy donors, resolving donor-dependent mechanical heterogeneity and detecting the response to a controlled membrane perturbation by quercetin. By extending Helfrich-based membrane fluctuation spectroscopy to the population scale, this technology provides a framework for fluctuation-based mechano-cytometry.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01642",
-   "title": "Spheroid rounding conceals lasting changes in cell contacts",
-   "url": "https://arxiv.org/abs/2612.01642",
-   "authors": [
-    "Liyang Wang",
-    "Tao Zhang"
-   ],
-   "label": "arXiv:2612.01642v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Vertex model: a simulation method that represents each cell as a shape (here 3D polyhedra) whose edges and faces can move, used to study tissue mechanics.\n- Spheroid / organoid: a roughly spherical clump of cells; organoids are grown from stem cells and resemble small organs.\n- Topological memory: a record of which cells are neighbors, which can change even when the overall shape looks unchanged.\n- Solid-like vs fluid-like tissue: solid-like tissue keeps cell neighbors fixed; fluid-like tissue lets cells slide and swap partners.\n- Pulse: a brief motility-driven push that deforms the tissue; the study compares continuous and interrupted pulses.\n- Held-out: data withheld from fitting a forecast model, used to test how well it predicts on new samples.",
-    "difficulty": "research-level",
-    "one_liner": "In a three-dimensional vertex model of spheroids, cell-neighbor rearrangements persist after the outline recovers its round shape, with the amount of lasting contact change depending on tissue fluidity, pulse pattern, and early contact measurements that improve forecasts of late remodeling.",
-    "plain": "A round clump of cells can look the same after being pushed and released, even though its cells have swapped some of their neighbors inside. This study uses a computer model of a cell ball to track how much of that hidden reshuffling survives a push-and-recover cycle. The authors report that the leftover contact changes are larger in solid-like tissue than in fluid-like tissue, and that measuring them early can help predict later reshuffling.",
-    "why": "Shape alone can hide changes in which cells touch, so a simple early contact measurement may be a more informative readout of tissue memory. The text also reports a forecast check in mouse mammary organoid movies, which suggests possible relevance to real tissues, though the text does not establish how general this is."
-   },
-   "abstract": "Macroscopic shape and cell-displacement fields are standard readouts of tissue mechanics, yet many internal cell packings share the same spherical outline and cells can slide past one another without swapping partners. What breaks this degeneracy -- what determines how much topological memory survives a deformation cycle, and what minimal observable captures it? As a spheroid in a three-dimensional vertex model regains its round outline after a motility pulse, its cells continue to lose their original neighbors. A weak pulse leaves a stable excess of altered contacts in solid-like tissue relative to age-matched undriven controls. In fluid-like tissue the gap narrows as the controls catch up. Pausing between equal bursts lets cells in fluid-like tissue move farther relative to their neighbors during the second burst while changing fewer partners on balance. Sliding along shared faces could accommodate this extra motion. Measuring excess contact change early in recoil improves forecasts based on pulse parameters and peak deformation. The error in predicting late remodeling falls by more than half after continuous pulses and by over a third after interrupted pulses. In membrane movies of six mouse mammary organoids growing without an imposed pulse, adding the first 33 minutes of contact change to shape and cell count cuts the error in forecasting cumulative remodeling over 132 minutes by 43% across held-out organoids.",
    "source": "arxiv"
   }
  ]

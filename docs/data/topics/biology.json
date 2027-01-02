@@ -1,7 +1,65 @@
 {
  "slug": "biology",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.20.775594",
+   "title": "GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775594v1",
+   "authors": [
+    "Uehara, M.",
+    "Zhou, E.",
+    "Park, J.",
+    "Griffiths, M.",
+    "Clyde, A.",
+    "Shringarpure, S.",
+    "Yuan, Y.",
+    "Rao, K.",
+    "Bushuiev, A.",
+    "Yu, M.",
+    "Collins, K. M.",
+    "Hendricks, J.",
+    "Sangkhapreecha, P.",
+    "Chu, L.-S.",
+    "Bachas, S.",
+    "Jiao, J."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.20.775594 v1",
+   "primary_category": "bioinformatics",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Specialized models have transformed protein structure prediction and design, yet incorporating new molecular constraints often requires modifying the software or retraining the model.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Specialized models have transformed protein structure prediction and design, yet incorporating new molecular constraints often requires modifying the software or retraining the model. Here we show that general-purpose language models in the GPT-6 family can perform diverse protein modeling and design tasks using only reasoning and code, with natural language as a common means of specifying molecular constraints. We experimentally evaluated a pre-release version of GPT-6.2 on de novo backbone generation and inverse folding. GPT-designed backbones paired with SolubleMPNN sequences yielded minibinders against all five protein targets tested. Inverse folding of nonpublic target--binder backbones yielded binders whose sequences differed extensively from the withheld parental sequences. Antibody inverse folding and therapeutic antibody redesign likewise yielded variants that retained binding despite substantial substitutions in their complementarity-determining regions. Across computational benchmarks, GPT-6 models often matched or exceeded specialized baselines in structure and sequence design, ligand docking and variant effect prediction, while remaining substantially less accurate in global fold prediction. By changing the prompt alone, we could specify binding interfaces, prescribe a protein's secondary structure, control sequence divergence or constrain ligand poses. This steerability allows researchers to incorporate new structural information and revise design objectives within the same model, without further training. Together, these results demonstrate broad intrinsic protein capabilities in general-purpose language models and support a path toward programmable molecular design guided by natural-language instructions and biological reasoning.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.30.777591",
+   "title": "How much is your proteomic classifier worth? A controlled audit of data leakage in machine learning on clinical proteogenomics",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777591v1",
+   "authors": [
+    "Demes da Silva, M.",
+    "Linhares, A. D. d. S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.30.777591 v1",
+   "primary_category": "bioinformatics",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Motivation.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Motivation. Machine learning applied to clinical proteomics is routinely reported with strong discrimination. Proteomic matrices, however, combine four properties that make preprocessing leakage easy to introduce and hard to notice: many more proteins than patients, missing values that depend on abundance, batch structure imposed by multiplexed quantification, and tumour and adjacent-normal samples taken from the same person. Audits published in omics have examined one form of leakage, cohort-wide feature selection, without separating it from the rest. Results. We audited five forms of leakage on the CPTAC lung adenocarcinoma cohort (213 samples from 111 patients, 10,977 proteins), enabling one leak at a time while holding the model family, the hyperparameters and the random seeds fixed, for 1,350 model fits over three tasks, three model families and five seeds. On tumour versus normal, where the honest pipeline already reached AUROC 0.98 to 1.00, no form of leakage raised AUROC at all. On the two weaker tasks, histological grade and pathological stage, two forms dominated: feature selection that reads the labels of the whole cohort (+0.152 and +0.173 median AUROC) and synthetic oversampling applied before the split (+0.199 and +0.093). Imputation and scaling fitted on the full matrix moved nothing. Splitting by sample instead of by patient, the hazard that the digital-health literature emphasises, was small here and unstable across seeds (+0.044 and +0.049). With labels permuted across patients the honest pipeline sat at chance (0.485 and 0.492), while the leaky pipelines reached 0.549 to 0.746, which places the gain in the protocol and not in the biology. Leakage also left feature rankings looking steadier: the twenty highest-ranked proteins were shared between folds at 0.39 under cohort-wide selection, against 0.24 when selection stayed inside the fold, so a leaky protocol can give a biomarker panel the appearance of reproducibility. Availability. Code, the proteoleak package and the PROBE-ML reporting checklist are at https://github.com/mardemes/proteoleak, archived at https://doi.org/10.5281/zenodo.25811054.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.31.777695",
    "title": "Learning Fixed Points of Cell-Fate Landscapes by Exact Modular Assembly",
@@ -17,12 +75,12 @@
    "primary_category": "bioinformatics",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Stable fixed points of gene regulatory networks (GRNs) define cellular phenotypes, and unstable fixed points shape the transitions between them.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Stable fixed points of gene regulatory networks (GRNs) define cellular phenotypes, and unstable fixed points shape the transitions between them.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Stable fixed points of gene regulatory networks (GRNs) define cellular phenotypes, and unstable fixed points shape the transitions between them. Finding both is generally difficult since algebraic solvers scale exponentially and simulation methods reach only stable states. We show that under multiplicative Hill regulation, upstream feedback modules at steady state affect downstream modules by rescaling production rates only. This means fixed points and their stability compose deterministically across modules. Our method, CoFix, applies a graph neural network (GNN) and Newton refinement to each module. Trained only on modules of 2 to 8 genes, it recovers the exact fixed-point set in 88% of unseen 7- to 12-gene module pairs versus 75% for Newton's method from 64 random starts per module. In 4,000 randomly parameterized myeloid and colorectal models, our method recovers 50% and 60% of unstable fixed points versus 25% and 55% for random search. Random search recovers more of the stable states overall, so CoFix complements simpler methods rather than replacing them.",
    "source": "biorxiv"
@@ -40,12 +98,12 @@
    "primary_category": "biophysics",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Protein structure predictors typically favor one or a few conformations, limiting their ability to capture functionally relevant alternative states.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Protein structure predictors typically favor one or a few conformations, limiting their ability to capture functionally relevant alternative states.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Protein structure predictors typically favor one or a few conformations, limiting their ability to capture functionally relevant alternative states. Subsampling multiple sequence alignments (MSAs) can diversify AlphaFold2 predictions, but the number of possible subMSAs makes exhaustive evaluation infeasible. Here we introduce MSACLR, a contrastive learning framework that learns representations of MSA variation associated with protein conformational differences. MSACLR combines structure-aware pretraining on the AlphaFold Protein Structure Database with conformation-specific fine-tuning on subMSAs labelled by clusters of their AlphaFold-predicted structures. The learned embedding distinguishes subMSAs associated with distinct predicted conformations and guides MSA sampling. Across 29 proteins with experimentally resolved alternative conformations, MAP-Elites search guided by this embedding generated ensembles with broader structural coverage and higher structural quality scores than AF-Cluster, random MSA subsampling and BioEmu. These findings support using learned MSA representations to explore conformational space, although the physical populations and thermodynamic relevance of the predicted states remain unresolved.",
    "source": "biorxiv"
@@ -1502,56 +1560,6 @@
     "why": "It points toward using AI agents to speed up scientific software development, which could matter for fast-changing data types. The reported gains are the authors' claims from their own benchmarks, so independent testing would be needed before weighing their size."
    },
    "abstract": "Computational method development is central to biological discovery, but struggles to keep pace with rapidly evolving and increasingly complex data types, as developing each new method requires extensive literature review, experimentation with diverse modeling and data integration strategies, and time-consuming software implementation. AI agents hold great promise for automating and accelerating method development, but existing approaches struggle to scale to large codebases and overlook substantial opportunities for integrating vast and diverse biological datasets. We introduce TusoAI, an agentic AI system that autonomously develops novel computational biology methods through a joint code-and-data-space optimization over repository scale codebases and dozens of auxiliary biological datasets. TusoAI emulates the research cycle by grounding the search space in scientific literature and iteratively experimenting with new modeling and data integration strategies while prioritizing efficiency and interpretability and requiring little in LLM API cost to run. We further integrate TusoAI's optimization strategy with the general-purpose biomedical AI agent Biomni to enable fully open-ended method development purely from natural language. We applied TusoAI to advance the state of the art across 14 problems in computational biology, spanning single-cell and spatial genomics, protein biology, and statistical and functional genetics. Across 9 single-cell and spatial genomics tasks with established benchmarks, TusoAI developed novel, domain-specific algorithms for just 10$ that achieve 4.3 - 40.6% improvements in predictive performance and 4.9 - 59.8x improvements in computational efficiency over the best published methods. In peptide-MHC interaction prediction, TusoAI substantially redesigns the machine learning model behind the leading method to improve cross-MHC-class prediction AUROC from 0.744 to 0.928. Applied to enhancer-gene linking,TusoAI parses dozens of functional genomics data sources to build a supervised framework with 23 new features that achieves up to 375.7% greater enrichment of distal enhancer-gene links compared to the next best methods. To enhance regulatory variant-effect prediction, TusoAI autonomously built a shared supervised framework on top of AlphaGenome integrating 42 complementary genomic features such as conservation and population-level information with cross-validation over thousands of candidate models to improve 14 separate prediction tasks by up to 45%. In missense variant-effect prediction, TusoAI develops a zero-shot, functionally informed method integrating 18 protein and genomic context priors to predict pathogenicity and functional fitness, outperforming on ClinVar and DMS benchmarks. Applied to unseen gene perturbation prediction, TusoAI develops a CPU-based machine learning framework integrating 9 carefully tuned gene embeddings with an ensemble of models each capturing perturbation-specific effects to achieve up to 32.17% higher performance across 27 distinct evaluation metrics. In summary, TusoAI represents a powerful and accessible foundation towards automating computational method development and accelerating biological discovery.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.30.768344",
-   "title": "SCapyNetworks: a web server for single-cell transcriptomics data analysis pipeline for inferring gene regulatory networks",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.768344v1",
-   "authors": [
-    "Basu, S.",
-    "Das, T.",
-    "Tiwari, S.",
-    "Mishra, R. K.",
-    "Pandey, R.",
-    "Pandey, V."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.30.768344 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Single-cell RNA-seq (scRNA-seq): a method that measures gene activity (expression) separately in each cell, revealing differences between cell types.\n- Gene expression: how strongly a gene is switched on, often read as a level of its messenger RNA.\n- Differential gene expression analysis: finding genes whose activity differs between groups of cells, such as healthy versus diseased or one cell type versus another.\n- Gene regulatory network (GRN): a map of which genes influence the activity of other genes, typically drawn as nodes and arrows.\n- Network inference: estimating such a map statistically from expression data, not directly observing it.\n- Preprocessing: cleaning and normalizing raw measurements before analysis, to remove noise and technical artifacts.\n- Web server: a tool run through a browser, so users need not install or code software.",
-    "difficulty": "intermediate",
-    "one_liner": "SCapyNetworks is a web-based and standalone pipeline that chains single-cell RNA-seq preprocessing, differential gene expression analysis, and gene regulatory network inference into one accessible tool.",
-    "plain": "Single-cell experiments measure which genes are active in thousands of individual cells, but turning that raw data into a map of how genes control one another usually requires strong programming skills and several separate tools. This paper describes SCapyNetworks, a web platform and downloadable program meant to handle the whole sequence of steps in one place, from cleaning the data to estimating the gene regulatory network. The text presents the tool's features, how it is built, and one representative example of its use.",
-    "why": "Making network inference from single-cell data accessible to researchers without deep computing expertise could widen who can run these analyses. The text does not report benchmark comparisons with existing tools, so its accuracy and advantages over alternatives cannot be judged from this description alone."
-   },
-   "abstract": "Analysis of single-cell transcriptomics data (scRNA-seq) provides insight into cellular het-erogeneity and cell type-specific variation in gene expression patterns. However, inference of the un-derlying gene regulatory network is often less investigated. Also, existing tools for single-cell data analysis often require significant computational expertise and cover only limited parts of the analytical pipeline. Here we present SCapyNetworks, a web-based platform and standalone tool that integrates single-cell RNA-seq (scRNA-seq) data analysis steps, from preprocessing and differential gene ex-pression analysis to gene regulatory network (GRN) inference. Designed to be intuitive and easily accessible, our tool simplifies the analysis of diverse single-cell datasets. The key features of our tool, its implementation, and a demonstration of its utility through a representative use case are presented here.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.24.768982",
-   "title": "RNA profile selection and reuse in pseudo-multiome construction influence downstream gene regulatory network inference",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768982v1",
-   "authors": [
-    "Zheng, C.",
-    "Zhai, T.",
-    "Wang, Z.",
-    "Shen, L."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.24.768982 v1",
-   "primary_category": "bioinformatics",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Single-cell RNA sequencing (scRNA-seq) measures which genes are active in each cell.\n- scATAC-seq measures which DNA regions are open, a proxy for regulatory switches such as enhancers.\n- Because the two are often measured in different cells, computational \"pseudo-multiome\" pairing assigns RNA profiles to ATAC cells.\n- A gene regulatory network (GRN) is a map of which regulators influence which target genes; SCENIC+ is a tool that infers such maps.\n- An eRegulon is a regulator plus its linked enhancers and target genes in SCENIC+.\n- Reuse means the same RNA profile is assigned to multiple ATAC cells, which can distort results.\n- Acute myeloid leukemia (AML) is a blood cancer; relapse means it returns after treatment.",
-    "difficulty": "research-level",
-    "one_liner": "This paper examines how the choice of which RNA profile is paired with which chromatin accessibility profile, and how often RNA profiles are reused, changes gene regulatory networks inferred by SCENIC+ from pediatric AML single-cell data.",
-    "plain": "Researchers often measure gene activity (RNA) and chromatin openness (ATAC) in different cells and then computationally stitch them together to guess which genes are controlled by which switches. This paper shows that the way the stitching is done, including reusing the same RNA profile for several cells, can change the resulting networks substantially. It also reports that a pairing method that matches cells more accurately did not produce networks that agreed better with the reference.",
-    "why": "The work points to a practical risk: a method that looks good on a simple accuracy check may still yield different biological conclusions. The authors apply their pipeline to a longitudinal leukemia cohort and report 55 candidate relapse-associated regulons, though these are computational candidates and the text does not show them have been validated experimentally."
-   },
-   "abstract": "Computational integration of separately measured single-cell RNA sequencing (scRNA-seq) and chromatin accessibility (scATAC-seq) enables enhancer-linked gene regulatory network (GRN) inference, but the effects of RNA-ATAC partner selection and repeated RNA profile assignments on downstream networks remain incompletely characterized. In this study, we applied two previously published pairing constructions to a longitudinal pediatric acute myeloid leukemia cohort as inputs to SCENIC+ and found that they produced substantially divergent inferred networks: shared eRegulons exhibited median cell-type activity correlations of 0.72 to 0.81, whereas median target-gene Jaccard indices ranged from 0.07 to 0.10 across diagnosis and relapse samples. To separately quantify the effects of RNA partner selection and RNA reuse on the downstream network, we benchmarked pairing constructions against native-pairing SCENIC+ networks in peripheral blood and bone marrow datasets, with reuse multiplicities matched in the bone marrow comparison. In the bone marrow benchmark, inference-based pairing recovered more native RNA-ATAC partners than random pairing (982 versus 209 of 69,249 cells at reuse 2.008) but showed lower agreement across all seven network metrics. Across increasing reuse levels, the relative advantage of inference-based pairing reversed, accompanied by lower retention of within-cell-type AUCell variance than reuse-matched random pairing (94.9% versus 99.9% at reuse 2.008). A low-reuse random pairing approach was subsequently applied to the longitudinal leukemia cohort, substantially altering the inferred networks and yielding 55 candidate relapse-associated eRegulons, whose expression-score changes showed directional agreement in 59 paired adult AML patients. Our study demonstrates that cell-matching accuracy and cell-type activity correlation do not necessarily predict downstream GRN agreement, highlighting the importance of evaluating RNA reuse and input-construction sensitivity in multimodal regulatory inference.",
    "source": "biorxiv"
   }
  ]

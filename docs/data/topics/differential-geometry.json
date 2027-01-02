@@ -1,7 +1,50 @@
 {
  "slug": "differential-geometry",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50711",
+   "title": "A smooth Jordan curve spanning infinitely many embedded minimal surfaces",
+   "url": "https://arxiv.org/abs/2612.50711",
+   "authors": [
+    "J\\\"urgen Jost"
+   ],
+   "label": "arXiv:2612.50711v1",
+   "primary_category": "math.DG",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "It is an old problem in the theory of minimal surfaces in $\\R^3$ whether Jordan curves can bound infinitely many minimal surfaces.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "It is an old problem in the theory of minimal surfaces in $\\R^3$ whether Jordan curves can bound infinitely many minimal surfaces. Examples have been constructed of single Jordan curves that are smooth except at one point, and of configurations of several smooth Jordan curves that bound infinitely many embedded minimal surfaces. The first class of examples of such single Jordan curves depended on the bridge principle, while the examples for several Jordan curves used symmetries of the boundary configuration not shared by minimal surfaces with that boundary. Also, a recent example of Luo and Wan constructs a smooth Jordan curve bounding infinitely many minimal disks that have a branch point at the boundary. \\\\ We construct a smooth Jordan curve in Euclidean three-space bounding infinitely many compact \\emph{embedded} minimal surfaces of unbounded genus. We start with an example with several smooth Jordan curves and connect them by bridges to obtain a single smooth Jordan curve. Since this necessarily destroys the symmetries on which the original examples depended, the construction then requires very delicate glueing arguments that use some sophisticated techniques developed by White and Kapouleas.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50784",
+   "title": "Left-invariant metrics of negative Ricci curvature on complex semisimple Lie groups",
+   "url": "https://arxiv.org/abs/2612.50784",
+   "authors": [
+    "Shaoqiang Deng",
+    "Zhigang Li"
+   ],
+   "label": "arXiv:2612.50784v1",
+   "primary_category": "math.DG",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We prove that a connected complex semisimple Lie group of positive dimension admits a left-invariant Riemannian metric of negative Ricci curvature if and only if its total complex rank is at least two.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove that a connected complex semisimple Lie group of positive dimension admits a left-invariant Riemannian metric of negative Ricci curvature if and only if its total complex rank is at least two. For $\\mathrm{SL}(2,\\mathbb C)$ and $\\mathrm{PSL}(2,\\mathbb C)$, every left-invariant Riemannian metric has a strictly positive Ricci direction. The construction uses the root system of a compact real form and does not require the classification of simple Lie algebras. We also determine which orthogonality patterns among the simple ideals are realizable. In particular, for a product of at least two complex rank-one groups, shortening a single direction of a suitable product metric yields negative definite Ricci curvature. Alternatively, one can lengthen at most two directions, regardless of the number of factors. For quasi-split real semisimple Lie groups, the same construction gives a complete criterion. Among nonzero quasi-split real semisimple Lie algebras, strict negativity fails only for $\\mathfrak{sl}_2(\\mathbb R)$ and $\\mathfrak{sl}_2(\\mathbb C)$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50944",
    "title": "Complete embedded minimal surfaces in solid tori",
@@ -15,12 +58,12 @@
    "primary_category": "math.DG",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We construct a complete orientable minimal surface without boundary properly embedded in the interior of a solid torus in $\\mathbb R^3$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We construct a complete orientable minimal surface without boundary properly embedded in the interior of a solid torus in $\\mathbb R^3$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We construct a complete orientable minimal surface without boundary properly embedded in the interior of a solid torus in $\\mathbb R^3$. The surface has infinite genus and a single end whose limit set is the entire boundary torus. This settles the classical Calabi-Yau existence problem for embedded minimal surfaces, confirming the conjecture of Mart\\'in, Meeks, Nadirashvili, P\\'erez and Ros.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.DG",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We show that every closed Riemannian manifold of dimension $n\\ge4$ admits at least two closed branched minimal immersions with distinct images.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We show that every closed Riemannian manifold of dimension $n\\ge4$ admits at least two closed branched minimal immersions with distinct images.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We show that every closed Riemannian manifold of dimension $n\\ge4$ admits at least two closed branched minimal immersions with distinct images. Furthermore, in every prescribed conformal class, a comeagre set of smooth metrics admits infinitely many geometrically distinct closed minimal surfaces with dense union. These surfaces are embedded in dimensions five and above. In dimension four each is embedded except at finitely many transverse double points.",
    "source": "arxiv"
@@ -886,50 +929,6 @@
     "why": "It extends a known result of Bakry and Ledoux from fixed spaces to spaces that evolve under a flow, which is a natural step for geometric analysis. The text does not say how far the results reach beyond this setting, so its wider significance is uncertain from the abstract alone."
    },
    "abstract": "In this paper, we prove the equivalence between the \\(K\\)-super Perelman Ricci flow property and the Bakry--Ledoux functional form of the extended L\\'evy--Gromov isoperimetric inequality on time-dependent Riemannian manifolds. This extends the famous result of Bakry and Ledoux on the L\\'evy--Gromov isoperimetric inequality from static Riemannian manifolds with $\\Gamma_{2}\\geq K\\Gamma$ to time-dependent manifolds with the dynamic \\(K\\)-super Perelman Ricci flow property. As an application, we obtain Gaussian isoperimetry and concentration in the initial metric under a fixed probability measure and an explicit convergence-to-equilibrium assumption. We also discuss stationary one-dimensional models and the limits of frozen-time comparison. The proofs are based on the dynamic Bakry--\\'Emery--Ledoux semigroup approach, the time-dependent Kato inequality, and the dynamic Bochner formula for the time-dependent Witten Laplacian.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02291",
-   "title": "Ricci flow from Reshetnyak surfaces",
-   "url": "https://arxiv.org/abs/2612.02291",
-   "authors": [
-    "Marco Flaim",
-    "Andoni Royo Abrego"
-   ],
-   "label": "arXiv:2612.02291v1",
-   "primary_category": "math.DG",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Riemannian surface: a smooth curved two-dimensional space, with curvature measuring how it bends.\n- Ricci flow: an evolution equation that deforms a surface's metric over time, tending to even out its curvature (introduced by Hamilton; used by Perelman in 3D).\n- Alexandrov surface: a surface whose curvature is bounded below or above in a synthetic sense, without needing smoothness.\n- Bounded integral curvature: the total curvature in any region is controlled, even if curvature is not bounded pointwise. Reshetnyak surfaces are the limits of such surfaces.\n- Radon measure: a generalized way of assigning \"amount of curvature\" to regions, allowing point concentrations.\n- A priori estimate: a bound on the solution derived before knowing it exists, used to show existence via limits.\n- Scalar curvature: a single number at each point summarizing curvature; its L^1 norm is the total absolute size over the surface.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves existence and uniqueness of Ricci flow starting from compact Reshetnyak surfaces (surfaces with bounded integral curvature), extending earlier results for Alexandrov surfaces by combining the Topping–Yin construction with Chen–Li convergence results and an a priori estimate from monotonicity of the L^1 norm of scalar curvature.",
-    "plain": "This paper studies how a curved surface can smoothly evolve over time under Ricci flow, a process that tends to smooth out curvature, when the starting surface is rough rather than smooth. These rough starting surfaces are Reshetnyak surfaces, where curvature is only controlled in an averaged sense and may be concentrated at points. The authors show that such a flow exists and is unique, extending earlier work done for the related Alexandrov surfaces.",
-    "why": "It extends the reach of Ricci flow to less regular surfaces, which matters for understanding how geometric flows behave when the input is not smooth. The text does not say more about wider applications, so the broader connections are unclear from the abstract alone."
-   },
-   "abstract": "Reshetnyak surfaces, or Alexandrov surfaces with bounded integral curvature, are a natural generalization of Alexandrov surfaces with curvature bounded below or above, and they arise as limits of Riemannian surfaces with uniformly bounded integral curvature. In this paper, we address the existence and uniqueness of Ricci flow starting from compact Reshetnyak surfaces, thereby extending previous results on Alexandrov surfaces. We combine the construction of Topping--Yin for Ricci flows from general Radon measures with recent convergence results for Reshetnyak surfaces by Chen--Li, and use the monotonicity of the $L^1$ norm of the scalar curvature along Ricci flow to obtain the main a priori estimate.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00891",
-   "title": "Morse Index and Multiplicity One in One-Parameter Anisotropic Min--Max Theory",
-   "url": "https://arxiv.org/abs/2612.00891",
-   "authors": [
-    "Xiaoxiang Jiao",
-    "Wenduo Zou"
-   ],
-   "label": "arXiv:2612.00891v1",
-   "primary_category": "math.DG",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Closed Riemannian three-manifold: a compact curved three-dimensional space with no boundary.\n- Minimal surface: a surface that is locally area-minimizing under small deformations, like a soap film with zero mean curvature.\n- Anisotropic integrand (elliptic integrand): a rule for measuring area that depends on the direction of the surface's tangent plane, so some orientations cost more than others.\n- Min-max theory: a method for finding minimal surfaces by sweeping a family of surfaces across the space and tracking the largest area reached along the best sweep.\n- Morse index: the number of independent directions in which a surface can be perturbed to decrease area; index one means it is unstable in just one direction.\n- Multiplicity one: the surface covers its image exactly once, not as several sheets stacked on each other.\n- Residual set: a set that is generic in the Baire-category sense, meaning it holds for most but not necessarily all integrands.",
-    "difficulty": "research-level",
-    "one_liner": "In a closed three-dimensional Riemannian manifold, the paper proves existence of an even elliptic integrand-minimal embedded surface of Morse index at most one, and for a residual set of integrands that the first anisotropic width is realized by a two-sided surface with multiplicity one and Morse index exactly one, via anisotropic min-max theory.",
-    "plain": "This paper is about finding special surfaces, the kind that look like soap films, inside a closed three-dimensional curved space. The surfaces are minimal with respect to a generalized notion of area, called an anisotropic integrand, where different directions can be weighted differently. The authors show that such a surface exists with very little instability, and that for a generic choice of weighting it is a simple, one-layer surface that is stable in only one direction.",
-    "why": "Min-max constructions of minimal surfaces are a central tool in geometry, and sharp control of Morse index (the number of independent ways a surface can be shrunk to lower its area) is a key step in understanding them. The text suggests the work extends this theory to anisotropic settings, but its wider consequences are not described in the text, so I cannot say more with confidence."
-   },
-   "abstract": "Let $(M^3,g)$ be a closed Riemannian three-manifold. We prove that every smooth even elliptic integrand $\\Phi$ admits a nonempty smooth closed embedded $\\Phi$-minimal surface of Morse index at most one. For a residual set of smooth elliptic integrands, we also show that the first anisotropic width is realized by a smooth closed embedded two-sided boundary with multiplicity one and Morse index exactly one. Our proof is based on the min--max theory for prescribed anisotropic mean curvature. We establish compactness theorems for surfaces of bounded Morse index and develop interpolation and deformation results that preserve uniform mass-ratio bounds. We also prove a bumpy integrand theorem and use prescribed anisotropic mean curvature surfaces to obtain multiplicity one. Finally, we establish the exact Morse index by ruling out stability of the surface realizing the first width.",
    "source": "arxiv"
   }
  ]

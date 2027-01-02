@@ -1,7 +1,31 @@
 {
  "slug": "public-health",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "medrxiv:10.64898/2026.12.29.26371671",
+   "title": "Replant or revise? A decision tree cost-utility analysis of traumatic digital amputation for Colombia",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371671v1",
+   "authors": [
+    "Delgado, N. A.",
+    "Herrera Rincon, J. I.",
+    "Daza Ramirez, M.",
+    "Hernandez Morales, M. P."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.29.26371671 v1",
+   "primary_category": "health economics",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Background Economic evidence on digital replantation comes from high-income countries.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background Economic evidence on digital replantation comes from high-income countries. We estimated its cost-utility compared with revision amputation in Colombia. Methods A lifetime decision tree with 5% discounting and age-adjusted utilities compared both strategies from the perspectives of the health system, the occupational risk insurer and society. Costs came from 2026 Colombian tariffs, and utilities from a multicentre cohort in the USA and Asia. Four patterns of digital amputation were analysed at a threshold of 26.1 million Colombian pesos per quality-adjusted life year (QALY), and transfer from hospitals without microsurgery was modelled. Results The cost per QALY gained was 11.5 million pesos for multiple fingers with the thumb spared, 13.6 million with the thumb included, 39.5 million for an isolated thumb and 55.2 million for a single long finger, with probabilities of being cost-effective of 84%, 61%, 40% and 27%. For multiple fingers, the result withstood replant survival of 39% and 46%, but required the utility gain to last 20 to 25 years. Utilities accounted for more than 90% of the value of information. Complete loss of the thumb was equivalent to a 17.5% loss of work capacity, more than losing two and a half fingers. Transfer was cost-effective within the city and by road, but not by air from the most remote regions. Conclusions In Colombia, replantation of multiple fingers is cost-effective if its functional benefit is durable, and it justifies transfer by road. Replantation of a single long finger is not. Thumb preservation should be a clinical priority: its replantation should be attempted whenever technically feasible, although it was not cost-effective with generic utilities that underestimate its value.",
+   "source": "medrxiv"
+  },
   {
    "uid": "medrxiv:10.64898/2026.12.29.26371696",
    "title": "Risks and mitigation strategies in Ethiopia's community-based health insurance program: A national mixed methods assessment",
@@ -39,12 +63,12 @@
    "primary_category": "public and global health",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Objectives: Community-based health insurance (CBHI) is central to Ethiopia's universal health coverage strategy for, yet no national assessment of risks to its sustainability exists.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Objectives: Community-based health insurance (CBHI) is central to Ethiopia's universal health coverage strategy for, yet no national assessment of risks to its sustainability exists.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Objectives: Community-based health insurance (CBHI) is central to Ethiopia's universal health coverage strategy for, yet no national assessment of risks to its sustainability exists. This study identified the strategic, financial, operational, and purchasing-related risks facing Ethiopia's CBHI program and assessed their likelihood, impact, and mitigation priority. Methods: A national cross-sectional mixed-methods study was conducted between October and December 2024 across 10 regions and one city administration. Woreda-level CBHI schemes and paired health facilities were sampled, stratified by region, alongside key informant interviews and focus group discussions with members and non-members. Quantitative data were scored using a 5 by 5 likelihood-impact risk matrix; qualitative data were analyzed thematically. Results: No scheme was rated overall low risk. About 42% of schemes had extreme strategic risk, reflecting the absence of standardized legally grounded risk-management frameworks. Financial risk was most acute: collection efficiency averaged 77% (48% in Somali region), about half of districts had high or extreme risk, and fragmented woreda-level pooling left over one-fifth of districts vulnerable to insolvency despite an aggregate surplus. Operational risk stemmed from understaffing, limited specialization, high turnover, and manual data systems. Conclusion: Strengthening CBHI program in Ethiopia requires institutionalizing legally grounded risk management and audit frameworks, investing in workforce capacity and interoperable digital systems, and reforming provider payment, with priority given to structurally disadvantaged regions. These coordinated programs are essential for CBHI to serve as a durable pathway to universal health coverage in Ethiopia.",
    "source": "medrxiv"
@@ -68,12 +92,12 @@
    "primary_category": "health economics",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Background: Chronic kidney disease affects 20 - 30 million Nigerians, with end-stage kidney disease (ESKD) leading to >80 - 90% mortality when untreated.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Chronic kidney disease affects 20 - 30 million Nigerians, with end-stage kidney disease (ESKD) leading to >80 - 90% mortality when untreated.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Chronic kidney disease affects 20 - 30 million Nigerians, with end-stage kidney disease (ESKD) leading to >80 - 90% mortality when untreated. Kidney replacement therapy (KRT) access remains severely limited, dominated by haemodialysis (HD) in urban centres, while peritoneal dialysis (PD) and kidney transplantation (KT) are marginal. The National Health Insurance Authority (NHIA) reimburses only limited HD sessions, resulting in high treatment abandonment and catastrophic expenditure. Objectives: This study evaluates the cost-utility and 5-year budget impact of HD, PD, and KT expansions to inform sustainable NHIA reimbursement policies in Nigeria. Methods: A Markov state-transition model (5 states: untreated ESKD, HD, PD, KT, death; 10-year horizon; 6-month cycles; 3% discounting; NHIA payer perspective) compared five scenarios: status quo and annual 2% coverage increases in HD, PD, KT, or all modalities combined. Outcomes included costs (2024 USD), quality-adjusted life years (QALYs), incremental cost-effectiveness ratios (ICERs; threshold $4,140/QALY), and probabilistic/budget impact analyses (2026-2030; 8% base ESKD growth). Results: All expansions improved QALYs versus status quo (2.34 QALYs). KT-focused expansion yielded 3.98 QALYs (ICER $13,274/QALY) and mixed expansion 4.69 QALYs (ICER $33,710/QALY from KT). HD- and PD-only strategies were extendedly dominated. None met the conservative WHO threshold, but KT showed highest cost-effectiveness probability at intermediate willingness-to-pay levels. Five-year NHIA budget impact: status quo $46.5 million; KT +$19.5 million; mixed +$34.7 million. KT remained most fiscally resilient across growth sensitivities. Conclusions: KT prioritisation offers the best value-for-money and fiscal stability for NHIA reimbursement, with complementary PD for rural access. Phased implementation, procurement reforms, deceased donation legislation, and monitoring are essential to reduce ESKD mortality, promote equity, and advance universal health coverage in Nigeria.",
    "source": "medrxiv"
@@ -1673,59 +1697,6 @@
     "why": "Cost-effectiveness models help decide which expensive cancer drugs public health systems pay for, so a reusable and openly described model could make such reviews more consistent. The text does not show how widely it will be adopted, and the validation is limited to one cohort and one external report."
    },
    "abstract": "ObjectiveLung Cancer is the leading cause of cancer-related death internationally, with Non-Small Cell Lung Cancer (NSCLC) representing more than 85% of diagnoses. Despite the large number of economic evaluations in NSCLC, most utilize decision-problem-specific models. To address this, we developed and validated a microsimulation model for NSCLC and demonstrated it by performing a case study assessing the FLAURA2 and MARIPOSA trials. MethodsUtilizing survival data from a cohort derived from the Glans-Look Lung Cancer Research (GLR) database, publicly available list prices, and relevant literature, a microsimulation with a 25-year time horizon was developed in R that estimates average costs, quality-adjusted life years (QALYs), and life-years (LYs). The model was validated internally and externally through calculated mean absolute percent error (MAPE), mean absolute error (MAE), and R2. Case study results were compared to Canadas Drug Agencys (CDA-AMC) pharmacoeconomic report. ResultsNSCLC was estimated to cost $205,470 (95% CI: $200,950-$209,990) with average QALYs per case of 3.39 (95% CI: 3.31-3.46). Internal validation had an R2 of 0.9721 against the GLR cohort and an R2 of 0.8795 externally, with an MAPE of 13.9%. Incremental costs for osimertinib plus platinum pemetrexed, and amivantamab plus lazertinib against osimertinib were $110,525 (95% CI: $106,969-$114,082) and $186,855 (95% CI: $181,060-192,651), and incremental QALYs were 0.413 (95% CI: 0.389-0.436) and 0.483 (95% CI: 0.461-0.504), slightly lower than the CDA-AMCs deterministic/probabilistic findings. Incremental cost-effectiveness ratios were $267,908 and $387,223. ConclusionsThe model represents a transparent, internally and externally validated foundation for the assessment of preventative and oncology health technology interventions in lung cancer.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.27.26369149",
-   "title": "Factors influencing outbreak and routine vaccination in Nigeria: a qualitative comparative study of adult COVID-19 and childhood measles and malaria programs",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369149v1",
-   "authors": [
-    "Ojumu, A.",
-    "Seale, A. C.",
-    "Fayehun, O.",
-    "Gill, P."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.27.26369149 v1",
-   "primary_category": "public and global health",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Vaccine hesitancy: reluctance or delay in accepting a vaccine, even when it is available.\n- Routine vs. outbreak-response vaccination: ongoing childhood immunization schedules versus campaigns launched to respond to a sudden threat such as COVID-19.\n- Measles and malaria vaccines: measles is a long-established childhood vaccine; the malaria vaccine is newer and the paper discusses it as a prospective program.\n- Focus group discussion and in-depth interview: qualitative methods that collect people's own accounts rather than counting responses.\n- Thematic analysis: grouping interview material into recurring themes.\n- Socio-ecological model: a framework that organizes influences from individual to community, health system and policy levels.\n- LMIC: low- and middle-income country.",
-    "difficulty": "intermediate",
-    "one_liner": "A qualitative study of 132 participants across three Nigerian states, using focus groups and interviews analyzed through thematic coding and mapped to the socio-ecological model, examines factors shaping adult COVID-19 vaccination and childhood measles and malaria vaccination.",
-    "plain": "This paper looks at why vaccination programs in Nigeria went well or poorly: a COVID-19 vaccine drive for adults, and routine childhood shots for measles and malaria. The researchers held focus group discussions and interviews with 132 people in three states and grouped what they said by level, from individual beliefs to health systems and government policy. They found that some barriers applied to all the programs, while others were specific to one vaccine.",
-    "why": "Understanding what helps or hinders each program can guide how future vaccine rollouts are planned in lower-income countries. The paper's own conclusion is that approaches working for one program should not be assumed to transfer to another without changes. The text does not report how well its findings would apply beyond these three states."
-   },
-   "abstract": "Evidence on factors influencing implementation and uptake of specific, less-established adult and childhood vaccination programs in LMICs, including Nigeria, is limited. We explored factors influencing implementation and uptake of COVID-19 vaccination for adults, and measles and malaria vaccination for children in Nigeria. We conducted eight focus group discussions and 53 interviews with 132 purposively selected participants across three Nigerian states. Data were analyzed using inductive thematic analysis and subsequently mapped to the socio-ecological model. Factors operated across individual, interpersonal, community, health-system, and policy levels. Some were crosscutting; others were program-specific. Health systems readiness for vaccine delivery and program adaptations influenced the implementation of adult and childhood vaccination. Adaptive service delivery and high-level political commitment shaped the COVID-19 vaccination effort. Vaccine-specific hesitancy emerged among individuals who vaccinated their children against measles but declined COVID-19 vaccination. Additional vaccination touchpoints posed challenges for childhood programs. For prospective malaria vaccination, participants anticipated caregiver interest alongside concerns about completing the dosing schedule. Findings underscore the need to tailor communication and delivery strategies to vaccination programs and contexts. Shared implementation challenges suggest opportunities to strengthen delivery capabilities across routine and outbreak-response vaccination, without assuming that approaches effective for one program will be transferable without modification.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.26.26368978",
-   "title": "Utilization profile and diagnostic completeness in a hospital emergency service in Medio Paraiba Fluminense, Brazil: an observational study from 2023 to 2025",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26368978v1",
-   "authors": [
-    "Soares, A. R. d. S.",
-    "Cardoso, T. S. S.",
-    "Lessa, Y. A.",
-    "de Souza, L. G. F.",
-    "Ferreira, R. R.",
-    "da Silva, J. V. C.",
-    "dos Santos, A. M. C.",
-    "Carlos, A. S.",
-    "FERREIRA, A. C."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.26.26368978 v1",
-   "primary_category": "public and global health",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Emergency services: hospital departments that treat urgent and non-urgent cases; \"low-complexity\" means cases that do not need emergency-level treatment.\n- Primary Health Care (Basic Health Units): community clinics that are meant to be the first point of contact and to handle routine problems.\n- Manchester protocol: a standard triage system that sorts patients by urgency using colour-coded categories.\n- Medical record incompleteness: patient charts missing required information, which weakens later health tracking.\n- Georeferencing: placing addresses or facilities on a map to study where they are located relative to each other.\n- Observational, descriptive and analytical study: records existing data and looks for patterns and links, without assigning treatments.\n- Tertiary reference hospital: a large specialist hospital that receives referrals from other facilities.",
-    "difficulty": "introductory",
-    "one_liner": "A single-centre observational study of 175,004 emergency visits (2023–2025) at a tertiary hospital in Barra Mansa, Brazil, linking low-complexity demand, Manchester-protocol triage, geographic mapping of nearby Basic Health Units, and a 24.33% medical-record incompleteness rate.",
-    "plain": "This paper looks at a hospital emergency room in a Brazilian city where most patients come in with non-urgent problems that could likely be handled by local primary clinics. The authors counted visits, mapped nearby clinics, and checked how complete the patient records were. They report that about two-thirds of visits were low-complexity cases and nearly a quarter of records were incomplete, with the gaps concentrated in the least severe visits.",
-    "why": "Crowded emergency rooms and gaps in patient records both affect care quality and the health data that local officials use to plan services. The paper is a single hospital's experience, so it shows an association and a local pattern rather than a proven cause, though the authors argue that the overload directly drives the record gaps."
-   },
-   "abstract": "High demand for low-complexity care in emergency services reflects structural and operational failures in Primary Health Care, incomplete medical records. This article measures the impact of care overload on the rate of medical record incompleteness in a tertiary reference hospital complex. This is a single-center, observational, descriptive, and analytical study of emergency visits conducted between 2023 and 2025 at Santa Casa de Misericordia in Barra Mansa, RJ, utilizing the Manchester protocol, geoprocessing, and descriptive/analytical statistics. Out of 175,004 total admissions, low-complexity cases accounted for 67.85% of the demand, and georeferencing demonstrated a strong concentration of Basic Health Units in the immediate surroundings of the hospital, exacerbated by a lack of extended-hours care coverage, alongside an alarming medical record incompleteness rate of 24.33%, which was concentrated in lower-severity visits. The study demonstrates that saturation by low- complexity demands and the high rate of incomplete records reflect a direct consequence of the inversion of care flow. This overload degrades the quality of health information, creating critical gaps for epidemiological surveillance and public management.",
    "source": "medrxiv"
   }
  ]

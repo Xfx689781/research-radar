@@ -1,7 +1,52 @@
 {
  "slug": "probability",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50578",
+   "title": "A coupled Brenier--Strassen Theorem for martingale transport with price impact",
+   "url": "https://arxiv.org/abs/2612.50578",
+   "authors": [
+    "Erhan Bayraktar",
+    "Shuoqing Deng",
+    "Daxin Huang",
+    "Dominykas Norgilas"
+   ],
+   "label": "arXiv:2612.50578v1",
+   "primary_category": "math.PR",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We construct optimal couplings and superhedging strategies for the one-period price-impact martingale optimal transport (PIMOT) problem introduced in Baytaktar et al.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We construct optimal couplings and superhedging strategies for the one-period price-impact martingale optimal transport (PIMOT) problem introduced in Baytaktar et al. (2026). In this problem, the martingale constraint is replaced by a penalty on the deviation from martingality. For sufficiently small impact, we establish a Brenier--Strassen type theorem in the spirit of Gozlan and Juillet (2018), whereby every optimal coupling decomposes into a monotone transport to an intermediate law followed by a martingale coupling. Unlike in Gozlan and Juillet, the two optimization problems are coupled: the transport step determines the payoff of the martingale step, whose value in turn affects the choice of the intermediate law. Under additional regularity and dispersion assumptions and the martingale Spence--Mirrlees condition, we characterize the optimal coupling and an optimal superhedge by a coupled system of ordinary differential equations, extending the construction of Henry-Labordere and Touzi (2016). Our main tool is an exchange inequality, which can be interpreted as a monotonicity principle for an adjusted payoff.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49174",
+   "title": "Integrated minimum mean-square error and entropic optimal transport",
+   "url": "https://arxiv.org/abs/2612.49174",
+   "authors": [
+    "Mayya Zhilova"
+   ],
+   "label": "arXiv:2612.49174v1",
+   "primary_category": "math.ST",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "For a square-integrable random vector $X$, let $M(X)$ denote the minimum mean-square error (MMSE) in estimating $X$ from $uX+Z$, integrated over $u>0$, where $Z$ is independent standard Gaussian noise.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "For a square-integrable random vector $X$, let $M(X)$ denote the minimum mean-square error (MMSE) in estimating $X$ from $uX+Z$, integrated over $u>0$, where $Z$ is independent standard Gaussian noise. Let $G(X)$ be the maximal Gaussian correlation of $X$, defined as the supremum of the expected inner product over all couplings of $X$ with a standard Gaussian vector. We prove \\[ G(X)\\le M(X)\\le\\frac{\\pi}{2}G(X). \\] Both constants are optimal in every dimension. The upper bound resolves a conjecture of Khribch and Ch\\'erief-Abdellatif \\cite{kca}, while the lower bound extends their one-dimensional result to arbitrary dimensions. Equality holds on the left exactly for constant $X$ and on the right exactly for Gaussian $X$, including singular laws. We prove these inequalities by establishing sharp two-sided bounds for entropic optimal transport with a Gaussian marginal in terms of a weighted integral of mutual information in the Gaussian channel and letting the regularization parameter tend to zero. We derive an exact deficit formula for the lower entropic bound and characterize weak limits under vanishing deficits without uniform second-moment assumptions. For the maximal Gaussian correlation under a mutual information constraint, we obtain bounds with optimal dimension-free constants and characterize equality in two refined inequalities. Applications include a comparison of integrated estimation risks, a sharp dimension-free inequality for Gaussian width, and improved comparison constants for sub-Gaussian vectors and processes.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50948",
    "title": "Nonparametric estimation of interaction potentials in fractional particle systems and the impact of the initial distribution",
@@ -15,12 +60,12 @@
    "primary_category": "math.ST",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We study nonparametric estimation of the drift function in interacting particle systems driven by independent fractional Brownian motions with Hurst parameter $H\\in[1/2,1)$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study nonparametric estimation of the drift function in interacting particle systems driven by independent fractional Brownian motions with Hurst parameter $H\\in[1/2,1)$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study nonparametric estimation of the drift function in interacting particle systems driven by independent fractional Brownian motions with Hurst parameter $H\\in[1/2,1)$. We observe continuously the trajectories of $N$ interacting particles over a finite time interval and construct a projection estimator for a general measure-dependent drift. Our first result provides an oracle-type risk bound and relies on a new concentration inequality for the empirical Gram matrix, established through Malliavin calculus. We then specialize to convolution-type interactions, $b(x,\\mu)=(\\varphi\\star\\mu)(x)$, and investigate the estimation of the interaction potential $\\varphi$ in $L^2(\\mathbb T)$. The main difficulty is that convolution can make the inverse problem severely ill-conditioned: the relevant Gram matrix is governed by the Fourier coefficients of the evolving mean-field distribution. We show how to control this degeneracy by exploiting the Fourier decay of the initial distribution and choosing an observation horizon that shrinks with the projection dimension. This yields polynomial convergence rates for suitable initial distributions, whereas Gaussian initial distributions lead to logarithmic rates. Finally, since the theoretical estimator involves an unobservable Skorohod integral, we construct a computable approximation by exploiting the short-time behaviour of the Malliavin derivative. We prove that this second estimator inherits the $L^2$-consistency of the theoretical one.",
    "source": "arxiv"
@@ -37,12 +82,12 @@
    "primary_category": "math.PR",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "This work studies the simultaneous Smoluchowski-Kramers approximation in conjunction with Khasminskii's averaging principle for Langevin dynamics in nonequilibrium random environments characterized by fast-varying first-order stochastic differential equations, which yields a fully coupled fast-slow…",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This work studies the simultaneous Smoluchowski-Kramers approximation in conjunction with Khasminskii's averaging principle for Langevin dynamics in nonequilibrium random environments characterized by fast-varying first-order stochastic differential equations, which yields a fully coupled fast-slow…",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This work studies the simultaneous Smoluchowski-Kramers approximation in conjunction with Khasminskii's averaging principle for Langevin dynamics in nonequilibrium random environments characterized by fast-varying first-order stochastic differential equations, which yields a fully coupled fast-slow stochastic system. Utilizing the Poisson equation associated with an Ornstein-Uhlenbeck process, it is proven that the slow component converges weakly by analyzing the associated martingale problem.",
    "source": "arxiv"
@@ -890,48 +935,6 @@
     "why": "The text shows that for uniform attachment the size of these groups stays controlled in a strong sense, while for preferential attachment the expected size changes behaviour sharply at a threshold. This matters for understanding how much causal structure can be recovered from data in random network models, though the text alone does not say how the results would be used in practice."
    },
    "abstract": "In causal inference, directed acyclic graphs are generally only identified up to Markov equivalence. We study Markov equivalence class sizes for a family of random graphs generated by an affine preferential attachment mechanism. We show that all exponential moments of the Markov equivalence class size remain bounded for a uniform attachment mechanism. For preferential attachment, we establish a phase transition in the asymptotic order of the expected Markov equivalence class size.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02435",
-   "title": "Absorbing Empirical Strata for Interacting Particle Systems",
-   "url": "https://arxiv.org/abs/2612.02435",
-   "authors": [
-    "Jean-Gabriel Attali"
-   ],
-   "label": "arXiv:2612.02435v1",
-   "primary_category": "math.PR",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Interacting particle system: many randomly updating sites on a lattice, each with a finite set of possible states, where each update depends on neighbours.\n- Empirical profile: the spatial picture of how often each state appears in regions of the lattice, as the system evolves.\n- Measure semigroup: the rule that pushes a probability distribution forward in time under the dynamics.\n- Glauber–Ising model: a standard model of magnetism in which spins flip at random, with a temperature parameter; at low temperature it has two stable \"pure\" phases (mostly up or mostly down).\n- Voter model: a simple opinion model where each site copies a random neighbour.\n- Absorbing / invariant set: a set of configurations that, once entered, the dynamics cannot leave (or cannot enter, for isolation).\n- Topological entropy and pressure: measures of how many distinct patterns a system can produce, from dynamical systems and statistical mechanics.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that, almost surely, limit sets of spatial empirical profiles of finite-spin interacting particle systems evolve under the measure semigroup, yielding absorbing stationary strata, moving tunnels, and isolated sectors for low-temperature 2D Glauber–Ising and voter dynamics.",
-    "plain": "The paper studies large grids of simple on/off or up/down \"particles\" that flip randomly according to local rules, and asks how the overall pattern of states across the grid behaves over time. The authors prove that, with probability one, the possible long-run patterns (the \"empirical limit sets\") move in a predictable way governed by the averaged dynamics. Under extra conditions they show some groups of patterns cannot be entered or left at finite times, and they apply this to the low-temperature Ising model and the voter model.",
-    "why": "The result gives a precise, path-by-path description of how large-scale patterns in random systems can stay trapped or separated, which bears on metastability and phase coexistence. The text does not show how far these ideas extend beyond the two models named, so broader significance is unclear from this abstract alone."
-   },
-   "abstract": "We prove a pathwise transport principle for spatial empirical profiles of finite-spin interacting particle systems: almost surely, empirical limit sets evolve under the measure semigroup. This yields absorbing stationary strata, moving empirical tunnels, and historic classes. When local observables evolve analytically under the measure semigroup, the associated pathwise macroscopic cores are dynamically isolated: they can neither be entered nor left at finite time. Under finite-time injectivity, this rigidity extends to complete empirical profiles: distinct tunnels cannot merge and stationary strata are dynamically isolated. For low-temperature two-dimensional Glauber--Ising dynamics, this gives three invariant sectors associated with the two pure empirical phases and their complement. The centered sector contains both a stationary coexistence stratum and a nonstationary Bernoulli tunnel which never reaches it at finite time. The centered core is equilibrium-null but has full topological entropy and full Ising pressure. We also obtain absorbing historic regions and analogous confined empirical tunnels for the voter model.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01525",
-   "title": "Elephant random walks and fractional Brownian motions",
-   "url": "https://arxiv.org/abs/2612.01525",
-   "authors": [
-    "Yuzaburo Nakano"
-   ],
-   "label": "arXiv:2612.01525v1",
-   "primary_category": "math.PR",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Random walk: a path made of repeated random steps; its large-scale limit is often Brownian motion.\n- Elephant random walk: a discrete walk whose next step depends on the sign of a randomly chosen earlier step, so the past strongly influences the future.\n- Scaling limit: the continuous random path obtained by rescaling a discrete walk as the number of steps grows.\n- Gaussian process: a random function whose values follow jointly normal (bell-curve) distributions.\n- Fractional Brownian motion: a Gaussian process with long-range dependence, governed by the Hurst parameter H (H = 1/2 gives ordinary Brownian motion; H > 1/2 means positively correlated increments).\n- Volterra process: a Gaussian process written as a weighted integral of white noise with a kernel; the Riemann–Liouville variant is one such kernel.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives sufficient conditions under which the scaling limit of nearest-neighbor elephant random walks is a Gaussian Volterra process, and shows that suitable parameter choices yield fractional Brownian motion and Riemann–Liouville fractional Brownian motion with Hurst parameter H > 1/2.",
-    "plain": "This paper studies a simple random walk in which each step tends to copy the walker's own past moves, so the walk has a long memory. The authors ask which smooth, bell-curve-type random paths arise when such walks are zoomed out to a large scale. They give a set of conditions under which the limit is a known family of Gaussian processes, and show that certain parameter choices produce fractional Brownian motion and a closely related variant.",
-    "why": "Fractional Brownian motion is a standard model for random paths with long-range memory, used in fields such as finance, hydrology and physics. The paper connects a discrete, memory-driven walk to this continuous model, which may help explain where such memory comes from; the text does not go beyond this claim."
-   },
-   "abstract": "We investigate what class of Gaussian processes appears as the scaling limit of nearest-neighbor elephant random walks (ERWs), and consider the problem of how to obtain a long-range memory Gaussian process as the limiting process. We provide a set of sufficient conditions for the scaling limit of nearest-neighbor ERWs to be a Gaussian Volterra process. As an application, we show that nearest-neighbor ERWs with an appropriate choice of parameters scale to a fractional Brownian motion and the Riemann--Liouville fractional Brownian motion with Hurst parameter $H>1/2$.",
    "source": "arxiv"
   }
  ]

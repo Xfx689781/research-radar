@@ -1,7 +1,61 @@
 {
  "slug": "biochemistry",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.23.776503",
+   "title": "Structural basis for PI3KC3-C1-WIPI2 Positive Feedback in Autophagy",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776503v1",
+   "authors": [
+    "Duan, Y.",
+    "Claveras Cabezudo, A.",
+    "Tan, S.",
+    "Allen, I. J.",
+    "Wang, Z. E.",
+    "Mei, B. J. H.",
+    "Hummer, G.",
+    "Hurley, J. H."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.23.776503 v1",
+   "primary_category": "biochemistry",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Autophagy initiation has been proposed to proceed through a series of self-reinforcing positive feedback loops involving the PI3KC3-C1 lipid kinase complex, the PI3P-binding WIPI proteins, and other factors.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Autophagy initiation has been proposed to proceed through a series of self-reinforcing positive feedback loops involving the PI3KC3-C1 lipid kinase complex, the PI3P-binding WIPI proteins, and other factors. The existence of a feedback loop in which PI3KC3-C1 produces PI3P, PI3P recruits WIPI2, and membrane-associated WIPI2 accelerates further PI3P production by PI3KC3-C1 has been demonstrated biochemically. However, its role in cells has not been established. Here, we elucidated the structural basis for this circuit using AlphaFold modeling coupled to molecular dynamics (MD) simulation and verified by mutagenesis and in vitro reconstitution. ATG14 residues 232-250 dock onto the WIPI2 {beta}-propeller between blades 2 and 3. Conserved ATG14 residues Leu237, Glu239, Ala240 and Trp250 are collectively essential for WIPI2 binding. Mutating these residues blocks positive feedback between PI3KC3-C1 and WIPI2d, as shown by in vitro reconstitution on GUVs. In ATG14-knockout cells, expression of the WIPI2-binding defective ATG14 impaired both starvation-induced autophagic flux and OA- or DFP-induced mitophagy. These findings demonstrate that PI3KC3-C1-WIPI2 positive feedback contributes to the initiation of multiple forms of autophagy in cells.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.19.775498",
+   "title": "Key Interaction Networks for Structural and Hydration Influences in Proteins (KINSHIP): A Unified Graph-Theory Analysis Framework",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775498v1",
+   "authors": [
+    "Brownless, A.-L. R.",
+    "Yehorova, D.",
+    "Raj, S. A.",
+    "Pinto, R.",
+    "Kasson, P. M.",
+    "Kamerlin, S. C. L."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.19.775498 v1",
+   "primary_category": "biochemistry",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Protein function is regulated by complex networks of molecular interactions, providing the structure and flexibility necessary for correct folding, motion, and in the case of enzymes, catalysis.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Protein function is regulated by complex networks of molecular interactions, providing the structure and flexibility necessary for correct folding, motion, and in the case of enzymes, catalysis. Understanding and quantifying these interactions, for instance through the creation of residue interaction networks (RINs) or solvent interaction networks, has become extremely popular. However, there remain few tools for unified complete network analysis in proteins and other macromolecules. We present here a new tool, KINSHIP (Key Interactions Networks for Structural and Hydration Influences in Proteins), unifying the Key Interactions Finder (KIF), Key Interactions Networks (KIN), and WatCon methods for comprehensive network analysis. KINSHIP further includes a new method, ProteinPathNetwork, which classifies allosteric impact of residues distal to a region of interest. To demonstrate the usage of KINSHIP, we identify interactions vital to DNA binding in the MarA and Rob transcription factors, identify residues of importance in allosteric regulation of the PDZ3 domain, and pinpoint differences in water solvation networks differentiating oxidation potential in the PTP1B and ShufPTP phosphatases. In doing so, we showcase KINSHIP as an effective tool for comprehensive network analysis across a variety of macromolecular systems. KINSHIP is open-source software licensed under a GPL3.0 license and available at https://github.com/kamerlinlab/KINSHIP.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.29.777430",
    "title": "In silico investigation of CACNA1C missense variant effects on dihydropyridine binding in L-type CaV1.2 channels",
@@ -16,12 +70,12 @@
    "primary_category": "biochemistry",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Precision medicine aims to match each patient with a safe, effective therapy, yet experimentally characterizing how genetic variants alter drug response remains a major bottleneck.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Precision medicine aims to match each patient with a safe, effective therapy, yet experimentally characterizing how genetic variants alter drug response remains a major bottleneck.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Precision medicine aims to match each patient with a safe, effective therapy, yet experimentally characterizing how genetic variants alter drug response remains a major bottleneck. Here, we establish a computational structural biology workflow to evaluate how missense variants in CACNA1C, encoding the cardiac and vascular L-type calcium channel CaV1.2, modulate dihydropyridine (DHP) calcium channel blocker binding. We modeled wild-type (WT) CaV1.2, the benidipine-resistant control Q1060M, and three pathogenic channelopathy variants--G402S, E1135K (clinically E1115K), and I1186T (I1166T)--using AlphaFold2 with and without Amber relaxation, followed by pore profiling, benidipine docking, quadruplicate all-atom membrane molecular dynamics simulations, and MM-GBSA free-energy decomposition. While global channel folds remained conserved, local structural, dynamic, and energetic analyses uncovered distinct variant-specific mechanisms. The Q1060M mutant weakened benidipine docking, collapsed the curated polar hydrogen-bond triad (T1056/Q1060/S1132) in drug-bound MD simulations while retaining core hydrophobic anchoring, and destabilized effective MM-GBSA binding energy (+7.5 kcal/mol; non-significant). Conversely, the I1186T mutant exhibited an S6III {pi}-to- helical register shift, intracellular gate widening, and reproducible apo DIII-DIV fenestration expansion (up to about 7 [A]) across relaxation protocols that translated into significant V1053/F1129 holo hydrophobic loosening, loss of F1129/F1181 {pi}-stacking, and higher (non-significant) benidipine mobility. The E1135K mutant reorganized the native EEEE selectivity filter (forming an EEKE locus) via a cross-pore Lys1135-Glu363 contact while largely preserving DHP-pocket engagement, and the G402S mutant preserved DHP-pocket geometry and WT-like benidipine contacts. This structure-to-dynamics pipeline differentiates direct hydrogen-bond loss, S6-coupled binding pocket remodeling, selectivity-filter distortion, and distal gating perturbations, providing a scalable framework for pharmacogenomic stratification of CACNA1C variants.",
    "source": "biorxiv"
@@ -48,12 +102,12 @@
    "primary_category": "biochemistry",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Vitellogenins are essential yet structurally underexplored yolk precursors with diverse functions, including a recently emerged link to green animal coloration. Here, we isolated ~360 kilodalton pigmenting vitellogenins from two distantly related arthropods, the green spider Micrommata virescens and the Melanchra persicariae caterpillar, and determined their cryoelectron microscopy structures at 2.2 and 2.8 [A] resolution, respectively. Despite only 16% sequence identity, both are homodimeric, gauntlet-shaped lipo-glyco-metallo-proteins, structurally divergent from the recently reported vitellogenin-like ~80 kilodalton pigment of the bush-cricket Tettigonia cantans. All three proteins are dibilinoxanthinins simultaneously binding bilin and xanthophyll with the hallmark dichromophoric absorption sufficient for seamless foliage mimicry, however their chromophore-anchoring sites are entirely different. These findings indicate that vitellogenin scaffolds likely underwent independent repurposing in the evolution of green camouflage across diverse arthropods.",
    "source": "biorxiv"
@@ -1618,58 +1672,6 @@
     "why": "The work explains how linking enzymes into filaments can make their on-off control sharper, which may matter for drugs targeting CTPS1, a target in lymphocyte proliferation and some cancers. The text does not show clinical implications, so the link to therapy remains a possibility rather than a demonstrated result."
    },
    "abstract": "Many metabolic enzymes assemble into filaments that regulate activity, but how polymerization enhances allosteric control remains incompletely understood. CTP synthase (CTPS), which catalyzes the final step of pyrimidine synthesis and is inhibited by its product CTP, assembles into filaments with species-specific architecture and regulation. CTPS filaments are built from a functional homotetramer, itself a classic example of cooperative allostery. Here, we investigate filaments of human CTPS1, a therapeutic target essential for proliferation of lymphocytes and some cancers. We visualize the dynamics of CTPS1 filaments during catalysis by cryoEM, mapping conformational states of each protomer to track coordinated transitions among neighbors. This uncovers rare states, defining the structural basis for cooperative inhibition of tetramers by CTP. Inhibitory conformational changes further transmit along filaments, enabling ultrasensitive cooperative regulation by CTP. CTPS1 and the housekeeping isoform CTPS2 are inhibited at different CTP concentrations, but both have ultrasensitive responses, indicating a shared cooperative switching mechanism tuned to distinct CTP thresholds. Our approach provides a general strategy for identifying cooperative transitions in large allosteric assemblies, and the mechanism of CTPS1 ultrasensitivity provides a framework for understanding precise allosteric control of enzyme filaments that undergo conformational switching.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.30.770420",
-   "title": "Uptake and role of asparagine in the energy metabolism of Trypanosoma cruzi",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770420v1",
-   "authors": [
-    "Marchese, L.",
-    "Damasceno, F. S.",
-    "Souza, R. O. O.",
-    "Biran, M.",
-    "Bringaud, F.",
-    "Alencar, M.",
-    "Silber, A. M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.30.770420 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Trypanosoma cruzi is a single-celled parasite that causes Chagas disease and passes through several life stages in insects and mammals.\n- Amino acids are the building blocks of proteins; cells can also burn some of them for energy.\n- Asparagine is a amino acid closely related to aspartate (asparagine is the amide form of aspartate).\n- A proton (H+) gradient is a difference in acidity across a cell membrane that some transporters use to pull molecules inside.\n- Mitochondria are the cell's energy-producing parts; oxygen consumption and membrane potential are common measures of their activity.\n- 1H-NMR is a lab method that identifies molecules in a sample by their magnetic signatures, used here to detect excreted alanine.\n- Results come from laboratory cultures of the parasite; the text does not describe animal or human studies.",
-    "difficulty": "research-level",
-    "one_liner": "In Trypanosoma cruzi, the parasite behind Chagas disease, asparagine is taken up by an active, proton-gradient-driven, low-specificity transporter and serves as an energy source that can outperform aspartate, with alanine excreted as a catabolic end-product.",
-    "plain": "This study looks at how the parasite that causes Chagas disease feeds itself using a building-block molecule called asparagine. The researchers found that the parasite pulls asparagine into its cells using a transport system that needs a proton gradient, and that it can use asparagine to stay alive during starvation, keep its energy-producing structures working, and produce energy more effectively than a closely related molecule, aspartate.",
-    "why": "Chagas disease affects millions of people, and parasite nutrient pathways are one possible area for new drug targets, though the text does not test any drug. The finding that asparagine is broken down partly through a route that bypasses aspartate is a specific metabolic detail that could matter for understanding how the parasite adapts its fuel use."
-   },
-   "abstract": "The protozoan parasite Trypanosoma cruzi, the causative agent of Chagas disease, depends on amino acids for core bioenergetic and developmental functions, including ATP production and host cell invasion. While aspartate's role in energy metabolism and cell differentiation has been reported, the uptake and bioenergetic potential of its amidated form, asparagine, remain unknown. Here, we investigated asparagine uptake and its metabolic role in T. cruzi. Our results show that the uptake of asparagine in T. cruzi epimastigotes is an active process dependent on the plasma membrane H+ gradient, driven by a low-specificity, non-stereoselective system. Additionally, this transport system retains its activity at up to 50{degrees}C and is more active in T. cruzi mammalian developmental stages. Asparagine was able to sustain cell viability during starvation, trigger mitochondrial O2 consumption, and maintain mitochondrial inner membrane potential. Remarkably, asparagine resulted in a more effective energy source than aspartate. 1H-NMR analysis revealed that asparagine catabolism leads to the excretion of alanine, an end-product not observed during aspartate utilization. These findings establish asparagine as a key bioenergetic substrate in T. cruzi and indicate that its superior bioenergetic performance arises from a markedly more efficient uptake and from a catabolism that can proceed both through conversion to aspartate and through an alternative, aspartate-independent route.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.30.767447",
-   "title": "Gestational Estrogen Suppression Alters Serine Racemase Expression in the Nonhuman Primate Placenta and Developing Fetal Brain",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.767447v1",
-   "authors": [
-    "Khoshravesh, S.",
-    "Liu, A.",
-    "Aberdeen, G. W.",
-    "Burd, I.",
-    "Roychaudhuri, R."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.30.767447 v1",
-   "primary_category": "biochemistry",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "",
-    "difficulty": "",
-    "one_liner": "In pregnant baboons, blocking estrogen synthesis with letrozole raised serine racemase (the enzyme making D-serine) in the placenta and fetal prefrontal cortex, while estradiol replacement partly reversed this in the placenta.",
-    "plain": "Estrogen is a hormone that helps the placenta and a developing baby's brain grow. In this study, researchers gave pregnant baboons a drug (letrozole) that stops the body making estrogen, with or without estrogen added back, and then measured an enzyme that makes D-serine, a signaling molecule used by brain cells. Blocking estrogen was linked to more of this enzyme in both the placenta and the fetal brain.</plain>\n<parameter name=\"why\">The work links a pregnancy hormone to a brain-signaling pathway that matters for neural development, but it only shows an association in expression levels. The paper itself says it is not yet known whether these changes alter D-amino acid metabolism or how the fetal brain develops.</why>\n<parameter name=\"background\">- Estrogen (here estradiol, E2): a sex hormone that supports placental function and fetal brain development.\n- Letrozole: a drug that blocks the body's own estrogen production (an aromatase inhibitor).\n- Placenta: the organ linking mother and fetus; CK7-positive trophoblasts are its outer cell layer.\n- D-serine: a mirror-image form of the amino acid serine; it helps activate NMDA receptors, which are involved in brain signaling and learning.\n- Serine racemase (SR): the enzyme that converts L-serine into D-serine.\n- Western blotting measures how much protein is present; immunofluorescence shows where it sits in tissue and how much area it covers.\n- Nonhuman primate model: baboons are used because their pregnancies and brains are closer to humans than rodents are.</background>\n<parameter name=\"difficulty\">research-level",
-    "why": ""
-   },
-   "abstract": "Gestational estrogen availability contributes to placental function and fetal brain development, yet its association with D-amino acid metabolism remains poorly understood. Serine racemase (SR) produces D-serine, an endogenous N-methyl-D-aspartate receptor co-agonist involved in neuronal signaling and neurodevelopment. Using a nonhuman primate model, we investigated whether suppression of endogenous estrogen synthesis alters SR expression in the placenta and developing fetal brain. Pregnant baboons received letrozole, letrozole with estradiol (E2) replacement, or no treatment during the second half of gestation. SR expression and localization were assessed in placenta and fetal prefrontal cortex by Western blotting and immunofluorescence. Letrozole increased SR protein abundance in the placenta (3.1-fold) and fetal prefrontal cortex (3.5-fold). E2 replacement attenuated placental SR expression by both methods. In the fetal brain, E2 replacement reduced SR-positive area by immunofluorescence, whereas SR protein abundance did not differ significantly between the letrozole and letrozole + E2 groups by Western blotting. SR was detected in CK7-positive trophoblasts and in neuronal, astrocytic, and vascular compartments of the fetal cortex. These findings show that gestational estrogen suppression is associated with increased SR expression in the primate placenta and developing fetal brain. Whether these changes alter D-amino acid metabolism or fetal neurodevelopment remains to be determined.",
    "source": "biorxiv"
   }
  ]

@@ -1,7 +1,63 @@
 {
  "slug": "computer-vision",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.51179",
+   "title": "Clio: Long Video Generation with Memory Caching",
+   "url": "https://arxiv.org/abs/2612.51179",
+   "authors": [
+    "Arshia Izadyari",
+    "Alireza Mirrokni",
+    "Sadegh Mohammadian",
+    "Ali Najar",
+    "Ali Behrouz"
+   ],
+   "label": "arXiv:2612.51179v1",
+   "primary_category": "cs.CV",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long durations remains difficult because full attention over the entire video history is prohibitively expensive. Recent approaches based on neural memories offer a more scalable alternative, yet they can still struggle to retain and reuse relevant information from earlier video segments, leading to degraded coherence over long horizons. Motivated by this gap, We present Clio, a scalable framework for long video generation that enhances neural memories with a caching mechanism. Clio caches compact representations of video context at segment boundaries and retrieves relevant cached memories when generating segments. By integrating these retrieved memories with the online memory state, the model reuses long-range information without attending to all past tokens. Combining local self-attention for short-range visual detail with cached neural memories for long-range consistency, Clio enables efficient long video generation while better preserving temporal and semantic coherence across distant scenes.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50039",
+   "title": "AttendCAM: a simple, better and reliable way for vision transformer interpretability",
+   "url": "https://arxiv.org/abs/2612.50039",
+   "authors": [
+    "Haotong Shi",
+    "Linlin Yang",
+    "Yawen Zheng",
+    "Butuo Li",
+    "Yiyue Xu",
+    "Ling Zhang",
+    "Xiao Zhong",
+    "Anlong Yuan",
+    "Zhoujun Yuan",
+    "Linlin Wang",
+    "Taotao Dong"
+   ],
+   "label": "arXiv:2612.50039v1",
+   "primary_category": "cs.CV",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Transformer architecture has been becoming an indispensable component in computer vision field.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Transformer architecture has been becoming an indispensable component in computer vision field. To obtain visualization maps for Vision Transformer (ViT), current technique either rely on attention maps, or on other techniques such as combination of relevance back propagation with attention gradients. In this work, we accomplished ViT visualization simply and reliably using derivatives of attention map of last layer in ViT. Specifically, we first constructed a one hot array indicating the desired class as 1, which was then multiplied with original prediction values to obtain visualization scores. Second, classical back propagation and chain rules were used for visualization scores mentioned above, and derivatives of attention map of last layer in ViT were calculated and visualized. Third, pixel regions excised by our heatmap has been tested for classification accuracy, and it is found that its classification performance is linearly correlated with original model performance and architecture. Our technique was benchmarked on open-sourced datasets. Compared with existing ViT interpretability methods, our technique was much simpler, more efficient and more or less predictable.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49915",
    "title": "Computer Vision for Education in the Era of Multimodal Foundation Models",
@@ -18,12 +74,12 @@
    "primary_category": "cs.CV",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Visual information plays a central role in education, both as a medium of instruction and as a source of evidence about how people learn.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Visual information plays a central role in education, both as a medium of instruction and as a source of evidence about how people learn.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Visual information plays a central role in education, both as a medium of instruction and as a source of evidence about how people learn. Multimodal foundation models (MFMs) bring these roles together, enabling a single system to interpret learners' work, inform assessment, and guide subsequent instruction. When do advances in computer vision translate into better teaching and learning? In a structured narrative review of 308 studies, we make three contributions. (i) We introduce a three-axis taxonomy that organizes research by educational context, visual information, and educational function, revealing shared computational challenges across traditionally distinct research domains. (ii) We characterize the capability-validity gap between the educational claims suggested by technical performance and those warranted by the available evidence. Comparing model families within each educational function, we identify three recurring challenges in preserving task-relevant visual evidence, applying educational criteria, and aligning generated feedback and materials with learning goals. (iii) We construct a quantitative evidence map of educational validity and learning outcomes across five educational contexts. In the map, most assessments of MFM validity relied on expert judgments of generated outputs, whereas most learning comparisons evaluated entire interventions. The specific contribution of vision to learning therefore remains largely unresolved. Building on these findings, we outline a research agenda for educational vision systems that reason under uncertainty, adapt to learners over time, and remain accountable to educators and learners. Ultimately, we envision computer vision as a means of making the development of human understanding more visible, helping educators refine their instruction and empowering learners to monitor, evaluate, and direct their own learning.",
    "source": "arxiv"
@@ -47,12 +103,12 @@
    "primary_category": "cs.CV",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Fine-grained hand-object interaction (HOI) understanding is not merely about recognizing hands, objects, and actions in individual frames.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Fine-grained hand-object interaction (HOI) understanding is not merely about recognizing hands, objects, and actions in individual frames.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Fine-grained hand-object interaction (HOI) understanding is not merely about recognizing hands, objects, and actions in individual frames. It requires preserving a persistent interaction trace: who interacts with what, where contact occurs, and how these relations evolve into manipulation processes and state changes over time. However, existing approaches typically model entities, trajectories, or semantic relations as isolated structured cues, lacking a unified mechanism to preserve localized contact evidence and persistent hand-object identities throughout videos. In this work, we propose TraceForce-HOI, a unified framework that models HOI videos through Persistent Interaction Traces, a structured representation capturing hand entities, object instances, contact evidence, and interaction state evolution. To construct reliable traces, we introduce Fast-Slow Trace Identification, which combines dense interaction-aware perception with sparse temporal propagation to capture short-lived contact dynamics while maintaining consistent instance identities over time. The resulting traces are encoded in both pixel and latent spaces through HOI mask videos and instance-aware trace marks, exposing entity identities, active-object states, and localized interaction evidence to the model. Furthermore, we introduce causal identity and contact-attribution constraints to regularize intermediate visual representations, ensuring that interaction evidence remains anchored to the correct entities throughout the video. Extensive experiments demonstrate that TraceForce-HOI achieves significant improvements in fine-grained HOI video understanding, particularly on tasks requiring persistent instance association and interaction evolution modeling, including procedural understanding, state transition recognition, and object part-level comprehension.",
    "source": "arxiv"
@@ -1044,55 +1100,6 @@
     "why": "Making large vision models cheaper to run matters for deployment on limited hardware. The idea of compressing a model without retraining could be relevant to broader efficiency work, but the abstract alone does not show how large the gains are or how well accuracy is kept, so those claims should be checked in the full paper."
    },
    "abstract": "Transformers have achieved remarkable success in computer vision, yet the Vision Transformer (ViT) architecture remains computationally and memory intensive due to the quadratic cost of self-attention and large intermediate activations. Many deployments apply ViTs to specialized tasks, where full model generality is unnecessary. We analyze how general-purpose ViTs behave under such conditions and identify a key property: strong value locality in the attention block. This redundancy enables the construction of Specialized Vision Transformers (S=ViTs) through structural transformations -- without retraining -- paving the way for lightweight, training-free compression techniques that preserve accuracy while significantly improving efficiency.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00656",
-   "title": "Seeing Only What Exists: Visibility-Aware Contrastive Learning for Concept-Level Hallucination in Vision-Language Models",
-   "url": "https://arxiv.org/abs/2612.00656",
-   "authors": [
-    "Hikaru Shijo",
-    "Yutaka Yoshihama",
-    "Yasunori Ishii",
-    "Takayoshi Yamashita"
-   ],
-   "label": "arXiv:2612.00656v1",
-   "primary_category": "cs.CV",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Vision-language models (such as CLIP) learn to match images and text descriptions by placing them close together in a shared numerical space.\n- Zero-shot recognition means classifying images into categories without training on examples of those categories, using text labels instead.\n- Contrastive learning trains a model to pull matching image-text pairs together and push mismatched pairs apart.\n- Hallucination here means the model gives high confidence to attributes that are not actually in the image.\n- A large vision-language model (LVLM) is a bigger model that can answer questions about images; this paper uses it to estimate how visible each concept is.\n- Soft visibility means each concept gets a graded score rather than a simple yes or no.\n- CUB and Oxford-IIIT Pet are standard image datasets of bird species and pet breeds.",
-    "difficulty": "intermediate",
-    "one_liner": "A fine-tuning method for CLIP-style vision-language models that uses soft, LVLM-predicted concept visibility scores in a contrastive loss to suppress confident matches to attributes absent from the image, evaluated on CUB and Oxford-IIIT Pet.",
-    "plain": "AI systems that pair pictures with text can sometimes claim an image shows a feature it does not actually show, such as a bird with a red wing patch when there is none. This paper proposes a way to retrain such a model so it is penalized for matching images to features that are likely not visible. The authors report that, on two image datasets (bird species and pet breeds), this reduces these false claims while also improving classification accuracy.",
-    "why": "Hallucination, confidently asserting things that are not there, is a central reliability concern for vision-language models, and this paper targets it directly at the level of individual visual attributes. The text does not say how well the approach transfers beyond the two datasets it tests, so its broader significance is unclear from this abstract alone."
-   },
-   "abstract": "Vision-Language Models (VLMs) such as CLIP achieve strong performance in zero-shot recognition, but often suffer from hallucination, assigning high confidence to visual attributes absent from the image. This issue arises because conventional contrastive learning optimizes only relative similarity between positive and negative pairs and does not explicitly penalize alignment with absent concepts. In this work, we propose a fine-tuning framework to mitigate hallucination in VLMs. Based on concept visibility scores predicted by a large vision-language model (LVLM), we introduce a contrastive learning objective with soft concept visibility that aligns image embeddings with visually supported concepts while suppressing responses to likely invisible ones. Experiments on CUB and Oxford-IIIT Pet show that the proposed method effectively reduces hallucinated attributes while improving classification performance.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00983",
-   "title": "Let Diffusion Turn to Fidelity: A One-Step x-Prediction Diffusion Model for Faithful Real-World Image Super-Resolution",
-   "url": "https://arxiv.org/abs/2612.00983",
-   "authors": [
-    "Luyang Xiao",
-    "Zijiu Yang",
-    "Yong Liu",
-    "Yanyin Guo",
-    "Junwei Li"
-   ],
-   "label": "arXiv:2612.00983v1",
-   "primary_category": "cs.CV",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Image super-resolution: recovering a high-resolution image from a low-resolution one.\n- Diffusion models: generative models that create images by gradually removing noise, usually over many steps.\n- Denoising target: a model can be trained to predict the noise, the velocity (a combined direction of change), or the clean image itself (\"x-prediction\").\n- DiT (Diffusion Transformer): a diffusion model built on transformer attention blocks.\n- LoRA adapters: small add-on weight modules that fine-tune a large model cheaply.\n- Distillation: training a fast student model to mimic a slower teacher model, here reducing many steps to one.\n- Fidelity vs. perceptual quality: how closely the output matches the input versus how natural it looks to a viewer.",
-    "difficulty": "research-level",
-    "one_liner": "Proposes XSR, a one-step diffusion model for real-world image super-resolution that uses x-prediction (predicting the clean signal directly) and is distilled from a multi-step, low-resolution-guided DiT-based model, aiming to improve fidelity to the input.",
-    "plain": "This paper is about making blurry or low-quality photos sharper while staying true to the original content. Current AI methods can produce sharp-looking results but often invent textures that do not match the low-resolution input. The authors build a model that predicts the clean image directly and compresses a slow, multi-step process into a single step, and they report state-of-the-art results on several benchmarks.",
-    "why": "Fidelity, meaning how faithfully a restored image matches what the input actually shows, is a known tension with the perceptual sharpness that generative models provide. Single-step inference also matters for practical speed, so the approach may be of interest to people working on fast image restoration; the text alone does not show how large the gains are or how well they hold outside the reported benchmarks."
-   },
-   "abstract": "Diffusion models substantially improve perceptual quality in real-world image super-resolution through rich generative priors. However, existing methods still struggle to preserve fidelity to the low-resolution input, often leading to inconsistencies in reconstructed textures. Recently, JiT has demonstrated that x-prediction, which directly predicts clean features, enables more accurate denoising than velocity prediction, offering a new perspective for improving reconstruction fidelity. Motivated by this insight, we propose XSR, a one-step x-prediction diffusion model for faithful image super-resolution. Specifically, we introduce a training-friendly three-stage training pipeline: (i) training a multi-step super-resolution model by integrating low-resolution guidance into the attention mechanism of a pre-trained DiT-based diffusion model; (ii) developing an x-Predict transformation block alongside LoRA adapters in the model, enabling it to directly predict clean features from noisy ones; and (iii) distilling the multi-step super-resolution model into a one-step super-resolution model. As a result, XSR achieves state-of-the-art performance in both reconstruction fidelity and perceptual quality across multiple benchmark datasets while enabling efficient inference with only a single diffusion step.",
    "source": "arxiv"
   }
  ]

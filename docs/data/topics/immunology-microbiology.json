@@ -1,7 +1,90 @@
 {
  "slug": "immunology-microbiology",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.30.777600",
+   "title": "Bacterial profile, antimicrobial resistance, and factors associated with culture positivity among patients with clinically suspected sepsis at the emergency department of a tertiary hospital in eastern Ethiopia",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777600v1",
+   "authors": [
+    "Alemseged, N. M.",
+    "Hussen{superscript 1}, Z.",
+    "Hussen{superscript 1}, A.",
+    "Abebe{superscript 1}, T.",
+    "Admasu{superscript 1}, H.",
+    "Fikadu{superscript 1}, G.",
+    "Sisay{superscript 1}, L.",
+    "Tesfa{superscript 2}, T.",
+    "Garcia, A. A. O."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.30.777600 v1",
+   "primary_category": "microbiology",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Background Microbiological data from Ethiopian emergency departments are limited.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background Microbiological data from Ethiopian emergency departments are limited. We described bacterial isolates, antimicrobial susceptibility patterns and factors associated with culture positivity among adults with clinically suspected sepsis in eastern Ethiopia. Methods In this prospective cross-sectional study, adults for whom the treating clinician suspected sepsis and requested culture were consecutively enrolled at Hiwot Fana Comprehensive Specialized University Hospital, Harar (21 March-27 November 2025). WHONET results were linked to clinical records. Disk-diffusion zones were reinterpreted using CLSI M100 (35th edition); logistic regression assessed patient-level bacterial culture positivity. Results Among 275 patients, 315 specimens yielded 88 isolates (83 bacterial and five fungal). Bacterial culture was positive in 78 patients (28.4%; 95% CI 23.1-34.1). Of 83 bacterial isolates, 55 (66.3%) were Gram-negative. Escherichia coli (n = 19), Staphylococcus aureus (n = 16), Klebsiella spp. (n = 13) and Citrobacter spp. (n = 13) predominated; 35/52 Enterobacterales (67.3%) came from urine. Among tested Enterobacterales, ceftriaxone resistance was 30/44 (68.2%), meropenem resistance 2/47 (4.3%) and amikacin resistance 1/43 (2.3%). Multidrug resistance affected 34/51 (66.7%) Enterobacterales and 5/12 (41.7%) evaluable S. aureus isolates. Rural residence was associated with positivity (AOR 2.07; 95% CI 1.12-3.81; P = 0.020). Conclusions Ceftriaxone resistance was common among tested Enterobacterales, most of which were urinary isolates. The findings support a local, specimen-stratified antibiogram and antimicrobial stewardship review, but do not establish an optimal empirical regimen.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.24.776615",
+   "title": "MVA-MERS-S vaccination induces an IGHV1-69-enriched memory B cell response targeting multiple neutralizing and non-neutralizing epitopes",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776615v1",
+   "authors": [
+    "Kreer, C.",
+    "Zehner, M.",
+    "McFadden, E.",
+    "Rohde, C.",
+    "Kluever, M.",
+    "Fathi, A.",
+    "Detmer, S.",
+    "Clever, S.",
+    "Ercanoglu, M. S.",
+    "Gellhorn Serra, M.",
+    "Wunsch, M.",
+    "Ashurov, A.",
+    "Madler, M.",
+    "Ullrich, L.",
+    "Guo, L.",
+    "Meyer zu Natrup, C.",
+    "Ohrnberger, S.",
+    "Abdi, N.",
+    "Kottege, L.",
+    "Engel, D.",
+    "Koch, M.",
+    "BSL4 Animal Facility Team,",
+    "Goldsmith, J. A.",
+    "Gruell, H.",
+    "Gieselmann, L.",
+    "Kupke, A.",
+    "Hoffmann, M.",
+    "Poehlmann, S.",
+    "Loeffler, F. F.",
+    "Volz, A.",
+    "Addo, M. M.",
+    "McLellan, J. S.",
+    "Becker, S.",
+    "Klein, F."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.24.776615 v1",
+   "primary_category": "immunology",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Middle East respiratory syndrome coronavirus (MERS-CoV) is a zoonotic threat with high case fatality and no approved vaccines or specific therapeutics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Middle East respiratory syndrome coronavirus (MERS-CoV) is a zoonotic threat with high case fatality and no approved vaccines or specific therapeutics. Here, we characterized long-term humoral immunity elicited by the MVA-MERS-S vaccine at clonal resolution. We longitudinally profiled spike-reactive IgG memory B cells from five vaccinees at 21-25 and four of them at 29-32 months after priming, recovering 1,079 productive heavy chains and generating 194 recombinant IgG1 monoclonal antibodies. The polyclonal repertoire showed convergent IGHV1-69 enrichment and clonal persistence. Neutralizing antibodies primarily targeted the receptor-binding domain (RBD), whereas non-neutralizing antibodies predominantly bound S1 outside the RBD. Competitive ELISA distinguished neutralizing and non-neutralizing epitope clusters on the prefusion-stabilized spike. Cryo-EM revealed divergent binding modes among IGHV1-69 antibodies, including receptor-blocking RBD recognition and binding to a cryptic non-neutralizing epitope in the N-terminal domain. Selected vaccine-induced antibodies conferred prophylactic protection in two mouse models expressing human DPP4, supporting their potential as antibody-based countermeasures.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.30.776127",
    "title": "Overlooked Phytobacter populations (Enterobacteriaceae)in hospital water systems constitute dynamic reservoirs of antibiotic and metal resistance plasmids",
@@ -21,12 +104,12 @@
    "primary_category": "microbiology",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Hospital water systems are recognised reservoirs of opportunistic pathogens and antimicrobial resistance (AMR), yet the contribution of less-characterised Enterobacteriaceae remains poorly understood.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Hospital water systems are recognised reservoirs of opportunistic pathogens and antimicrobial resistance (AMR), yet the contribution of less-characterised Enterobacteriaceae remains poorly understood.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Hospital water systems are recognised reservoirs of opportunistic pathogens and antimicrobial resistance (AMR), yet the contribution of less-characterised Enterobacteriaceae remains poorly understood. We investigated Phytobacter population structure and plasmidome dynamics through five years of sampling (2019-2024) in a 14-room intensive care unit and additional sampling in emergency waiting rooms and the clinical microbiology laboratory, targeting sink surfaces, drains and P-traps. 687 Phytobacter isolates were recovered from 184 of 2,586 samples (7.1%). Diverse populations of P. diazotrophicus and P. ursingii coexisted and persisted despite changes in ward occupancy and clinical use. Three P. diazotrophicus pulsotypes persisted for 3-5 years across 3-7 sink systems, whereas P. ursingii showed greater temporal variation. Genomic characterisation of 66 representative isolates (33 with hybrid assemblies) revealed contrasting intralineage diversity and identified 132 plasmids, encompassing classical incompatibility groups, multireplicon configurations, and unclassified elements. Both species harboured extensive metal resistomes, including conserved copper-silver loci and diverse mercury and arsenic operons. Metal resistance modules were widespread in plasmids with and without antibiotic resistance genes. Plasmid-borne blaDHA-7 in P. diazotrophicus and blaVIM in P. ursingii occurred in platforms widely described in other Enterobacteriaceae. Longitudinal analysis revealed persistence of a multidrug- and metal-resistance plasmid scaffold within a dominant lineage despite variation in accessory regions, structurally diverse rep_2283-carrying plasmids across lineages and species, and heterogeneous plasmid repertoires among closely related isolates. These partially decoupled dynamics of bacterial lineages, plasmid platforms and accessory resistance modules highlight how overlooked Phytobacter populations may contribute to the long-term maintenance of AMR in hospital water systems.",
    "source": "biorxiv"
@@ -45,12 +128,12 @@
    "primary_category": "microbiology",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Lack of reproducibility has often been identified as a major drawback in gut microbiome research, including in rodent models.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Lack of reproducibility has often been identified as a major drawback in gut microbiome research, including in rodent models.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Lack of reproducibility has often been identified as a major drawback in gut microbiome research, including in rodent models. These inconsistencies can undermine confidence in the utility of these models in microbiome research. Therefore, a better understanding of the nature and causes of the variability in the gut microbiota across different rodent-based experiments is crucial to interpret results and mitigate inconsistencies. Here, we conducted a retrospective combinatorial analysis of nutritional interventions in Sprague-Dawley rats supplied by Charles River for four separate studies, which were designed to be as similar and comparable as possible, to determine similarities or differences in their gut microbiota composition. In these studies, rats were fed either 10% w/w pectin or control diets of cellulose (5% w/w or 10% w/w). Our studies revealed significant differences in the response of the gut microbiota of rats across the separate experiments, with some bacteria (e.g., Allobaculum fili, Bacteroides ovatus, Bacteroides caecimuris, and Bacteroides intestinalis) being abundant responders in some studies but undetected in others. The observed divergence in microbial responses highlights the need for caution when generalising findings from individual microbiome experiments. We also examine potentially confounding factors that can cause rodents to be inconsistent and potentially misleading models to study microbiome-based responses to diet and other challenges.",
    "source": "biorxiv"
@@ -1860,89 +1943,6 @@
     "why": "Children respond to infections and vaccines differently from adults, and a clearer map of normal immune development gives a reference point for studying disease in young people. The text is a descriptive study of healthy children, so it shows associations with age rather than cause, and how these patterns relate to actual disease risk is not addressed here."
    },
    "abstract": "Children differ from adults in their susceptibility to disease and their immune responses, yet age-associated changes in the healthy paediatric immune system remain incompletely characterised. Here, we used single cell transcriptomic profiling of peripheral blood mononuclear cells from 60 children aged 1-16 years and plasma proteomics to define how cellular and systemic immune states change across childhood. We found that age was associated with widespread transcriptional remodelling across immune populations, including downregulation of type I and type II interferon response signatures across multiple B cell, monocyte and T cell populations. In contrast, IL-2 STAT5 associated transcriptional programmes increased with age in B and conventional T cell populations, while cell cycle and proliferation associated signatures decreased in natural killer cells and effector T cell populations. These changes were accompanied by increasing memory T cell proportions and age-associated reductions in circulating proteins linked to interferon responses (CXCL9, LAMP3, CSF2RB, ITGB7, CD86) and cellular proliferation (TK1 and TYMS). Age was also associated with broader remodelling of cellular regulatory programmes, including post transcriptional regulation, metabolic processes and immune tissue interactions, alongside circulating protein changes associated with extracellular matrix regulation (MMP10, MMP12, MMP13). Together, these findings characterise childhood immune maturation as coordinated changes in immune cell composition and functional state, marked by a declining interferon-response signature, shifts in proliferative and cytokine signalling activity, and broader remodelling of immune-tissue regulatory programmes.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.12.01.770205",
-   "title": "An engineered IgG Fc-bearing protein activator of myeloid cells is a potent nucleic acid vaccine adjuvant",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770205v1",
-   "authors": [
-    "Salvador-Mira, M.",
-    "Jimenez-Garcia, E.",
-    "Rubio-Camacho, M.",
-    "Garcia-Valtanen, P."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.01.770205 v1",
-   "primary_category": "immunology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Vaccine adjuvant: a substance added to a vaccine to strengthen the immune response.\n- DNA vaccine: genetic material that cells take up and use to make an antigen, which triggers immunity.\n- Antigen: a molecule the immune system recognises as foreign.\n- Myeloid cells: a family of immune cells, including macrophages and dendritic cells, that engulf material and present antigens.\n- Phagocytosis: cells engulfing particles or debris.\n- Fc region of IgG: the tail portion of an antibody that binds immune cell receptors.\n- MHC-II: molecules that display antigen fragments to helper T cells.\n- Transmembrane domain: the part of a protein that anchors it in a cell membrane.",
-    "difficulty": "research-level",
-    "one_liner": "The authors build a membrane-anchored IgG Fc adjuvant (NAVA), delivered as DNA, that engages myeloid cells to boost DNA vaccine responses against viral membrane antigens, with human-Fc and mouse-Fc versions behaving differently.",
-    "plain": "Vaccines often need an add-on, called an adjuvant, to wake up the immune system. This paper tests a new kind of add-on: a protein built to sit on the surface of cells and grab onto immune cells that eat invaders and show them to other immune cells. The authors encoded it in DNA and tested it alongside DNA vaccines, finding a boost in one version (human-based) but not in the mouse version.",
-    "why": "It explores a less-studied idea, adjuvants that work at the cell membrane rather than as dissolved molecules, which may matter for vaccines against membrane-bound viral proteins. The text is a proof-of-concept in cells and animals, so its practical value for vaccines is not yet established."
-   },
-   "abstract": "Adjuvants are key components of vaccines that trigger innate immune mechanisms to boost subsequent antigen-specific responses. Yet, the potential of membrane adjuvants or adjuvants specifically designed to boost the immune response to membrane antigens remains largely unexplored. Here, we created nucleic acid vaccine adjuvants (NAVA) to interact with and modulate myeloid cells with the aim of increasing phagocytosis and antigen presentation. To that end, we fused IgG constant heavy chain domains to the transmembrane domain of CD70, resulting in high membrane expression of IgG Fc on transfected cells. In ex vivo cultures of human myeloid cells, an adjuvant bearing the Fc of human IgG1 (hNAVA) significantly increased phagocytosis and CXCL10 and IL-1RA secretion, whereas one bearing mouse Fc IgG2a (mNAVA) partially inhibited phagocytosis in equivalent mouse cells. In combination with DNA vaccines against viral membrane antigens, hNAVA had a boosting effect on antigen-specific humoral and T cell-mediated responses preceded by upregulation of MHC-II expression on skin dendritic cells at the site of injection. In contrast, mNAVA did not improve vaccine responses. Together, our data provide valuable proof-of-concept for the design and use of membrane-anchored adjuvants to interact with and modulate the function of immune cells at the cell-membrane interface.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.30.770262",
-   "title": "Multi-Platform Vaccine Comparison Establishes CPS-CRM197 as a Benchmark Protective Antigen for Inhalational Melioidosis",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770262v1",
-   "authors": [
-    "Lasrado, N.",
-    "Biryukov, S. S.",
-    "Davies, M. L.",
-    "Klimko, C. P.",
-    "Rossler, A.",
-    "Rodriguez, C. I.",
-    "Rill, N. O.",
-    "Dankmeyer, J. L.",
-    "Webster-Zahnow, W. M.",
-    "Wheeler, T. K.",
-    "Wu, J.",
-    "McConnell, I.",
-    "Granados-Contreras, F. A.",
-    "Swamotz, A. M.",
-    "Hunter, M.",
-    "Braun, C. T.",
-    "Patrick, D. W.",
-    "David, T. D.",
-    "Smith, B. A.",
-    "Hernandez-Viezcas, Y.",
-    "Martinez, E. I.",
-    "Xander, C. J.",
-    "Toothman, R. G.",
-    "Mlynek, K. D.",
-    "Bozue, J. A.",
-    "Urbano-Munoz, F.",
-    "Weiby, S. B.",
-    "Sengyee, S.",
-    "Stromberg, Z. R.",
-    "He, W.",
-    "Hall, D.",
-    "Trecazzi, C.",
-    "Peters, S. K. G.",
-    "Rasley, A.",
-    "Fischer, N. O.",
-    "McLachlan, J. B.",
-    "Morici, L. A.",
-    "Kwilas, S. A.",
-    "Principe, L."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.30.770262 v1",
-   "primary_category": "immunology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Melioidosis: an infection caused by Burkholderia pseudomallei, often acquired from soil or water, that can be severe, especially when inhaled.\n- Biodefense concern: the bacterium is considered a potential bioweapon threat, which drives vaccine research.\n- Antigen: a molecule that the immune system learns to recognize; vaccines deliver antigens.\n- Capsular polysaccharide (CPS): a sugar coating on the bacterium. CRM197 is a carrier protein attached to it so the immune system responds more strongly.\n- Hcp1: a protein the bacterium secretes, studied as a possible protective target.\n- Vaccine platforms: different delivery methods, including purified protein, DNA, mRNA, self-amplifying RNA, outer membrane vesicles (tiny bubbles from bacterial membranes), and a viral vector based on rhesus adenovirus.\n- Correlate of protection: a measurable immune marker that tracks with survival or lower infection.\n- IgG: an antibody type found in blood that binds to targets such as sugars or proteins.",
-    "difficulty": "research-level",
-    "one_liner": "In a mouse aerosol challenge model with Burkholderia pseudomallei K96243, a CPS-CRM197 glycoconjugate outperformed Hcp1 across multiple vaccine platforms, and adding Hcp1 did not improve CPS-CRM197-mediated protection.",
-    "plain": "Melioidosis is a serious infection caused by a soil and water bacterium, and no approved vaccine exists yet. This study tested two candidate antigens, a sugar-coat molecule (CPS-CRM197) and a bacterial protein (Hcp1), delivered through several vaccine technologies, then challenged mice with inhaled bacteria. The sugar-based vaccine gave the clearest protection, while Hcp1 alone did not prevent death.",
-    "why": "It offers a comparison across many vaccine platforms against one reference antigen, which may help developers choose a baseline for next-generation melioidosis vaccines. The text reports only mouse data, so how well these findings carry over to humans is not established here."
-   },
-   "abstract": "Burkholderia pseudomallei, a gram-negative bacterium that causes melioidosis, remains a major public health and biodefense concern, and no licensed vaccine is currently available. Previous studies have identified a capsular polysaccharide CPS-CRM197 glycoconjugate and hemolysin co-regulated protein 1 (Hcp1) as among the most advanced protective antigens for melioidosis vaccine development, yet the relative contribution of Hcp1 to protection across vaccine platforms remains incompletely defined. Here, we compared Hcp1 delivered as a recombinant protein, or by DNA, mRNA, self-amplifying RNA (saRNA), as an outer membrane vesicle-associated antigen, or using rhesus adenovirus (RhAd)52 vector, either alone or in combination with CPS-CRM197, in a mouse aerosol challenge model using B. pseudomallei K96243. CPS-CRM197-containing regimens induced robust CPS-specific serum IgG responses and were associated with improved survival and reduced acute bacterial burden compared with Hcp1-only regimens. Hcp1 immunogenicity was platform-dependent, with measurable Hcp1-specific humoral and cellular responses in selected protein-, saRNA-, and RhAd52-based regimens. However, Hcp1-only vaccination did not provide protection against mortality, and addition of Hcp1 did not improve CPS-CRM197-mediated protection in the regimens tested. Correlates of protection analyses showed that CPS-specific IgG consistently correlated with reduced bacterial burden whereas Hcp1-specific IgG or T cell responses did not. These data support CPS-CRM197 as the dominant protective antigen in this platform-comparison study and suggest that next-generation melioidosis vaccines should be benchmarked against CPS-CRM197 alone to identify adjunct antigens and formulations that provide reproducible added protection.",
    "source": "biorxiv"
   }
  ]

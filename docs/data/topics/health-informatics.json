@@ -1,6 +1,6 @@
 {
  "slug": "health-informatics",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
   {
    "uid": "medrxiv:10.64898/2026.12.31.26371825",
@@ -14,12 +14,12 @@
    "primary_category": "health informatics",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Background: Early melanoma detection is critical for improving patient survival, yet accurate recognition remains challenging because of heterogeneous lesion presentations and limitations of individual artificial intelligence (AI) models.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Background: Early melanoma detection is critical for improving patient survival, yet accurate recognition remains challenging because of heterogeneous lesion presentations and limitations of individual artificial intelligence (AI) models.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Background: Early melanoma detection is critical for improving patient survival, yet accurate recognition remains challenging because of heterogeneous lesion presentations and limitations of individual artificial intelligence (AI) models. Integrating complementary models can improve diagnostic performance, but conventional approaches generally apply the same workflow to every lesion, regardless of diagnostic complexity. Objective: To investigate whether model disagreement and uncertainty could guide adaptive verification and selective classification. Methods: We evaluated 1,009 Derm7pt lesions, including 250 melanomas. Using a reasoning-based fusion system as the baseline, we compared disagreement-triggered verification with no verification, universal verification, and matched-budget random verification. We evaluated direction-aware integration of secondary model predictions, targeted image-crop reassessment, and withholding automated decisions when uncertainty persisted. Selective classification was assessed using risk-coverage analysis and an exploratory binary melanoma referral proxy. We also retrospectively examined whether alternative MedGemma-based routing rules selected additional missed melanomas. Results: Binary model disagreement captured 47.7% of baseline melanoma classification errors in 28.1% of lesions; incorporating mutual uncertainty increased error capture to 71.2% in 33.9% of lesions. Direction-aware verification with eight-class MedSigLIP prompts improved full-cohort accuracy from 86.9% to 88.2% (nominal McNemar p = 0.0044; Benjamini-Hochberg false discovery rate-adjusted q = 0.093 across 21 configurations). Adaptive verification with a paired-image MedSigLIP classifier achieved the same rounded accuracy as universal verification (88.0%), with higher melanoma sensitivity (86.0% vs. 83.6%) and 71.9% fewer secondary model invocations. Crop-based reassessment improved discrimination within selected disagreement groups but did not consistently improve integrated classification. Withholding decisions for 12.3% of lesions with residual uncertainty yielded 93.4% accuracy at 87.7% coverage, compared with 90.2% accuracy for baseline single-score abstention at approximately 88% coverage. Under an illustrative referral rule, melanoma referral sensitivity increased from 85.2% to 86.4%, but 34 of 250 melanomas remained non-referred. Of these, 21 (61.8%) bypassed verification. Substituting MedGemma for ResNet-50 in the combined disagreement and uncertainty rule increased selection of non-referred melanomas from 13 to 18, while increasing the proportion selected for verification from 33.9% to 36.2%. Conclusions: Disagreement and uncertainty provide complementary signals for selectively acquiring and integrating diagnostic evidence. Adaptive verification yielded modest exploratory classification gains with fewer secondary model invocations, while abstention identified unreliable predictions. Alternative model combinations may help address shared diagnostic blind spots, but end-to-end and independent validation of sensitivity-oriented triage remains necessary.",
    "source": "medrxiv"
@@ -1467,66 +1467,6 @@
     "why": "It addresses a real workflow problem of handling long, heterogeneous image sets in endoscopy and shows the effect held across five different AI models and both centres. The evidence is retrospective, from two centres, and reports only the metrics listed, so it does not yet show that the tool helps clinicians or patients in practice."
    },
    "abstract": "Objective: Patient-level colonoscopy interpretation requires integrating many endoscopic images, pathology-oriented evidence, and treatment-support considerations, yet long image sets are heterogeneous and difficult to ground. This study aimed to determine whether multi-agent task decomposition with intra-patient visual retrieval improves artificial intelligence (AI)-assisted decision support for patient-level colonoscopy interpretation compared with single-agent and multi-agent configurations in a retrospective two-centre setting. Methods: We retrospectively reviewed patients who underwent colonoscopy with a paired pathology report at the First Affiliated Hospital of University of Science and Technology of China (USTC; Anhui Provincial Hospital) and an Anhui Medical University-affiliated hospital between January 2023 and December 2024. The objective cohort comprised 641 patients, and a blinded subset of 200 cases (100 per centre) was scored independently by three gastroenterologists. A multi-agent Dual-RAG decision-support framework combining intra-patient visual retrieval with external knowledge retrieval was compared with single-agent and multi-agent configurations across five multimodal large language models (GPT-5.2, Claude Sonnet 4.6, Gemini 3.1 Pro Preview, Qwen3.5-Plus, and Doubao-Seed-1.8) under identical decoding and evaluation settings. The primary parameters were entity recall and entity F1 against pathology-report reference standards and the expert-rated overall recommendation score (M6); secondary parameters included precision, inter-rater reliability, and token consumption per case. Results were reported as mean+/-SD, with inter-rater reliability assessed using ICC(2,1) and Pearson correlations. Results: Compared with single-agent and multi-agent configurations, Dual-RAG achieved higher objective agreement (entity recall 0.590+/-0.076 vs 0.196+/-0.049 and 0.185+/-0.045; entity F1 0.578+/-0.047 vs 0.179+/-0.034 and 0.264+/-0.050) and higher expert-rated overall recommendation (M6 5.25+/-1.82 vs 3.35+/-1.54 and 4.23+/-1.62; inter-rater ICC(2,1) 0.846; pairwise Pearson r 0.886-0.933), while consuming fewer tokens per case. Trends were consistent across base models and centres. Conclusion: In this retrospective two-centre evaluation, combining multi-agent task decomposition with intra-patient visual retrieval and external knowledge retrieval improved patient-level colonoscopy decision-support quality across five multimodal large language models.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.28.26368093",
-   "title": "LUMEN: Longitudinal Unified Multimodal Foundation Learning with Explainable Integration across Imaging, Wearables, and Genomics",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.28.26368093v1",
-   "authors": [
-    "Liu, R.",
-    "Zhang, D.",
-    "Wang, Y."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.28.26368093 v1",
-   "primary_category": "health informatics",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Multimodal data: information from several sources (brain MRI, wearables, genetics) analysed together.\n- Longitudinal: repeated measurements of the same people over time, here at irregular visits.\n- Foundation model: a large model pretrained on broad data and then reused for specific tasks.\n- Encoder: a component that turns raw data into a compact set of numbers (a representation).\n- Resting-state functional connectivity and BOLD signal: measures of how brain regions coordinate activity, derived from fMRI scans.\n- R²: the share of variation in an outcome that a model explains (0 is none, 1 is all).\n- AUROC: a 0.5-to-1 score of how well a model ranks cases above non-cases; 0.5 is chance.\n- Shapley attribution: a method for estimating how much each input contributes to a prediction.\n- ABCD Study: a large US study following children and adolescents over many years.",
-    "difficulty": "research-level",
-    "one_liner": "LUMEN is a longitudinal multimodal foundation-learning framework that pretrains separate encoders for structural MRI, resting-state connectivity, BOLD time series, wearables and genome-wide variation, then fuses them across visits and modalities to forecast later health and developmental outcomes in ABCD Study participants.",
-    "plain": "Researchers wanted a way to combine many kinds of health data (brain scans, activity and sleep data from wearable devices, and genetic information) collected at different times, when some measurements are missing. They built a system, called LUMEN, that first learns from each data type separately and then combines them to predict later outcomes such as body mass index, thinking ability, emotional symptoms and early substance use in about 11,865 adolescents.",
-    "why": "The paper reports that combining modalities generally beat single-data-type models, with LUMEN doing best for cognitive ability (R² = 0.276) and substance-use initiation (AUROC = 0.617), and that the framework includes tools for explaining each modality's contribution and testing robustness to missing inputs. Its relevance to clinical use is not established by the text; the results are modest predictive values in one cohort."
-   },
-   "abstract": "Multimodal biomedical data provide complementary information about human health and development, but longitudinal integration remains challenging when modalities differ in structure, are acquired at irregular visits, and are incompletely observed. We introduce LUMEN, a longitudinal unified multimodal foundation learning framework that integrates imaging, wearable, and genomic data. Modality-specific encoders are first pretrained for structural MRI, resting-state functional connectivity, BOLD time series, wearable measurements, and genome-wide variation, enabling each modality to retain its native spatial, temporal, or genomic structure. The learned representations are subsequently integrated through a longitudinal multimodal fusion module that summarizes available visits within each modality and fuses information across modalities under incomplete observations. We pretrained and evaluated LUMEN using longitudinal data from 11,865 participants in the Adolescent Brain Cognitive Development Study, with additional lifespan neuroimaging data used for modality-specific pretraining. Prospective prediction was evaluated for body mass index, general cognitive ability, internalizing symptoms, externalizing symptoms, and substance-use initiation. LUMEN was evaluated for prospective forecasting of later outcomes from earlier longitudinal multimodal observations. Compared with matched single-modality models and existing foundation-model baselines, multimodal LUMEN achieved the strongest performance for most outcomes, including general cognitive ability ($R^2=0.276$) and substance-use initiation (AUROC $=0.617$). For BMI, the LUMEN structural MRI encoder achieved the best performance ($R^2=0.378$). Exact Shapley attribution, leave-one-modality-out analysis, and demographic and socioeconomic sensitivity analyses further characterized modality contributions, robustness to missing inputs, and predictive information beyond measured covariates. We provides a unified longitudinal representation across imaging, wearable, and genomic data while accommodating incomplete modality and visit availability. Its combination of prospective prediction, modality attribution, missing-modality evaluation, and covariate-adjusted sensitivity analysis enables both predictive and interpretable assessment of heterogeneous longitudinal biomedical data.",
-   "source": "medrxiv"
-  },
-  {
-   "uid": "medrxiv:10.64898/2026.11.25.26369010",
-   "title": "Event-Proximity Organ Clocks in Humans Link Multi-organ Biology to Disease and Mortality",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26369010v1",
-   "authors": [
-    "WEN, J.",
-    "Chen, Y.",
-    "Song, Z.",
-    "Wu, Q.",
-    "McIlvain, G.",
-    "Zhou, X.",
-    "Yu, Z.",
-    "Payabvash, S.",
-    "Ibanez, A.",
-    "Zalesky, A.",
-    "Davatzikos, C.",
-    "Aisen, P.",
-    "Sperling, r.",
-    "Walker, K. A.",
-    "Simonsick, E. M.",
-    "Resnick, S. M.",
-    "Ferrucci, L."
-   ],
-   "label": "medRxiv doi:10.64898/2026.11.25.26369010 v1",
-   "primary_category": "health informatics",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Biological aging clock: a statistical model that predicts a measure of aging (often trained on chronological age) from biomarkers such as blood proteins or body scans.\n- Organ-specific imaging: scans (for example MRI) used to measure the size or features of individual organs.\n- Proteomics and metabolomics: large-scale measurements of proteins and small molecules in blood.\n- Mortality/event proximity: the idea of training a model to predict how soon a future event such as death will happen, rather than current age.\n- Prognostication: forecasting future health outcomes.\n- Longitudinal data: repeated measurements of the same people over time.\n- The abstract gives no sample sizes, cohort names, or effect sizes, so the strength of the evidence cannot be judged from this text alone.",
-    "difficulty": "research-level",
-    "one_liner": "Introduces EPOCH, a framework that trains organ- and omics-specific \"biological clocks\" on imaging, proteomic, and metabolomic data to estimate how close a person is to future mortality or disease onset, rather than to chronological age.",
-    "plain": "Biological age clocks estimate how old a body seems compared with its calendar age. This paper proposes a different kind of clock, trained to measure how near a person is to a future bad health event, such as death or the onset of a disease. The authors build these clocks from organ scans and blood-based protein and metabolite measurements, and report that they predict later disease onset and show links to genetic and clinical risk factors.",
-    "why": "If these clocks reliably add prognostic information beyond existing aging clocks, they could help flag people at risk for specific conditions and separate people who age quickly from those who are actually more vulnerable. The abstract presents the framework as complementary to existing clocks rather than a replacement, and the strength of these claims depends on validation details not included in the provided text."
-   },
-   "abstract": "Biological aging clocks1-7 have transformed aging research by quantifying individual variation in aging. However, these clocks are trained to estimate chronological age and therefore capture broad aging variance rather than direct biological proximity to adverse clinical events. Here, we introduce EPOCH (Event-Proximity Organ Clocks in Humans), a general framework that learns organ-and omics-specific signatures of proximity to future disease onset and mortality. We first develop mortality EPOCH clocks from organ-specific imaging, proteomic, and metabolomic features to model proximity to all-cause mortality. These clocks reveal a pervasive, interconnected whole-body genetic and clinical risk architecture linked to systemic disease endpoints. Critically, mortality EPOCH clocks outperform biological aging clocks in predicting future disease onset, while their complementary biology enables the joint modeling of aging resilience, such as individuals with advanced biological aging but unexpectedly low mortality vulnerability. Longitudinal mortality EPOCHs capture within-person longitudinal changes, with longitudinal changes providing information beyond baseline EPOCH. Finally, we demonstrate the broad applicability and generalizability of EPOCH through disease-specific clocks spanning neurodegenerative, respiratory, vascular, and cardiometabolic conditions. Together, EPOCH represents a scalable, organ-and modality-resolved biological clock framework that extends and complements, rather than replaces, existing biological aging clocks for adverse-event prognostication and whole-body modeling.",
    "source": "medrxiv"
   }
  ]

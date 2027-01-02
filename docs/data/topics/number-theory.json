@@ -1,7 +1,50 @@
 {
  "slug": "number-theory",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49784",
+   "title": "Explicit adelic index and local congruence bounds for abelian varieties of GL_2-type",
+   "url": "https://arxiv.org/abs/2612.49784",
+   "authors": [
+    "Junyun Chen"
+   ],
+   "label": "arXiv:2612.49784v1",
+   "primary_category": "math.NT",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Let $A$ be an abelian variety over a number field $K$ with $\\operatorname{End}_K(A)=\\operatorname{End}_{\\overline K}(A)=\\mathcal{O}_E$, where $E$ is a totally real field of degree $\\dim A$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Let $A$ be an abelian variety over a number field $K$ with $\\operatorname{End}_K(A)=\\operatorname{End}_{\\overline K}(A)=\\mathcal{O}_E$, where $E$ is a totally real field of degree $\\dim A$. We obtain an explicit upper bound for the index of the adelic Galois image in the group of integral $\\mathcal{O}_E$-linear automorphisms with scalar determinant. For each prime $\\ell$, including $\\ell=2$ and the primes ramified in $E$, we determine an explicit level at which the principal congruence subgroup of $\\mathrm{SL}_2(\\mathcal{O}_E\\otimes_{\\mathbb{Z}}\\mathbb{Z}_\\ell)$ lies in the closed derived group of the $\\ell$-adic image. The proof combines isogeny estimates with a study of commutators in the local Galois images. For elliptic curves without complex multiplication we improve Lombardo's local bounds at every prime.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50681",
+   "title": "Proofs of two conjectures on Ap\\'ery-like numbers $S_n$",
+   "url": "https://arxiv.org/abs/2612.50681",
+   "authors": [
+    "Yu-Tian Li",
+    "Zhi-Hong Sun"
+   ],
+   "label": "arXiv:2612.50681v1",
+   "primary_category": "math.NT",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We prove Conjectures 2.2 and 2.3 of Z.-H.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We prove Conjectures 2.2 and 2.3 of Z.-H. Sun on the Ap\\'ery-like numbers $S_n$ (\\emph{International Journal of Number Theory} \\textbf{13} (2017), 835--851). For primes $p\\equiv1,3\\pmod8$, we differentiate a terminating Watson identity and interpolate a polynomial modulo $p^2$ to express $S_{(p-1)/2}$ in terms of a known binomial sum. A two-digit expansion then gives the congruence for $S_{(p^2-1)/2}$ modulo $p^2$. For primes $p\\equiv5,7\\pmod8$, we prove $S_{(p^2-1)/2}\\equiv p^2\\pmod{p^3}$ by showing that every coefficient of an auxiliary polynomial is divisible by $p$. Delaygue's digit-divisibility theorem gives $p^r\\mid S_{(p^r-1)/2}$ for every integer $r\\ge1$.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.51196",
    "title": "Infinitely many primes of basic reduction for some abelian six-folds",
@@ -13,12 +56,12 @@
    "primary_category": "math.NT",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Let $E$ be an elliptic curve defined over a number field with at least one real embedding.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $E$ be an elliptic curve defined over a number field with at least one real embedding.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $E$ be an elliptic curve defined over a number field with at least one real embedding. Elkies proved, by a Euclid-style argument, that $E$ has infinitely many primes of supersingular reduction. Li, Mantovan, Pries, and Tang later extended this result to the family of smooth projective curves with affine equation $C_t: y^m=x(x-1)(x-t)$ for $m=5$, showing that the Jacobians of these curves have basic reduction at infinitely many primes. In this paper, we obtain the same result for the family where $m=7$. Note that while we adapt closely the methods of Li--Mantovan--Pries--Tang, we are able to retain our result not just for curves over $\\mathbb{Q}$ but for curves defined over a number field with at least one real embedding (subject to a mild technical condition), much in the spirit of Elkies's original proof.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "math.NT",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We study the distribution of modular forms on local deformation spaces of mod-$p$ Galois representations.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We study the distribution of modular forms on local deformation spaces of mod-$p$ Galois representations.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We study the distribution of modular forms on local deformation spaces of mod-$p$ Galois representations. We show an exact formula: the number of eigenforms on a component equals a weighted sum of the component's multiplicities along Breuil--M\\'ezard cycles, together with global seed data defined in low weight and small conductor. The analysis is based on commutative algebraic properties of patched modules. Applying the analysis to local analogues of patched modules, and using the recent proof of the ghost conjecture, we also prove a lower bound on the number of components on crystalline deformation spaces for local mod-$p$ Galois representations that are reducible and sufficiently generic. In the case of non-split reducible representations, our bound implies the number of formally smooth components grows linearly in terms of Hodge--Tate weights.",
    "source": "arxiv"
@@ -873,49 +916,6 @@
     "why": "Whether a polynomial equation has rational solutions is a central question in number theory, and the abstract ties the paper to a famous open problem. The abstract's claim that the conjecture was proved by OpenAI is unusual and should be checked against the source, since the text alone does not explain the proof or its verification."
    },
    "abstract": "We discuss conditional results on the Hasse principle obtained by Swinnerton-Dyer's method that became unconditional after the proof by OpenAI of the Birch and Swinnerton-Dyer conjecture for elliptic curves over Q of Selmer corank at most 1. The Hasse principle with the Brauer--Manin obstruction is established for explicit families of Kummer surfaces and quartic del Pezzo surfaces of Picard rank 1 over Q.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01601",
-   "title": "Moments of the number of integral points on quadratic twists of elliptic curves",
-   "url": "https://arxiv.org/abs/2612.01601",
-   "authors": [
-    "Seokhyun Choi"
-   ],
-   "label": "arXiv:2612.01601v1",
-   "primary_category": "math.NT",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Elliptic curve: a smooth cubic curve y^2 = x^3 + Ax + B, whose rational points form a finite-generated group.\n- Rational points and integral points: points with rational coordinates, and those with whole-number coordinates.\n- Quadratic twist: a related curve E_D obtained by rescaling by a number D; varying D gives a family.\n- Rank: the number of independent rational points of infinite order; rank zero and rank one are the simplest cases.\n- Analytic rank: a value from the L-function of the curve that is conjectured to equal the rank.\n- Moments: averages of a quantity raised to a fixed power, taken over a family.\n- Goldfeld's conjecture: a conjecture that in a typical quadratic twist family, half the curves have rank zero and half have rank one.\n- 2-torsion: points of order 2 on the curve; these are excluded in the unconditional result.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies moments of the number of integral points on the quadratic twists of a fixed elliptic curve over Q, proving that the analytic rank one contribution to each fixed moment vanishes in the limit, unconditionally for the family excluding rational 2-torsion and conditionally on Goldfeld's conjecture for the full family.",
-    "plain": "The paper looks at a family of curves built by rescaling one fixed curve with a number D, and asks how many whole-number points these curves have on average. It shows that the part of that average coming from curves with exactly one independent rational point (the \"analytic rank one\" part) goes to zero as the family grows. It also gives results about counting such points in given size ranges.",
-    "why": "Counting points on families of curves is a central theme in number theory, and results about averages over families bear on conjectures such as Goldfeld's about how often ranks are zero or one. The text does not say more about wider applications, so the wider significance is uncertain."
-   },
-   "abstract": "We study moments of the number of integral points on the quadratic twists $E_D : y^2=x^3+D^2Ax+D^3B$ of a fixed elliptic curve $E:y^2=x^3+Ax+B$ over $\\mathbb{Q}$. Excluding rational $2$-torsion points, we prove that the analytic rank one contribution to every fixed moment tends to zero. Under Goldfeld's conjecture, we prove the same conclusion over the full family. We also estimate moments of the number of integral points in prescribed height ranges.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02193",
-   "title": "L-functions from nothing",
-   "url": "https://arxiv.org/abs/2612.02193",
-   "authors": [
-    "Andrew R. Booker",
-    "Andrew V. Sutherland"
-   ],
-   "label": "arXiv:2612.02193v1",
-   "primary_category": "math.NT",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Rational numbers (Q): fractions; the setting for the problem.\n- Abelian surface: a two-dimensional geometric object (a higher-dimensional analogue of a torus) defined by polynomial equations.\n- Conductor: an integer that measures how much a object's arithmetic deviates from being \"nice\" at each prime; small conductor means simpler behaviour.\n- L-function: an infinite series built from counting solutions to equations modulo primes; it encodes arithmetic information about the object.\n- Good reduction outside {p}: the object's equations stay well-behaved modulo every prime except p.\n- Isogeny class: a group of objects that are related by maps preserving their arithmetic structure; counting classes avoids double-counting.\n- Modular: the L-function matches one coming from a modular form, a symmetric function on the complex plane.\n- Standard conjectures: widely believed but unproven statements the completeness results rely on.",
-    "difficulty": "research-level",
-    "one_liner": "The paper refines the Farmer–Koutsoliotas–Lemurell method for enumerating L-functions of abelian surfaces over Q with small conductor, giving a complete list up to conductor 1500 under standard conjectures and partial results up to 3125, including a proof that exactly two isogeny classes of modular abelian surfaces have good reduction outside {7}.",
-    "plain": "The paper is about cataloguing a specific family of mathematical objects, called L-functions, that are tied to two-dimensional shapes defined by polynomial equations over the rational numbers. The authors improve an existing computer-assisted search method and use it to list all such objects with a \"conductor\" (a number measuring how simple their arithmetic behaviour is) up to 1500, with partial coverage up to 3125. One specific result stated in the text is that exactly two such surfaces arise from modular forms and are unramified everywhere except at the prime 7.",
-    "why": "Lists like this are used to test and find patterns in conjectures about L-functions and modularity, which sit at the centre of modern number theory. The text does not say more specifically what follow-on work it feeds into, and the completeness claims depend on standard conjectures that are assumed rather than proven."
-   },
-   "abstract": "We make several improvements to the method of Farmer, Koutsoliotas, and Lemurell for enumerating L-functions associated to abelian surfaces over Q of small conductor. Subject to standard conjectures, we provide a complete enumeration for all conductors N <= 1500, and partial results for some N as large as 3125. In particular, we prove that there are exactly two isogeny classes of modular abelian surfaces with good reduction outside of {7}.",
    "source": "arxiv"
   }
  ]

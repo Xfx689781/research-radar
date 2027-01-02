@@ -1,7 +1,63 @@
 {
  "slug": "audio-speech",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.51085",
+   "title": "Interaction Models: Foundations, Advances, and Opportunities",
+   "url": "https://arxiv.org/abs/2612.51085",
+   "authors": [
+    "Chengbin Liang",
+    "Borui Kang",
+    "Jianan Shi",
+    "Yukun Cui",
+    "Yueran Zhong",
+    "Chunxun Zhang",
+    "Qizhen Wang",
+    "Hangjie Yuan",
+    "Zixiang Zhao",
+    "Qi Zhu",
+    "Zhijin Qin",
+    "Tao Feng",
+    "Minlie Huang"
+   ],
+   "label": "arXiv:2612.51085v1",
+   "primary_category": "eess.AS",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Real-time interaction requires models to continuously process incoming information and adapt their behavior even while speaking or executing tasks.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Real-time interaction requires models to continuously process incoming information and adapt their behavior even while speaking or executing tasks. Full-duplex interaction provides the foundation for this capability and raises a central question: When and how should new information influence what a model says and does? Research addressing this question remains fragmented across speech, multimodal, and agentic interaction. This survey brings these research directions together through the unifying lens of full-duplex interaction. The discussion begins with full-duplex speech interaction, examining how models listen while speaking and dynamically manage conversational turns. It then turns to audiovisual perception and generation, which extend the ways models interpret user intentions and express feedback. Agentic interaction goes a step further, enabling models to coordinate ongoing dialogue with task execution as user intentions and task states evolve. Across these settings, we systematically review the underlying architectures, representations, data construction strategies, and training paradigms. An analysis of existing datasets and benchmarks further assesses how well current evaluation protocols capture the temporal dynamics of real-world interaction. Finally, we identify open challenges and outline future research directions toward more natural and proactive real-time interaction and sustained human-AI collaboration.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49651",
+   "title": "How Much of the Teacher Survives? Student Capacity and Transfer Data in Distilling Anti-Spoofing Capability from XLS-R",
+   "url": "https://arxiv.org/abs/2612.49651",
+   "authors": [
+    "Jaskirat Sudan",
+    "Surya Subramani",
+    "Hafiz Malik"
+   ],
+   "label": "arXiv:2612.49651v1",
+   "primary_category": "eess.AS",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Large self-supervised speech models learn general-purpose representations that, although never trained on spoofed audio, support strong audio deepfake detection.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Large self-supervised speech models learn general-purpose representations that, although never trained on spoofed audio, support strong audio deepfake detection. It remains unclear how much of this anti-spoofing capability can be distilled into substantially smaller models. We study this question through task-agnostic representational knowledge distillation from a frozen XLS-R 1B teacher into five controlled XLS-R-style students of 25M to 315M parameters, varying the amount of unique transfer speech from 50 to 978 h under a fixed teacher-supervision budget. Measured as the EER gap to the teacher under an identical frozen linear probe on five anti-spoofing benchmarks, student capacity dominates: the mean gap shrinks from 4.6 to 2.1 percentage points between 47M and 315M parameters under this budget, while twentyfold more unique speech changes it by at most 1.2 points. The residual gap is benchmark-dependent: the largest student comes within about half a point of the teacher on ASVspoof 2019 LA and matches it on In-the-Wild, but remains 3 to 6 points behind on ASVspoof 2021 DF and ASVspoof 5, the two benchmarks on which its representations of spoofed audio are least faithful to the teacher.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49410",
    "title": "Robust Streaming ASR with Decoupled Separation and Recognition",
@@ -16,12 +72,12 @@
    "primary_category": "cs.SD",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Real-time speech transcription that is robust to background noise, room reverberation, and interfering speakers is critical for many real-world automatic speech recognition (ASR) applications.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Real-time speech transcription that is robust to background noise, room reverberation, and interfering speakers is critical for many real-world automatic speech recognition (ASR) applications.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Real-time speech transcription that is robust to background noise, room reverberation, and interfering speakers is critical for many real-world automatic speech recognition (ASR) applications. To address these interferences, multi-condition training (MCT) is commonly employed for training an ASR model, but it requires large-scale training data and degrades recognition performance on clean speech. In this work, we propose a decoupled framework that leverages an online speech separation frontend, and a streaming ASR backend trained only on clean speech, for robust streaming ASR. We benchmark the proposed approach on LibriSpeech, CHiME-4, and LibriCSS datasets, and demonstrate that the decoupled framework consistently outperforms the MCT-based baselines for streaming ASR. Our approach is also shown to generalize to large pre-trained speech models, offering a modular approach for robust streaming ASR that avoids task-specific re-training and MCT.",
    "source": "arxiv"
@@ -45,12 +101,12 @@
    "primary_category": "cs.SD",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "In underwater acoustic sensing, existing methods typically map recorded signals directly to decisions or confidence scores, offering limited insight into the physical evidence behind their outputs.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In underwater acoustic sensing, existing methods typically map recorded signals directly to decisions or confidence scores, offering limited insight into the physical evidence behind their outputs.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In underwater acoustic sensing, existing methods typically map recorded signals directly to decisions or confidence scores, offering limited insight into the physical evidence behind their outputs. The companion Parts I and II establish a sensing framework from signals to evidence with large language models (LLMs) at a single node. Distributed sensor networks further provide complementary views, yet limited communication bandwidth precludes transmitting raw waveforms or dense feature maps. Drawing on task-oriented semantic communication, we propose a cooperative sensing framework in which each node sends a compact semantic message containing physical anchors and learned spectral tokens. The anchors retain local estimates of bearing, received level, and characteristic frequencies in explicit physical units, while the tokens encode peak shapes and spectral structures that help the receiver assess the reliability of these estimates. At the fusion center, a physical knowledge base of node locations and sound propagation aligns the messages into cross-node evidence and forms candidate target positions and source parameters. An LLM then performs semantic fusion over the cross-node evidence and the evidence from individual nodes, weighing consistency across viewpoints against local ambiguities to infer target presence and physical attributes. Experiments in simulated ocean environments under varying noise conditions demonstrate that cooperative sensing with semantic fusion consistently improves target detection, localization, and attribute estimation over single-node sensing and, at the same message length, improves localization and machinery frequency estimation over physical descriptors alone.",
    "source": "arxiv"
@@ -1020,58 +1076,6 @@
     "why": "It is a concrete example of how small languages with little labeled speech data might get usable voice synthesis by building on existing pretrained models rather than training from scratch. The text is a single project report with a small listening test, so its results show feasibility rather than a general advance, and the authors themselves flag reference-audio quality, pronunciation, and reproducibility of evaluation as open issues."
    },
    "abstract": "Pretrained speech synthesis models offer a practical foundation for extending text-to-speech (TTS) to languages with limited paired speech and training resources. We present Swarlekha, a Nepali adaptation of Resemble AI's Chatterbox that combines a custom Devanagari byte-pair tokenizer with rank-8 low-rank adaptation of its T3 speech-token predictor. The speaker encoder, acoustic generator, and vocoder retain their pretrained weights. Corpus preparation uses publicly available Nepali audio and the accompanying transcriptions from OpenSLR, with audio standardization, voice activity detection, segmentation, and manifest construction. The training and validation splits contain 9,213 and 484 utterances, respectively, with mean durations of 3.52 and 3.55 seconds. Training uses FP16, a microbatch size of one, and 16-step gradient accumulation. The run exceeds 60 hours and ends at 35,900 of 50,000 planned steps, with the best validation loss of 2.1919 obtained at step 35,000. A listening evaluation with 30 usable responses yields a composite mean opinion score of 4.09/5 across naturalness, pronunciation, audio quality, and speaker similarity. Objective evaluation yields speaker embedding cosine similarity of 0.92, fundamental-frequency RMSE of 6.68 Hz, and pitch correlation of 0.93. A web application integrates Nepali and English synthesis pathways with reference-audio input, progress updates, playback, and download. The findings support the practical feasibility of adapting a pretrained speech-token pipeline for Nepali under constrained compute, while highlighting reference quality, pronunciation, and evaluation reproducibility as priorities for further work.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01470",
-   "title": "Speaker Separation via Audio Language Modeling",
-   "url": "https://arxiv.org/abs/2612.01470",
-   "authors": [
-    "Luca A. Lanzend\\\"orfer",
-    "Constantin Pinkl",
-    "Florian Gr\\\"otschla",
-    "Roger Wattenhofer"
-   ],
-   "label": "arXiv:2612.01470v1",
-   "primary_category": "cs.SD",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Speaker separation: splitting a mixed recording into one clean audio track per speaker.\n- Diarization: working out who spoke when, without necessarily separating the audio.\n- Audio tokens (codec tokens): short discrete codes that compress audio into a sequence of symbols, similar to words for sound.\n- Causal language model: a model that generates a sequence one step at a time, each step depending only on earlier steps.\n- Supervised fine-tuning: further training on example inputs paired with correct outputs.\n- Spectral representations: the older approach of describing audio as continuous frequency-based values.\n- LibriCSS and CallHome: standard benchmark datasets for overlapping-speech and phone-call speech.",
-    "difficulty": "research-level",
-    "one_liner": "LlaSep applies a causal language model over discrete audio codec tokens to generate separate per-speaker token streams from a mixed-speech recording, conditioned on the mixture and pretrained speech-encoder features, and reports competitive separation and diarization on LibriCSS and CallHome.",
-    "plain": "When several people talk at once, a recording becomes a tangle of overlapping voices, and the task is to pull apart who said what. This paper proposes LlaSep, which treats the job like text generation: the mixed audio is converted into a sequence of compact digital \"audio tokens,\" and a language model writes out a separate token stream for each speaker. The authors report that it performs competitively on separation and speaker-labeling tests and produces noticeably higher audio quality than earlier methods.",
-    "why": "It suggests that the same kind of sequence modeling behind modern chatbots could be used for audio tasks like separating overlapping speech, rather than relying on specialized signal-processing parts. The text does not show how far this generalizes beyond the two benchmarks it reports, so its broader value remains an open question."
-   },
-   "abstract": "We propose LlaSep, an autoregressive approach for speaker separation. LlaSep uses discrete audio tokens with a causal language model to generatively separate mixed speech signals. Unlike existing methods that rely on continuous spectral representations and task-specific components our system operates entirely in the discrete token domain. LlaSep generates per-speaker codec token streams in a single decoding pass, conditioned on the tokenized mixture and semantic features from a pretrained speech encoder. LlaSep is trained via supervised fine-tuning on ground-truth speaker tokens from a large-scale synthetic multilingual conversation dataset spanning seven languages and 15k hours. Evaluation on LibriCSS and CallHome demonstrates competitive separation and diarization performance and substantially higher audio quality compared to previous baselines, demonstrating that token-level language modeling is a viable paradigm for multi-speaker speech processing.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00824",
-   "title": "UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis",
-   "url": "https://arxiv.org/abs/2612.00824",
-   "authors": [
-    "Joonyong Park",
-    "Hounsu Kim",
-    "Yoonjeong Park",
-    "Ryota Kawamatsu",
-    "Wataru Nakata",
-    "Yuki Saito",
-    "Satoru Fukayama",
-    "Juhan Nam"
-   ],
-   "label": "arXiv:2612.00824v1",
-   "primary_category": "cs.SD",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Text-to-speech (TTS): software that turns written text into spoken audio.\n- MOS (Mean Opinion Score): an average listener rating, usually on a 1 to 5 scale; \"qMOS\" is the quality rating and \"eMOS\" is the rating of how well the emotion matches the intended one.\n- Automatic MOS predictors: models trained to imitate human ratings without new listening tests.\n- Valence, arousal, dominance: standard psychology dimensions describing emotion (pleasant versus unpleasant, calm versus excited, and feeling in control versus not).\n- Multi-task model: one network trained to predict several related targets at once.\n- VoiceMOS Challenge: a community competition benchmarking automatic speech quality prediction.\n- emotion2vec+: a pretrained model for emotion in speech, used here as a comparison.\n- Rank correlation: a measure of how well predicted orderings match human orderings.",
-    "difficulty": "research-level",
-    "one_liner": "UTMOST is a single multi-task predictor that scores emotional text-to-speech samples for overall quality (qMOS), emotion similarity to an intended emotion (eMOS), valence, arousal, dominance, and perceived emotion category, consolidating a VoiceMOS Challenge 2026 Track 2 system.",
-    "plain": "Researchers building computer voices that sound emotional need to know two things about each clip: whether it sounds good, and whether it conveys the emotion it was meant to. People usually answer these questions through listening tests, which are slow and costly. This paper presents UTMOST, one model that predicts both kinds of listener ratings, plus the emotional dimensions and emotion label a listener would hear, from a single recording.",
-    "why": "Automatic predictors have mostly covered sound quality, so a tool that also estimates how well a synthetic voice conveys emotion could make evaluation of emotional speech cheaper and faster. The text reports competitive results against baselines and public predictors, but the evidence comes from a challenge setting and the authors' own comparisons, so its wider usefulness is not yet established."
-   },
-   "abstract": "Subjective evaluation of emotional speech synthesis rates two properties of each sample: its quality and how well it conveys the intended emotion. However, no automatic predictor has covered the second property. This paper presents UTMOST, a single model that returns quality MOS (qMOS), emotion-similarity MOS (eMOS), valence, arousal, dominance, and the perceived emotion category of the input speech. The UTMOST model originates from our T02 system for Track 2 of the VoiceMOS Challenge 2026, which achieved the highest utterance-level rank correlation among submitted systems for both required metrics, qMOS and eMOS. UTMOST consolidates this multi-model system into one model trained on the full training set, with comparable predictive performance. UTMOST outperforms the official qMOS baseline on the challenge evaluation set and five public MOS predictors on the development set, while remaining competitive on general English and Spanish TTS corpora. On the challenge evaluation set, it also outperforms emotion2vec+ in perceived-emotion classification and predicts listener-rated emotion similarity more accurately than an emotion2vec+-based category-probability proxy. We release UTMOST and the T02 system at https://github.com/sarulab-speech/UTMOST.",
    "source": "arxiv"
   }
  ]

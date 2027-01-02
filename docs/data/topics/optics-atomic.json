@@ -1,7 +1,57 @@
 {
  "slug": "optics-atomic",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49887",
+   "title": "Flat optics-enabled miniaturized direct laser writing for sub-200 nm nanofabrication",
+   "url": "https://arxiv.org/abs/2612.49887",
+   "authors": [
+    "Shubham Meena",
+    "U Abinash Patro",
+    "Sanshrey Keshri",
+    "Santanu Mandal",
+    "Aravind Yelashetty",
+    "Junyeob Song",
+    "Wenqi Zhu",
+    "Amit Agrawal",
+    "Tapajyoti Das Gupta"
+   ],
+   "label": "arXiv:2612.49887v1",
+   "primary_category": "physics.optics",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Direct laser writing (DLW) typically relies on bulky refractive optics and complex laser architectures for sub-wavelength patterning, limiting the miniaturization and portability of high-resolution nanofabrication systems.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Direct laser writing (DLW) typically relies on bulky refractive optics and complex laser architectures for sub-wavelength patterning, limiting the miniaturization and portability of high-resolution nanofabrication systems. Alternatively, planar flat optics offer compact, aberration-corrected wavefront control and have the potential to fundamentally replace these complex optical assemblies while preserving high-resolution nanofabrication. Thus far, however, existing flat-optics-enabled laser writing approaches have largely relied on bulky femtosecond laser sources, metalens arrays, or have been restricted to microscale writing fields, limiting their simplicity, scalability, and practical applicability. Here, we demonstrate a metalens-enabled single-photon-based miniaturized DLW platform in which a dielectric metalens (NA 0.707) paired with a 405 nm laser diode yields a compact lithography platform with a total optical footprint of only 9 x 9 cm2, while delivering subwavelength-dimension patterning with feature sizes down to 185 nm and a minimum gap of 192 nm between written structures. The platform also enables the fabrication of high-aspect-ratio structures with aspect ratios up to 1:9, while maintaining uniform patterning over millimeter-scale areas. To demonstrate its versatility, the platform is used to fabricate a diverse range of polymer micro- and nanostructures, including metasurfaces, diffraction gratings, diffractive optical elements, high-aspect-ratio structures, and micro-ring resonator structures with sub-200 nm coupling gaps. Beyond enabling system miniaturization, this work establishes flat optics as a practical optical architecture for subwavelength single-photon laser nanomanufacturing, providing a pathway towards a compact, programmable, and portable fabrication tool for rapid prototyping of micro- and nano-photonic, microfluidic, biosensing, and other structures.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49437",
+   "title": "The Abbe limit and optical super-resolution",
+   "url": "https://arxiv.org/abs/2612.49437",
+   "authors": [
+    "Aleksei Zheltikov"
+   ],
+   "label": "arXiv:2612.49437v1",
+   "primary_category": "physics.optics",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "The celebrated Abbe limit constrains the spatial-frequency passband of diffraction-limited imaging systems, but does not by itself set a universal lower bound on spatial resolution.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The celebrated Abbe limit constrains the spatial-frequency passband of diffraction-limited imaging systems, but does not by itself set a universal lower bound on spatial resolution. Here, we show that, for a broad class of imaging settings, the lower bound on spatial resolution can be expressed in a physically insightful form as a product of the Abbe length and an inverse-sine function of a dimensionless scaling parameter that depends on the spatial distribution and individual brightness of imaged objects, imaging protocols and resources, statistics of noise, and desired imaging confidence. This solution provides means to quantify super-resolution and identify resources needed for super-resolving imaging and establishes the role of the Abbe limit as an important, yet not the only factor behind spatial resolution, offering a quantitative framework for assessing the extent to which the Abbe limit can be surpassed in a given imaging setting.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50473",
    "title": "Time-resolved core-resonant self-diffraction spectroscopy: a perspective",
@@ -23,12 +73,12 @@
    "primary_category": "physics.optics",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Core-resonant self-diffraction (SD) spectroscopy at extreme ultraviolet wavelengths was recently reported as a novel and promising spectroscopic tool.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Core-resonant self-diffraction (SD) spectroscopy at extreme ultraviolet wavelengths was recently reported as a novel and promising spectroscopic tool.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Core-resonant self-diffraction (SD) spectroscopy at extreme ultraviolet wavelengths was recently reported as a novel and promising spectroscopic tool. Here we propose its time-resolved extension, in which the delay between the two pulses probes the coherence of core excitations. As a first test, we report time-resolved SD traces at the Fe M2,3 edge. The traces are dominated by the pulse autocorrelation but show an asymmetry that arises from both the experimental geometry and the material response. Building on this analysis, we identify the requirements to isolate the material response and the constraints that phase matching, absorption and pulse-front tilt impose when moving to shorter pulses and to soft and hard X-rays. This defines a route towards resonant X-ray photon echo, which would distinguish homogeneous from inhomogeneous broadening at core resonances, a distinction inaccessible to linear spectroscopy.",
    "source": "arxiv"
@@ -51,12 +101,12 @@
    "primary_category": "physics.optics",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Strong-field and attosecond physics are entering a regime in which the quantum statistics of light can influence the nonlinear response of matter as profoundly as its mean intensity.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Strong-field and attosecond physics are entering a regime in which the quantum statistics of light can influence the nonlinear response of matter as profoundly as its mean intensity.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Strong-field and attosecond physics are entering a regime in which the quantum statistics of light can influence the nonlinear response of matter as profoundly as its mean intensity. Here we introduce \\uq{}, an open-source Python library that bridges quantum optics, strong-field matter dynamics, emission, and detection within a unified computational framework, with explicit assessments of numerical convergence and model validity. Using bright squeezed vacuum, we show how the interplay between photon fluctuations and nonlinear matter dynamics yields enhanced harmonic bunching, conditional photon statistics, and model-dependent suppression of the harmonic plateau. Remarkably, in two-band calculations for ZnO at one-fifth of the critical-density intensity, the \\fSolShotsBeyond\\% of shots exceeding the critical-density field account for a fraction \\fSolShareNc{} of the above-gap interband yield, revealing how rare fluctuations can dominate observables beyond conventional models' validity. With \\nChecks{} validation checks, including \\fEvIcPass{} independent-code comparisons and \\nEvRD{} checks based on experimental data, \\uq{} establishes a reproducible platform for exploring quantum-driven nonlinear phenomena and guiding a new generation of strong-field and attosecond experiments.",
    "source": "arxiv"
@@ -1038,65 +1088,6 @@
     "why": "Making frequency-locking work on a photonic chip could shrink laser systems used in metrology and quantum sensing. The text says the residual wobble meets the stability requirements for high-precision sideband locking, but it does not show a full end-to-end sensing or clock demonstration, so the practical impact is still to be tested."
    },
    "abstract": "Photonic integrated laser sources offer a compact, scalable platform for precision metrology and quantum sensing. In many cases this requires stabilising their emission to frequency references via sideband modulation techniques such as Pound-Drever-Hall and frequency modulation spectroscopy. Here, we present a fully integrated modulation scheme that synthesises stable sidebands via injection current modulation of semiconductor gain material whilst suppressing residual amplitude modulation (RAM). Utilising an integrated master-oscillator power-amplifier laser, this approach exploits amplitude and frequency modulation responses of the laser and amplifier that are asymmetric in phase and/or magnitude to dynamically cancel RAM. Applying this technique to a GaAs-on-SiN platform, we actively suppress intrinsic RAM by 39 dB at 10 MHz, achieving a RAM index of 10 ppm and a fractional RAM instability of $2.4 \\times 10^{-7}$. This active, chip-scale RAM reduction scheme meets the stringent RAM instability requirements for high-precision sideband locking.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00883",
-   "title": "Single-pixel computational spectroscopy via reconfigurable multimode-fiber encoding",
-   "url": "https://arxiv.org/abs/2612.00883",
-   "authors": [
-    "Dongxu Zhu",
-    "Sen Geng",
-    "Yuanhao Li",
-    "Maohan Li",
-    "Cong Jiang",
-    "Zheng Hu",
-    "Rui Zhu",
-    "Xiangze Ma",
-    "Xiuxiu Zhang",
-    "Zhuoren Wan",
-    "Ming Yan",
-    "Heping Zeng"
-   ],
-   "label": "arXiv:2612.00883v1",
-   "primary_category": "physics.optics",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Spectroscopy: measuring how much light is absorbed or transmitted at each wavelength (color), which reveals what a material or gas is made of.\n- Single-pixel detection: using one light sensor rather than a camera-like array, with the scene or spectrum encoded through a series of patterns and then computationally decoded.\n- Multimode fiber: an optical fiber wide enough to carry many light paths (modes) at once; each mode responds differently to wavelength.\n- Correlation width: roughly the smallest wavelength difference over which the fiber's response pattern stays similar; resolving features below it is the \"super-resolution\" claim.\n- Picometer: one trillionth of a meter; 0.24 pm is a tiny wavelength shift, corresponding to about 30 MHz in frequency at this wavelength range.\n- Residual standard deviation: a measure of how far the reconstructed spectrum deviates from the reference, here reported as below 8%.",
-    "difficulty": "research-level",
-    "one_liner": "A single-pixel spectrometer that reconfigures modal excitation in a multimode fiber to encode wavelength-dependent patterns, enabling computational reconstruction of broadband spectra and sub-correlation-width resolution of closely spaced laser lines.",
-    "plain": "This paper describes a way to measure the colors of light using a single light detector instead of an array of many. The team sends light through a multimode optical fiber, changes how that light is excited inside the fiber, and records how much light gets through each time. A computer then rebuilds the spectrum from these recordings. They report reconstructing a 60 nm-wide band using only 2.5% of the available settings, and separating two laser lines about 0.24 picometers apart.",
-    "why": "The work reports measuring spectral detail finer than the fiber's own correlation width, which is a notable resolution result for a single-detector design. Its practical reach beyond the lab (for example in molecular spectroscopy or remote sensing) is not established in the text."
-   },
-   "abstract": "Single-pixel computational spectroscopy offers a powerful approach to molecular spectroscopy and remote sensing, yet achieving sub-picometer spectral resolution remains challenging. Here, we demonstrate single-pixel computational spectroscopy with sub-correlation-width super-resolution enabled by reconfigurable multimode-fiber (MMF) encoding. By reconfiguring the modal excitation while maintaining a fixed projection onto a single-mode fiber, we generate diverse wavelength-dependent intensity responses that serve as encoding patterns for computational spectral reconstruction. In a broadband configuration, we reconstruct spectra spanning 60 nm (1540-1600 nm) using only 2.5% of the available modulation states, with a residual standard deviation below 8%. In a separate high-resolution configuration, we track single-frequency laser shifts in 2 MHz increments and resolve two spectral lines separated by 30 MHz (0.24 pm), corresponding to approximately half the nominal MMF correlation width. These results demonstrate both broadband spectral reconstruction and sub-correlation-width resolution in a single-pixel architecture, offering a versatile approach to high-resolution computational spectroscopy.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00620",
-   "title": "A zero-dead-time optical lattice clock with continuously renewed atoms",
-   "url": "https://arxiv.org/abs/2612.00620",
-   "authors": [
-    "Ryoto Takeuchi",
-    "Koki Nishida",
-    "Shigenori Tsuji",
-    "Shoichi Okaba",
-    "Ichiro Ushijima",
-    "Masao Takamoto",
-    "Hidetoshi Katori"
-   ],
-   "label": "arXiv:2612.00620v1",
-   "primary_category": "physics.atom-ph",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Optical clock: uses the frequency of light absorbed by atoms (here strontium) as a very steady timekeeper.\n- Optical lattice: a standing light pattern that holds atoms in place, like an egg tray of light.\n- Fractional frequency instability: how much the measured frequency wobbles, as a fraction of the total; 10^-18 is extremely small.\n- Dick effect: errors caused by laser noise during the gaps when the atoms are not being probed.\n- Dead time: the idle period between measurements in which the laser is not corrected.\n- Ramsey fringes: interference patterns from two light pulses separated in time, used to pin down the atomic frequency.\n- Flicker floor: a noise level that does not average down further with longer measurement time.\n- Two isotopes: 88Sr is used for transport and stabilisation; 87Sr provides the independent clock transition.",
-    "difficulty": "research-level",
-    "one_liner": "A two-zone optical lattice clock in which a moving lattice transports 88Sr atoms past interrogation and detection regions, so a continuously renewed atom stream steers the clock laser with no dead time, and the stabilised laser resolves Ramsey fringes on an independent 87Sr transition.",
-    "plain": "Atomic clocks keep time by locking a laser to the vibration frequency of atoms, but in most designs the atoms are prepared, probed and read out one batch at a time, leaving gaps when the laser is not being checked. This paper describes a clock where a moving beam of light carries a continuous stream of strontium atoms through the measurement steps, so the laser gets feedback without those gaps. The authors report a stability of 5 parts in 10^18 after a few hundred seconds, and a laser noise floor of 1 part in 10^15 at higher transport speed.",
-    "why": "Gaps between measurements let laser noise leak into clock errors (the Dick effect), so removing them is a known route to better clocks. The text suggests the approach could enable compact clocks with centimetre-scale reference cavities aiming for 10^-18 stability, but that is a stated target, not a demonstrated result."
-   },
-   "abstract": "Optical clocks use atomic transitions to control laser frequency and resolve fractional frequency shifts at the $10^{-18}$ level, enabling precision tests and gravitational sensing. Their performance relies on an ultrastable laser preserving phase between atomic measurements. In conventional optical lattice clocks, atoms are prepared, interrogated and detected serially in time; the gaps alias laser noise through the Dick effect. Existing zero-dead-time clocks fill these gaps by alternating between independently prepared ensembles. Longitudinal interrogation of transported atoms offers a single-stream alternative, but its ability to stabilise a clock laser has not been demonstrated. Here we show that a moving optical lattice maps the clock sequence from time into space, providing uninterrupted feedback from a continuously renewed stream of $^{88}\\mathrm{Sr}$ atoms. The stabilised light resolves Ramsey fringes with a 12-s dark time on an independent $^{87}\\mathrm{Sr}$ clock transition and reaches a fractional comparison instability of $5\\times10^{-18}$ after a few hundred seconds. At higher transport speed, feedback suppresses added laser noise with a $1\\times10^{-15}$ flicker floor. These modes demonstrate the complementary functions of a two-zone clock: narrow-linewidth frequency discrimination and rapid stabilisation. Together, these results provide an experimental blueprint for compact optical clocks targeting $10^{-18}$-level stability using centimetre-scale reference cavities.",
    "source": "arxiv"
   }
  ]

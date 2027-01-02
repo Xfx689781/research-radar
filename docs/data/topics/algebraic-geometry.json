@@ -1,7 +1,53 @@
 {
  "slug": "algebraic-geometry",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50584",
+   "title": "Categories of matrix factorizations for (-1)-shifted potentials",
+   "url": "https://arxiv.org/abs/2612.50584",
+   "authors": [
+    "Artan Sheshmani",
+    "Angel Toledo",
+    "Shing-Tung Yau"
+   ],
+   "label": "arXiv:2612.50584v1",
+   "primary_category": "math.AG",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We construct a derived dg-category of matrix factorizations associated to an affine derived scheme Spec(A) and a cohomology class $f\\in H^{-1}(A)$.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We construct a derived dg-category of matrix factorizations associated to an affine derived scheme Spec(A) and a cohomology class $f\\in H^{-1}(A)$. We then prove an equivalence between a quotient of this dg-category and the affine singularity category of To\\\"en--Vezzosi, in the style of Orlov's theorem relating matrix factorizations and singularity categories for classical affine Landau--Ginzburg models.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50888",
+   "title": "Hyperbolicity of moduli spaces of $K$-trivial varieties in positive characteristic",
+   "url": "https://arxiv.org/abs/2612.50888",
+   "authors": [
+    "Jefferson Baudin",
+    "Zsolt Patakfalvi",
+    "Yang Zhang"
+   ],
+   "label": "arXiv:2612.50888v1",
+   "primary_category": "math.AG",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We show that any smooth projective family $f \\colon X \\to Y$ of varieties with trivial canonical bundle over a smooth projective base $Y$ over an algebraically closed field of positive characteristic is isotrivial, provided that there exists a fiber $X_y$ satisfying $H^{\\mathrm{dim}(X_y)}(X_y, W\\mat…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We show that any smooth projective family $f \\colon X \\to Y$ of varieties with trivial canonical bundle over a smooth projective base $Y$ over an algebraically closed field of positive characteristic is isotrivial, provided that there exists a fiber $X_y$ satisfying $H^{\\mathrm{dim}(X_y)}(X_y, W\\mathcal{O}_{X_y, \\mathbb{Q}}) \\neq 0$, and either $Y$ has virtually solvable fundamental group, or satisfies $\\mu_{\\max}(\\Omega^1_Y) \\leq 0$. This result is sharp in the sense that, for example, the excluded loci in the moduli spaces of principally polarized abelian varieties are covered by $\\mathbb{P}^1$'s, which give non-isotrivial families even after forgetting the polarization (and there is a similar result for K3 surfaces too). Also, the assumptions on the base are close to some of the best known results in characteristic zero, and hence believed to be close to optimal. During the proof, we also show that any $F$-isocrystal over a smooth projective variety $Y$ with $\\mu_{\\max}(\\Omega^1_Y) \\leq 0$ has constant slopes, generalizing results of Tsuzuki and d'Addezio on abelian varieties.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49442",
    "title": "K-stability of moduli spaces of rank-two bundles over curves",
@@ -14,12 +60,12 @@
    "primary_category": "math.AG",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Let $C$ be a smooth complex projective curve of genus at least three and $L$ be a line bundle on $C$ of odd degree.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $C$ be a smooth complex projective curve of genus at least three and $L$ be a line bundle on $C$ of odd degree.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $C$ be a smooth complex projective curve of genus at least three and $L$ be a line bundle on $C$ of odd degree. We prove that the moduli space $X=SU_C(2,L)$ of stable rank-two vector bundles on $C$ with determinant $L$ is K-stable.",
    "source": "arxiv"
@@ -35,12 +81,12 @@
    "primary_category": "math.AG",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Let $k$ be an arbitrary field with separable closure $\\ks$ and $\\Gal=\\Gal(\\ks/k)$.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Let $k$ be an arbitrary field with separable closure $\\ks$ and $\\Gal=\\Gal(\\ks/k)$.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Let $k$ be an arbitrary field with separable closure $\\ks$ and $\\Gal=\\Gal(\\ks/k)$. For a finite quiver $Q$, a dimension vector $d$ and a stability parameter $\\theta$, King's moduli space $\\cM^{\\theta\\text{-}ss}_{Q,d}$ of semistable representations acquires $k$-forms from two independent sources: a Galois action permuting the vertices and arrows of $Q$, and a Galois twist of the coefficients by a Brauer class, as studied by Hoskins and Schaffhauser. We assemble both into a single twisting group $\\sA=\\Gbar_{Q,d}\\rtimes\\Aut(Q,d,\\theta)$ and prove that for \\emph{every} twist $c\\in Z^1(\\Gal,\\sA(\\ks))$ with nonempty semistable locus the $k$-form $M_c$ is $k$-unirational. We then bound the Brauer class of the generic $\\Gbar_c$-torsor, and show that $M_c$ is stably $k$-rational when that torsor is split. Over the rational function field $k=t(x)$ the quiver twists become branched covers of $\\bbP^1_t$, parametrised by a Hurwitz space, and specialisation at a rational point of $\\bbP^1_t$ recovers the forms of pure quiver type over $t$. For the $n$-subspace quiver with $d=(m,\\dots,m;r)$ the moduli space is the GIT quotient $M(m,r,n)=\\Gr(m,r)^n/\\!\\!/\\PGL_r$ of configurations of points in $\\bbP^{r-1}$, and for $(m,r)=(1,2)$ the space $\\overline{M}_{0,n}$ of Florence--Reichstein.",
    "source": "arxiv"
@@ -863,48 +909,6 @@
     "why": "The text gives a proof of a named conjecture by two different routes, which is what makes it notable for specialists. Its connection to wider areas (such as enumerative counts of curves or mirror symmetry) is not stated in the text, so I cannot say more than that."
    },
    "abstract": "Let $\\beta$ be a nonzero effective divisor class on a smooth complex del Pezzo surface $S$, and put $w=(-K_S)\\cdot\\beta$. We give two sheaf-theoretic proofs that the Poincar\\'e polynomial of the moduli space $M_{\\beta,1}$ of stable pure one-dimensional sheaves of class $\\beta$ and Euler characteristic one is divisible by $1+q+\\cdots+q^{w-1}$. When $M_{\\beta,1}$ is nonempty, the quotient is palindromic of degree $2p_a(\\beta)$ and has nonnegative coefficients. The first proof uses Bridgeland wall-crossing on $S$ from an empty chamber and induction on the discriminant, yielding divisibility for every Euler characteristic coprime to $w$. The second proof uses a relative Fourier--Mukai transform on a rational elliptic surface. Cyclic permutation in the blowup formula forces vanishing at every nontrivial $w$-th root of unity and wall-crossing preserves these zeros as the polarization varies.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02266",
-   "title": "Finite generation of Cox rings of Kontsevich spaces of rational quartics",
-   "url": "https://arxiv.org/abs/2612.02266",
-   "authors": [
-    "Alex Massarenti"
-   ],
-   "label": "arXiv:2612.02266v1",
-   "primary_category": "math.AG",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Moduli space: a space whose points each represent a geometric object of a given type (here, rational curves of degree 4 in projective space P^r).\n- Projective space P^r: the standard space of lines, planes and higher analogues used in geometry.\n- Rational curve: a curve that can be parametrized by a single rational function; degree 4 means it has degree 4 in the ambient space.\n- Cox ring: an algebraic ring built from a variety that encodes its divisors and symmetries; a variety is studied through it.\n- Finitely generated: the ring can be built from a finite list of elements.\n- Mori dream space: a variety whose Cox ring is finitely generated, so its birational behaviour is well-controlled.\n- Fano type and log terminal singularities: technical conditions on the singularities of a variety that, here, guarantee the finiteness property.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proves that the Cox ring of the Kontsevich moduli space of degree-4 rational curves in P^r is finitely generated for every r ≥ 1, by showing these spaces are of Fano type (Mori dream spaces with log terminal total coordinate spaces).",
-    "plain": "The paper studies a geometric space that catalogues all the rational curves of a given degree (here degree 4) drawn in projective space of dimension r. It shows that a certain algebraic \"bookkeeping ring\" attached to this space, called its Cox ring, can be described by a finite list of generators, for every dimension r. The text is a short abstract, so the detailed method is not visible here.",
-    "why": "Finite generation of Cox rings is a strong structural property that makes a space much easier to analyze, and this result extends it to a family of moduli spaces for all dimensions. The text does not say what further consequences follow, so its wider significance beyond this family is unclear from the abstract alone."
-   },
-   "abstract": "We prove that the Cox ring of the Kontsevich moduli space $\\overline M_{0,0}(\\mathbb{P}^r,4)$ is finitely generated for every $r\\ge1$. More precisely, these spaces are of Fano type; that is, they are Mori dream spaces and their total coordinate spaces have log terminal singularities.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00526",
-   "title": "The categorical Hilbert square and the two double EPW sextics of a Gushel-Mukai fourfold",
-   "url": "https://arxiv.org/abs/2612.00526",
-   "authors": [
-    "Lucas Li Bassi"
-   ],
-   "label": "arXiv:2612.00526v1",
-   "primary_category": "math.AG",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Algebraic variety: a space defined by polynomial equations; a fourfold is one of complex dimension four.\n- Derived category: a large algebraic bookkeeping structure that records the objects of a variety and their relations; two varieties with equivalent derived categories share deep geometric properties.\n- Kuznetsov component: a piece of the derived category of a Fano fourfold, carrying much of its information.\n- Gushel-Mukai fourfold: a specific class of Fano fourfolds, defined as intersections inside a Grassmannian.\n- EPW sextic: a hyperkähler (special symplectic) variety of dimension four, here a double cover of a sextic-type space.\n- Moduli space of stable objects: a parameter space whose points are well-behaved objects, such as sheaves, under a chosen stability condition.\n- Fourier-Mukai equivalence: a standard transform that identifies two derived categories; a vector bundle kernel is a simpler, specific form of this transform.\n- Discriminant: an integer invariant of the lattice of algebraic classes attached to the fourfold.",
-    "difficulty": "research-level",
-    "one_liner": "The paper shows that the derived category of each smooth double EPW sextic attached to an ordinary Gushel-Mukai fourfold is equivalent to the categorical Hilbert square of the fourfold's Kuznetsov component, realizes these covers as moduli spaces of stable objects, and builds Fourier-Mukai equivalences between such covers, including one for some discriminant-twenty fourfolds that has no vector bundle kernel in degree zero.",
-    "plain": "The paper studies a fourfold (a four-dimensional shape of the kind studied in algebraic geometry) of a special type called a Gushel-Mukai fourfold, which has two associated smooth \"covers,\" which are related spaces built from it. The authors show that the mathematical description of each cover matches a construction called the categorical Hilbert square, built from a smaller piece of the fourfold's structure. They also show that each cover can be described as a space of stable objects, meaning a family of well-behaved mathematical objects indexed by a parameter space.",
-    "why": "It links two different ways of encoding the same geometry, the derived category view and the moduli-space view, and gives a new kind of equivalence between related spaces. The text does not say how far these results reach beyond this family of fourfolds, so the wider significance is uncertain."
-   },
-   "abstract": "A smooth ordinary complex Gushel-Mukai fourfold determines two double EPW sextics. We show that the derived category of each smooth cover is equivalent to the categorical Hilbert square of the Kuznetsov component of the fourfold. We realize each such cover, with its hyperplane polarization, as a moduli space of stable objects. When both covers are smooth, the same stability condition realizes both. More generally, for every primitive algebraic Mukai class v of square two and every v-generic stability condition in the distinguished component, we construct an untwisted Fourier-Mukai equivalence from the derived category of the moduli space to the categorical Hilbert square. It sends the ideal of each point to the determinant-normalized equivariant square of the corresponding stable object. For some fourfolds of discriminant twenty, a suitable choice of stability condition and phase lifts gives an equivalence between the smooth covers that admits no vector bundle kernel in degree zero and hence differs from the known rank-eight transform.",
    "source": "arxiv"
   }
  ]

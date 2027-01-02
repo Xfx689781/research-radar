@@ -1,7 +1,53 @@
 {
  "slug": "nuclear-physics",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50425",
+   "title": "Are Four-Nucleon Forces Negligible in Ab Initio Nuclear Calculations?",
+   "url": "https://arxiv.org/abs/2612.50425",
+   "authors": [
+    "Xin Zhen",
+    "Rongzhe Hu",
+    "Junchen Pei",
+    "Furong Xu"
+   ],
+   "label": "arXiv:2612.50425v1",
+   "primary_category": "nucl-th",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We report the first study of in-medium many-body correlations induced by chiral four-nucleon forces (4NFs) at N$^3$LO.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We report the first study of in-medium many-body correlations induced by chiral four-nucleon forces (4NFs) at N$^3$LO. The attractive contributions of 4NFs at the Hartree-Fock level compete with repulsive many-body correlations, which are strongly enhanced by the three-nucleon background in symmetric nuclear matter, resulting in a small net attraction in pure neutron matter but a non-negligible net repulsion in symmetric nuclear matter. The total 4NF contributions become increasingly significant at higher densities, increasing the pressure of symmetric nuclear matter by up to $38\\%$ near twice saturation density and softening the symmetry energy at suprasaturation densities. Our findings demonstrate the need to consider 4NFs in quantitative comparisons between microscopic predictions for dense nuclear matter and constraints from heavy-ion collisions.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50295",
+   "title": "Microscopic tracking of isospin currents and migration dynamics in heavy-ion collisions at Fermi energy",
+   "url": "https://arxiv.org/abs/2612.50295",
+   "authors": [
+    "P. Napolitani",
+    "G. -A. Bocicorec"
+   ],
+   "label": "arXiv:2612.50295v1",
+   "primary_category": "nucl-th",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Taking the system Ca+Ca at 35 AMeV as a reference, we build a microscopic simulation of neutron and proton currents characterising nuclear systems at Fermi energies.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Taking the system Ca+Ca at 35 AMeV as a reference, we build a microscopic simulation of neutron and proton currents characterising nuclear systems at Fermi energies. In particular, we focus on the combination of collective and dissipative processes occurring at midrapidity, related to isospin transport and fluctuations, and triggered by a sudden density drop. Along the neck, or the low-density thread of matter that forms at midrapidity, we track the evolution of fragment precursors, identified as mean-field ripples which might eventually emerge as individual nuclear fragments. The Boltzmann-Langevin One Body approach is well adapted to track inhomogeneity growth in two-component fermionic systems, handling both collective motion and dissipative regimes. For this analysis, we employ a specifically tailored new version of such model which adopts recent SAMi Skyrme interactions.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50323",
    "title": "Probing nuclear structure with directed flow in $^{20}$Ne+$^{20}$Ne collisions at $\\sqrt{s_{\\rm NN}}=3$ GeV",
@@ -15,12 +61,12 @@
    "primary_category": "nucl-th",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Elliptic and higher-order flow in high-energy light-ion collisions probe the initial nuclear geometry.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Elliptic and higher-order flow in high-energy light-ion collisions probe the initial nuclear geometry.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Elliptic and higher-order flow in high-energy light-ion collisions probe the initial nuclear geometry. At collision energies of a few GeV, baryon stopping and the longer spectator passage time may make directed flow ($v_1$) sensitive to the spatial distribution of nucleons. We investigate the sensitivity of directed flow to the nuclear structure of $^{20}$Ne and its dependence on collision energy. We use the ultrarelativistic quantum molecular dynamics (UrQMD) model to calculate charged-particle $v_1$ as a function of pseudorapidity and transverse momentum in $^{20}$Ne+$^{20}$Ne collisions at $\\sqrt{s_{\\rm NN}}=3$ and 200 GeV. A spherical Woods-Saxon density serves as the reference for comparison with a deformed Woods-Saxon density and a five-$\\alpha$ clustered configuration. Supplementary calculations are performed at 3 GeV using JAM with a momentum-dependent mean field. At 3~GeV, both the deformed and clustered configurations yield smaller $v_1$ at low transverse momentum and a smaller magnitude of $v_1$ at intermediate pseudorapidity than the spherical reference. The JAM calculations reproduce this qualitative trend. In UrQMD, the directed flow signal at low transverse momentum is of order $10^{-2}$ at 3~GeV and $10^{-4}$-$10^{-3}$ at 200~GeV. With the available statistics, the differences among the three configurations are more clearly resolved at 3 GeV. The larger directed flow signal at low energies facilitates the experimental resolution of comparable relative changes in $v_1$ due to nuclear structure. Our results suggest that low-energy directed flow can provide a complementary probe of light-nuclear structure alongside measurements of elliptic and higher-order flow at high energies.",
    "source": "arxiv"
@@ -36,12 +82,12 @@
    "primary_category": "nucl-th",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Starting from Walecka-type models of quantum hadrodynamics (QHD) within the mean-field approximation for infinite homogeneous nuclear matter, I estimate all five coefficients of the Bethe--Weizs\\\"acker mass formula without introducing additional free parameters.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Starting from Walecka-type models of quantum hadrodynamics (QHD) within the mean-field approximation for infinite homogeneous nuclear matter, I estimate all five coefficients of the Bethe--Weizs\\\"acker mass formula without introducing additional free parameters.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Starting from Walecka-type models of quantum hadrodynamics (QHD) within the mean-field approximation for infinite homogeneous nuclear matter, I estimate all five coefficients of the Bethe--Weizs\\\"acker mass formula without introducing additional free parameters. Remarkably, not a single differential equation needs to be solved numerically throughout the entire nuclear matter calculation, which reduces to algebraic equations and numerical quadratures. The only additional ansatz regarding the spatial structure of nuclear matter is the density profile $n(z)$. Both the Heaviside and Woods--Saxon distributions are considered, with the diffuseness of the latter determined variationally. The introduction of a diffuse surface reduces the surface coefficient from 46--54 MeV to 19--21 MeV. For four QHD parametrizations, the predicted binding energies per nucleon of eleven benchmark nuclei exhibit mean absolute percentage deviations below 2\\% relative to the AME2020 data, after readjusting the scalar meson mass without altering any homogeneous matter properties. For the L3$\\omega\\rho$ parametrization, the analysis is extended to 250 nuclei, yielding mean deviations of only 0.62\\% and 0.59\\% for the constant and mass-dependent asymmetry coefficients, respectively. I further construct a unified neutron star equation of state (EOS) in which the same QHD parametrization describes nuclear clusters, the free neutron gas, and homogeneous matter in $\\beta$ equilibrium. Comparison with CUTER v2 reveals remarkable agreement throughout the outer crust and relative differences of $\\lesssim 0.5\\%$ in all analyzed macroscopic neutron star properties, despite the considerable simplicity of the proposed formalism.",
    "source": "arxiv"
@@ -918,63 +964,6 @@
     "why": "Delayed neutron emission matters for how heavy elements form in stars (the r-process) and for the decay of fission products in reactors, so better predictions could matter there. The text does not give specific results, so its actual impact is unclear from this summary alone."
    },
    "abstract": "An ongoing problem in nuclear physics is our ability to predict the rate of neutron and gamma emission of short-lived nuclei. This is especially true for beta-delayed neutron emission, an important but understudied reaction relevant to r-process nucleosynthesis and the decay of fission fragments. In this dissertation, I examine three hypotheses to explain this puzzling discrepancy between our models and experimental results. To improve our predictive capabilities, I have developed a suite of new computational tools which combine nuclear structure from the shell model with statistical reaction codes. Finally, I argue in favor of such a unified framework, and I use the beta-delayed neutron emission of 94Rb as a case study.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01361",
-   "title": "Sub-Threshold $\\mathrm{^{99m}Tc}$ Production Suggests Formation of a Bound Dineutron State",
-   "url": "https://arxiv.org/abs/2612.01361",
-   "authors": [
-    "Lars Eggimann",
-    "Borys Bondar",
-    "Gaia Dellepiane",
-    "Alexander Leonard Gottstein",
-    "Samuel Dominique Juillerat",
-    "Eva Marie Kasanda",
-    "Isidre Mateu",
-    "Ihor Melnyk",
-    "Nadiia Sakhno",
-    "Sofia Spivak",
-    "Ruslan Yermolenko",
-    "Ihor M. Kadenko",
-    "Saverio Braccini"
-   ],
-   "label": "arXiv:2612.01361v1",
-   "primary_category": "nucl-ex",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Nuclear reaction threshold: the minimum beam energy needed for a reaction to occur; here 7.8 MeV for the usual route.\n- Sub-threshold: measured below that minimum energy, where the standard route should be forbidden.\n- Dineutron: a pair of neutrons treated as a single unit; a bound one would be a very short-lived state.\n- Binding energy: the energy needed to pull the pair apart; the paper's estimate is 1.5–2.5 MeV.\n- Tc-99m: a metastable form of technetium that emits detectable radiation and is widely used in medical imaging.\n- Big Bang nucleosynthesis: the early-universe chemistry of light elements, used here to set upper limits on the binding energy.",
-    "difficulty": "research-level",
-    "one_liner": "Sub-threshold measurements of 100Mo(p,2n)99mTc activity are interpreted as possible evidence for a bound two-neutron (dineutron) state, with the binding energy constrained to about 1.5–2.5 MeV using Big Bang nucleosynthesis limits from earlier studies.",
-    "plain": "The paper asks whether two neutrons can stick together as a short-lived pair inside atomic nuclei. The authors bombarded enriched molybdenum-100 targets with protons at energies too low for the usual reaction to make technetium-99m, and still detected a clear amount of it. They say this extra signal, after subtracting all known background reactions, points toward a bound pair of neutrons and gives an estimate of how tightly they would be held together.",
-    "why": "Whether two neutrons can form a bound state has long been debated, and a confirmed bound state would change how nuclear forces are modeled. The text does not show how firm the result is: the conclusion depends on background subtraction and on combining with limits from earlier cosmology calculations, so independent checks would matter."
-   },
-   "abstract": "We investigate the possible formation of a bound dineutron $^2\\mathrm{n}$ via the $\\mathrm{^{100}Mo(p,\\,^{2}n)^{99m}Tc}$ nuclear reaction by performing sub-threshold cross-section measurements of the $\\mathrm{^{100}Mo(p,{2n})^{99m}Tc}$ nuclear reaction. The escape of a dineutron in the outgoing channel would effectively lower the $7.8 \\, \\text{MeV}$ threshold of the $\\mathrm{^{100}Mo(p,{2n})^{99m}Tc}$ reaction by its binding energy. Following the irradiation of highly enriched $\\mathrm{^{100}Mo}$ targets with proton beams below the threshold energy, significant $\\mathrm{^{99m}Tc}$ activity was observed, after accounting for all known proton and neutron-induced nuclear reactions as background contributions. This observation suggests the formation of a bound dineutron state. Combining our experimental observations with upper limits obtained from Big Bang nucleosynthesis calculations reported in previous studies, we constrain the dineutron binding energy to $1.5(7) \\, \\text{MeV} \\lesssim B_{^2\\mathrm{n}} \\lesssim 2.5 \\, \\text{MeV}$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02134",
-   "title": "Dyson-Schwinger equation studies of neutron star matter: Roles of vertex corrections and momentum dependence of renormalization functions",
-   "url": "https://arxiv.org/abs/2612.02134",
-   "authors": [
-    "Zhao-Kun Yang",
-    "Jie Huang",
-    "Hao-Fu Zhu",
-    "Guo-Zhu Liu"
-   ],
-   "label": "arXiv:2612.02134v1",
-   "primary_category": "nucl-th",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Neutron stars: collapsed stellar cores about 1.4 times the Sun's mass packed into roughly 10–12 km across; their size and maximum mass depend on the equation of state (how pressure relates to density).\n- Equation of state: the rule linking pressure, density and energy in matter, used to build neutron-star models.\n- Dyson-Schwinger equations: a nonperturbative method from quantum field theory that describes how particles' effective properties are dressed by interactions in a many-body medium.\n- Renormalization functions and vertex corrections: mathematical quantities describing how particle propagation and interactions are modified by the surrounding medium; the paper now keeps their full dependence on energy and momentum.\n- Quantum hadrodynamics: a relativistic effective model of nuclear matter with parameters fixed by known nuclear properties such as saturation density.\n- Tidal deformability: how easily a neutron star is stretched by a companion's gravity, inferred from gravitational-wave observations.\n- Crust: the thin outer layer of a neutron star with a different, lower-density equation of state, which must be joined smoothly to the dense core.",
-    "difficulty": "research-level",
-    "one_liner": "This paper extends a Dyson-Schwinger many-body framework for neutron-star matter by solving the full frequency-momentum dependence of the renormalization functions together with lowest-order vertex corrections, refitting quantum hadrodynamics parameters, and matching to a realistic crust equation of state.",
-    "plain": "Neutron stars are extremely dense stellar remnants, and predicting their size and maximum mass depends on how nuclear matter behaves at high density. This study improves an earlier theoretical calculation by including effects it had previously left out, and then computes how large neutron stars of different masses should be. The authors report that their models give radii consistent with a very small neutron star (HESS J1731-347) and a maximum mass near 2.5 solar masses, which they say can accommodate all currently known massive neutron stars.",
-    "why": "Neutron-star radii and maximum masses are key observables that constrain the behavior of dense matter, and the paper claims its refined model addresses earlier overestimates of radius and tidal deformability. Whether this holds up depends on how the approximations and fitted parameters are tested, which the summary text alone does not show; the link to observations should be read as a reported agreement, not a settled result."
-   },
-   "abstract": "Dyson-Schwinger equations provide a nonperturbative field-theoretical framework to incorporate quantum many-body effects in dense matter beyond conventional relativistic mean-field theory. In a recent work, this framework was adopted to investigate the influence of nuclear quantum many-body effects on the equation of state of neutron stars, where the momentum dependence of renormalization functions $A_{0,1,2}(p_0,|\\mathbf{p}|)$ and the vertex corrections to the nucleon self-energy were omitted. Those calculations gave rise to predictions broadly consistent with astrophysical observations but tended to yield overly large neutron-star radii and excessively high tidal deformabilities, in part due to the lack of a self-consistent core-crust treatment. To quantify the uncertainties from such approximations and improve the theoretical description, here we relax both simplifications and solve the coupled equations of $A_{0,1,2}(p_0,|\\mathbf{p}|)$ with full frequency-momentum dependence together with the lowest-order vertex corrections. We refit the parameters of quantum hadrodynamics models, constrained by the empirical saturation properties of nuclear matter. We furthermore implement smooth matching between the core and realistic crust equations of state. With the resulting unified equation of state, we compute the mass--radius relation of neutron stars and the tidal deformability $\\Lambda_{1.4}$. Our theoretical results are in reasonable agreement with astrophysical observations. In particular, our models produce neutron-star radii compatible with the extremely small radius ($R \\approx 10.4\\,\\mathrm{km}$) of the recently observed ultra-low-mass neutron star HESS J1731-347 ($M \\approx 0.77\\,M_\\odot$). Remarkably, the same models support a maximum neutron-star mass up to $M_{\\mathrm{TOV}} \\approx 2.5\\,M_\\odot$, which can accommodate all currently known massive neutron stars.",
    "source": "arxiv"
   }
  ]

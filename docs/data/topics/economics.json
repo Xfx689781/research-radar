@@ -1,7 +1,51 @@
 {
  "slug": "economics",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49847",
+   "title": "Using AI to deal with the state: paperwork, corruption, and what people want kept human",
+   "url": "https://arxiv.org/abs/2612.49847",
+   "authors": [
+    "Yingda Lu"
+   ],
+   "label": "arXiv:2612.49847v1",
+   "primary_category": "econ.GN",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "People bring AI assistants to help them deal with the state, and many hold views on what AI should change in government.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "People bring AI assistants to help them deal with the state, and many hold views on what AI should change in government. We examine both in 187,098 public interviews that an AI interviewer held with users of Claude, an AI assistant, in late 2026. We use the tags released with the interviews and three country measures in 81 countries: compliance burden (the time and procedures that official requirements take), online public services, and control of corruption. Six tests were specified before any model was run. Several findings go against or qualify two expectations from earlier research. On one view, red tape creates openings for bribery, so people who want less red tape should also want less corruption. Wishes for less red tape (friction wishes) and wishes for less corruption or less concentrated power (integrity wishes) rarely come together. Among interviews with a wish about government, an integrity wish is present in 13.0% of those with a friction wish and in 28.2% of those without. Among interviews with either kind of wish, the share with an integrity wish decreases by 5.8 percentage points when control of corruption increases by one standard deviation. In an exploratory analysis among interviews with a wish about government, the share with a wish for less corruption decreases by 4.7 points when control of corruption increases by one standard deviation, and the share with a friction wish shows no clear association. On another view, people seek help where the state asks more of them, so AI should be used most where official procedures are heaviest. We find that 8.1% of interviews report using AI for official paperwork, and this share increases with compliance burden only where online public services are strong. \"AI for government\" is therefore not one demand, and the pattern of use fits an assistant that adds to online public services, not one that stands in for them.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50860",
+   "title": "Proxy VARs with Cross-Shock Leakage",
+   "url": "https://arxiv.org/abs/2612.50860",
+   "authors": [
+    "Neville Francis",
+    "Peter Reinhard Hansen",
+    "Chen Tong"
+   ],
+   "label": "arXiv:2612.50860v1",
+   "primary_category": "econ.EM",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "In proxy VARs, the instruments for different structural shocks are often constructed from the same source, or are measures of policies that are decided jointly.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In proxy VARs, the instruments for different structural shocks are often constructed from the same source, or are measures of policies that are decided jointly. We study identification when instruments for one shock may be correlated with other shocks of interest. If instruments are noisy measures of the shocks given the same information, then the relative size of this cross-shock leakage is determined by how much information is available about each shock. Joint policy choice and the weights in our estimator give the same class of restrictions. The responses to a given policy mix can be estimated without separating the shocks, and we characterize when a partial specification of the mix suffices. Under symmetric leakage, a corporate income tax shock has a larger estimated impact on U.S. real GDP than a personal income tax shock. The ranking is reversed if we cut one tax rate and hold the other fixed.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50964",
    "title": "Robust inference for dynamic causal analysis: A Bayesian approach to weak instruments in macroeconomics",
@@ -15,12 +59,12 @@
    "primary_category": "econ.EM",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We develop Bayesian methods for inference on the dynamic effects of structural shocks identified with external instruments.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We develop Bayesian methods for inference on the dynamic effects of structural shocks identified with external instruments.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We develop Bayesian methods for inference on the dynamic effects of structural shocks identified with external instruments. Our approach relies on a prior that is agnostic about instrument strength, so that posterior uncertainty appropriately reflects weak identification, a common problem in macroeconomics. We show how to implement this approach in local projections and structural vector autoregressions.",
    "source": "arxiv"
@@ -38,12 +82,12 @@
    "primary_category": "econ.GN",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Artificial intelligence makes research cheaper to execute but does less for the generation of innovative ideas.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Artificial intelligence makes research cheaper to execute but does less for the generation of innovative ideas.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Artificial intelligence makes research cheaper to execute but does less for the generation of innovative ideas. We develop a model of research competition where researchers differ in their idea and execution abilities and compete for scientific recognition by choosing portfolios of routine and innovative projects. AI expands research output, but the resulting fiercer competition distorts project choices. As AI advances, it may initially stimulate innovative research but eventually tends to discourage it. AI weakly reduces each researcher's share of innovative projects, yet the aggregate innovative share can rise if AI disproportionately expands the output of more innovation-oriented researchers. Intensified competition can leave researchers worse off despite their productivity gains, with those of intermediate idea ability being particularly vulnerable. We further show that AI and a quota policy that limits individual research output tend to be complements in promoting innovation. Our framework applies to other settings, such as competition in content creation.",
    "source": "arxiv"
@@ -931,52 +975,6 @@
     "why": ""
    },
    "abstract": "In this paper, we study identification, estimation, and inference in Difference-in-Differences (DiD) settings with multiple time periods, staggered treatment adoption, neighbourhood interference, and residual cross-section dependence. In this context, treatment interference complicates the identification of causal parameters, while residual dependence in potential outcomes can invalidate conventional inference procedures even after spillovers have been accounted for. We develop a DiD framework that identifies four distinct population causal parameters: the average direct effect of treatment in the absence of spillovers, the average joint effect of treatment under spillover exposure, and the average spillover effects on treated and never-treated units. We propose a double inverse-probability-weighting estimator that separately adjusts for selection into treatment timing and selection into spillover exposure. In our framework, we allow the stochastic components of potential outcomes to be weakly dependent across units. We establish the consistency and joint asymptotic normality of our estimators and develop a network-HAC covariance matrix estimator and a spatial HAC Gaussian $\\sup$-$t$ bootstrap for pointwise and simultaneous confidence intervals. In a set of Monte Carlo experiments we show that our estimators have small finite-sample bias and are correctly sized. Finally, we apply our methodology to evaluate Pay-As-You-Throw municipal waste pricing policies in Emilia-Romagna, Italy. We find that quantity-based charging reduces residual municipal waste by 70 to 94 kg per-capita in adopting municipalities, while generating positive spatial spillovers on neighbouring untreated municipalities of 18 to 36 kg per capita (roughly one-fifth to one-half of the direct per-capita reduction in an adopting municipality), consistent with the hypothesis of cross-border waste tourism.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01415",
-   "title": "Efficient learning using U-statistics with a valid instrumental variable",
-   "url": "https://arxiv.org/abs/2612.01415",
-   "authors": [
-    "Shuyuan Chen",
-    "Yifan Cui"
-   ],
-   "label": "arXiv:2612.01415v1",
-   "primary_category": "stat.ML",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- U-statistic: an average over all pairs of observations, used to compare two groups.\n- Probabilistic index / win ratio: rank-type measures of how often one group's outcome beats the other's.\n- Unmeasured confounding: a hidden factor that influences both treatment and outcome, biasing naive comparisons.\n- Instrumental variable: a factor that shifts who gets treated without directly changing the outcome; valid only under structural assumptions.\n- Complier / nudge populations: subgroups defined by how they respond to the instrument.\n- Semiparametric efficiency: the lowest achievable variance among estimators that make only limited modeling assumptions.\n- Debiased machine learning and cross-fitting: methods that use flexible machine learning while keeping valid statistical inference.",
-    "difficulty": "research-level",
-    "one_liner": "The paper extends U-statistic estimators of rank-type causal effects (probabilistic index, win ratio) to settings with unmeasured confounding by using a valid instrumental variable, and derives semiparametric efficient, asymptotically normal estimators for overall, complier, and nudge populations via debiased machine learning with tailored cross-fitting.",
-    "plain": "Researchers often want to know how likely a treated person's outcome is to beat an untreated person's outcome, not just the average difference. This paper handles that comparison when hidden factors affect both treatment and outcome, using an instrument (a nudge-like factor that encourages treatment but does not affect the outcome directly). The authors state identification results and build estimators that they say reach the best possible precision under their assumptions.",
-    "why": "Many trials and observational studies rely on rank-based comparisons, and hidden confounding is a common worry, so a method that works under it could matter for applied work in medicine and policy. The text does not report simulations or real-data applications, so its practical performance is not shown here."
-   },
-   "abstract": "$U$-statistics provide a principled way to compare potential outcomes across treatment groups, especially for rank-type estimands such as the probabilistic index and win ratio. However, most of the existing methods rely on the strong assumption of no unmeasured confounding. In this paper, we extend $U$-statistic estimation to settings with hidden confounders by leveraging instrumental variables. We consider three target populations: overall, complier, and nudge, and present identification results under appropriate structural assumptions. Building upon the framework of debiased machine learning, we derive semiparametric efficient influence functions for these estimands and introduce a tailored cross-fitting strategy that facilitates theoretical analysis. The resulting estimators are asymptotically normal and achieve the semiparametric efficiency bound, thereby enabling valid inference for the target causal estimands.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00224",
-   "title": "Defense Dynamics: A Quantitative Model of War",
-   "url": "https://arxiv.org/abs/2612.00224",
-   "authors": [
-    "Galo Nuno",
-    "Philipp Renner",
-    "Dominic Rohner",
-    "Simon Scheidegger"
-   ],
-   "label": "arXiv:2612.00224v1",
-   "primary_category": "econ.GN",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- General-equilibrium model: a simulation of how all markets and sectors in an economy interact at once, rather than one market in isolation.\n- \"Guns versus butter\": the classic trade-off between spending on the military and spending on civilian goods and living standards.\n- Intertemporal trade-off: a choice whose costs and benefits fall at different times, such as spending now to reduce damage later.\n- Reduced-form evidence: studies that measure the effect of one event (like war exposure) on one outcome, without modeling the full mechanism.\n- Calibration/replication: setting a model's parameters so its outputs match real historical patterns.",
-    "difficulty": "research-level",
-    "one_liner": "The paper builds a computational general-equilibrium model of defensive interstate war to jointly track macroeconomic and military variables during and after conflict, and identifies an intertemporal \"guns versus butter\" trade-off.",
-    "plain": "The paper asks how a major war between countries affects the whole economy, both while it is fought and for years afterward. Earlier research looked at single effects of war, such as on output or on people's lives, but not how those pieces fit together. The authors build a simulation model of an economy under defensive war and find that the government must give up some consumption to make weapons, which in turn reduces the damage the war causes.",
-    "why": "Wars are among the largest shocks a country can face, and this paper tries to bring the separate findings on war's effects into one framework. The text claims the model reproduces the empirical evidence on aggregate dynamics during conflicts, but the summary does not show how closely or on which data, so that claim should be checked against the full paper."
-   },
-   "abstract": "It is hard to think of shocks more consequential in the long run than major interstate wars. Yet, while past research has documented reduced-form effects of war exposure on a series of specific dimensions, we lack an overall understanding of how all bits and pieces fit together. For gaining this big-picture understanding of the short- and long-run macroeconomic effects of interstate war, we build the first computational general-equilibrium framework of defensive war, allowing us to track and quantify the joint evolution of key macroeconomic and military variables during and after conflict. We identify an inter-temporal ``guns versus butter'' trade-off, which forces the government to sacrifice consumption by producing weapons in order to reduce wartime damage. Our model replicates the empirical evidence regarding aggregate dynamics during conflicts.",
    "source": "arxiv"
   }
  ]

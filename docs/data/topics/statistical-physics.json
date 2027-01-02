@@ -1,7 +1,54 @@
 {
  "slug": "statistical-physics",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49849",
+   "title": "Current Fluctuations in Active Ideal Gases from Phase-Space Hydrodynamics",
+   "url": "https://arxiv.org/abs/2612.49849",
+   "authors": [
+    "Kapil Sharma",
+    "Sandeep Jangid",
+    "Anweshika Pattanayak",
+    "Thibaut Arnoulx de Pirey",
+    "Juliane Klamser",
+    "Tridib Sadhu"
+   ],
+   "label": "arXiv:2612.49849v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Macroscopic fluctuation theory (MFT) provides a hydrodynamic framework for characterizing large-scale non-equilibrium fluctuations for diffusive systems and for ballistic transport.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Macroscopic fluctuation theory (MFT) provides a hydrodynamic framework for characterizing large-scale non-equilibrium fluctuations for diffusive systems and for ballistic transport. Its extension to active matter has so far been limited to lattice models with a particular scaling of rates. We formulate an active MFT for standard off-lattice active ideal gases, in single-particle phase space, at the length scale set by the thermal noise. We illustrate the theory for run-and-tumble particles and active Ornstein--Uhlenbeck particles by deriving the large deviations of the time-integrated current, valid across all dynamical regimes from thermal diffusion through persistent motion to long-time diffusion, together with the optimal histories that realize them. Our phase-space construction incorporates the known hydrodynamics of interacting active lattice gases and places lattice and off-lattice models in a common framework.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49788",
+   "title": "Long-range non-Markovianity despite finite Markov length and its detection using the birthday paradox",
+   "url": "https://arxiv.org/abs/2612.49788",
+   "authors": [
+    "Tarun Grover"
+   ],
+   "label": "arXiv:2612.49788v1",
+   "primary_category": "cond-mat.stat-mech",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Local classical Gibbs states are spatially Markovian, and one typically regards long-range conditional mutual information (CMI) as a telltale signature of non-Markovianity.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Local classical Gibbs states are spatially Markovian, and one typically regards long-range conditional mutual information (CMI) as a telltale signature of non-Markovianity. Here we show that well-known nonequilibrium systems can have distinctive non-Markovian features despite short-range CMI. To expose these features, we introduce two measures of non-Markovianity that can be estimated directly from experimental snapshots. Given regions $A$ and $C$, and an intervening buffer $B$, the \"Markov witness\" is the normalized sum over $b$ of the difference between the two sides of the Markov condition $P(a,b,c)P(b)=P(a,b)P(b,c)$. Since this measure is built using collision probabilities, unlike CMI, it benefits from the square-root sampling advantage of the birthday paradox. To avoid cancellations, we also define the \"Markov defect\" by taking the absolute difference before summing over $b$. We show that if either measure is long-ranged, so is the effective Hamiltonian $-\\log P$, and this can occur even when CMI decays exponentially. We demonstrate this possibility in an exactly solvable model. This phenomenon occurs also in 1d directed percolation (DP), where we show analytically that throughout a finite interval immediately below the absorbing transition, the witness and defect remain nonzero at large distances, with the entire signal coming from collisions in which all sites in $B$ are inactive! We find numerical evidence that this interval extends down to a \"collision transition\" within the active phase. Finally, we numerically study these correlators in Toom's cellular automaton, and use field theory to argue that cancellations suppress the witness relative to the defect.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50891",
    "title": "Hamiltonian-Informed Neural Network Reconstruction of Spectral Functions in the Impurity Hubbard Model",
@@ -15,12 +62,12 @@
    "primary_category": "cond-mat.str-el",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Calculating single-particle spectral functions in strongly correlated systems is costly because the Hilbert space grows exponentially.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Calculating single-particle spectral functions in strongly correlated systems is costly because the Hilbert space grows exponentially.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Calculating single-particle spectral functions in strongly correlated systems is costly because the Hilbert space grows exponentially. We train a convolutional neural network (CNN) on exact-diagonalization (ED) data to predict the momentum-resolved spectrum of a one-dimensional Hubbard model with a local potential impurity. Given the particle-addition and particle-removal Hamiltonians and the half-filled ground-state energy and wave function, the CNN reproduces the broad Hubbard bands and the evolution of a sharp in-gap zeron tied to a Green's-function zero. Once trained, it scans impurity strength rapidly and accurately without repeated diagonalization of the addition/removal sectors. Grad-CAM attribution, however, assigns mixed sector contributions to each Hubbard band, which we trace to rotations that mix the input channels typical of neural networks. These results establish a proof-of-concept for Hamiltonian-informed surrogates while exposing a key vulnerability of neural networks: that speed and accuracy do not imply physics learning.",
    "source": "arxiv"
@@ -40,12 +87,12 @@
    "primary_category": "quant-ph",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "In stochastic many-body dynamics, ensembles of rare trajectories undergo dynamical phase transitions, from active-inactive coexistence in glass formers to criticality in particle transport.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "In stochastic many-body dynamics, ensembles of rare trajectories undergo dynamical phase transitions, from active-inactive coexistence in glass formers to criticality in particle transport.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "In stochastic many-body dynamics, ensembles of rare trajectories undergo dynamical phase transitions, from active-inactive coexistence in glass formers to criticality in particle transport. Their long-time statistics are encoded in the leading eigenstates of tilted generators, yet interphase barriers and closing gaps trap single-state solvers. These eigenstates lie in a low-dimensional subspace of competing phases. We construct this subspace with coupled tensor networks and obtain the eigenstates by projecting the generator onto it. Realized with matrix product states, this approach reaches 3D volumes tenfold beyond prior work, resolves narrow coexistence in kinetically constrained models, tracks 2D spectral gap closure in exclusion processes, and extends to non-Hermitian currents. More broadly, it offers a principled route to metastability and phase competition across many-body physics.",
    "source": "arxiv"
@@ -914,49 +961,6 @@
     "why": "It connects equilibrium statistical mechanics with the idea of quantum-style information measures such as conditional mutual information, and suggests that boundaries can host transitions invisible to the bulk. The text does not show what practical or wider implications follow, so these links remain unclear."
    },
    "abstract": "While a classical Gibbs state is Markovian at every temperature, even at a thermal critical point, we show that its spatial boundary can undergo a non-Markovian transition tuned by a single boundary parameter. Specifically, in the tricritical Ising model, we find that tuning the boundary fugacity drives a transition between two asymptotically Markovian phases, which become local Gibbs states when coarse-grained to a sublinear length. These two phases, one with and one without long-range order (`extraordinary' and `ordinary' boundaries, respectively), are separated by a non-Markovian transition (`special' boundary) in which the conditional mutual information (CMI) is scale invariant. We also find that bulk marginals have scale-invariant CMI, and we verify the scaling and renormalization-group predictions for the CMI in the Ising and compact boson models.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00533",
-   "title": "Phase transitions of centrally grafted copolymers and formation of aggregates by the segments",
-   "url": "https://arxiv.org/abs/2612.00533",
-   "authors": [
-    "Binghao Tian",
-    "Michael Bachmann"
-   ],
-   "label": "arXiv:2612.00533v1",
-   "primary_category": "cond-mat.stat-mech",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Polymer: a long chain of repeated units (monomers).\n- Copolymer: a chain made of more than one type of monomer; here the two types have different attraction strengths.\n- Grafted: one end or point of the chain is permanently attached to a surface.\n- Coarse-grained model: a simplified representation that treats groups of atoms as single beads.\n- Phase transition: an abrupt change in the overall state of a system, like water freezing.\n- Microcanonical analysis: studying a system at fixed energy, looking at how its entropy (a measure of disorder or number of possible arrangements) changes with energy to locate transitions.\n- Replica-exchange Monte Carlo: a simulation method that runs copies of the system at different conditions and swaps them to explore states more efficiently.",
-    "difficulty": "research-level",
-    "one_liner": "Coarse-grained simulations of a centrally grafted branched copolymer on a substrate, analyzed with microcanonical inflection-point analysis, identify expanded, desorbed/adsorbed globular, and crystalline phases and composite aggregates formed by polymer segments.",
-    "plain": "This study looks at a long molecular chain whose middle link is attached to a solid surface, so it branches into two arms. The authors used computer simulations of a simplified model and tracked how the chain's energy and disorder change with temperature-like conditions. They report distinct shifts between loose, stuck-down compact, and ordered crystal-like states, and that some segments group together into stable clusters.",
-    "why": "Surface-attached polymers matter for coatings, biological interfaces, and materials design, so understanding when they switch between states is useful. The text does not indicate specific applications, and the work is a theoretical model rather than a tested material, so its relevance beyond this model is uncertain."
-   },
-   "abstract": "The branched copolymer-substrate system we investigate in this study represents a hybrid interface where the central monomer of a flexible polymer chain is grafted to a solid substrate. The presence of two subchains extending from the grafted monomer introduces additional structural complexity compared to end-grafted polymers. Different energy scales for interchain and intrachain monomer-monomer interactions cause even more heterogeneity. We employ the microcanonical inflection-point analysis method to study the phase behavior of a coarse-grained model for this system. For this purpose, extensive replica-exchange Monte Carlo simulations of the model were performed. Microcanonical statistical analyses of the entropy and its derivatives, combined with a detailed analysis of structural phase parameters, reveal distinct transitions between expanded, desorbed/adsorbed globular, and crystalline phases. This combined analysis uncovers the emergence of stable composite aggregates in several structural phases.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.02062",
-   "title": "Yang-Lee zeros in machine learning: speciation and collapse in generative diffusion models",
-   "url": "https://arxiv.org/abs/2612.02062",
-   "authors": [
-    "McKinley K. Paul"
-   ],
-   "label": "arXiv:2612.02062v1",
-   "primary_category": "cond-mat.stat-mech",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Phase transition: an abrupt qualitative change in a system, such as water freezing, controlled by a parameter like temperature.\n- Partition function: a sum over all configurations of a system that encodes its thermodynamic behavior; in Yang-Lee theory, phase transitions appear as its zeros approaching the real axis in the large-system limit.\n- Yang-Lee zeros: zeros of the partition function in the complex plane; how they approach the real axis indicates the order of a transition (second-order vs first-order).\n- Curie-Weiss magnet: a solvable model of magnetism where all spins interact equally, serving as a standard example of a second-order transition.\n- Random energy model (REM): a disordered model where energy levels are random, used here as a stand-in for the competing training points.\n- Generative diffusion model: a method that generates data by reversing a gradual noising process; \"speciation\" means choosing a class, and \"collapse\" means choosing one training image.\n- Gaussian mixture: a simple synthetic data distribution made of several bell-shaped clusters, used as a testbed.\n- Second-order vs first-order transition: second-order transitions change smoothly (continuous), first-order transitions show a jump.",
-    "difficulty": "research-level",
-    "one_liner": "The paper computes complex-time zero loci of the speciation and memorization-collapse transitions in a two-class Gaussian-mixture generative diffusion model, mapping them onto Curie-Weiss and random-energy-model partition functions and applying Yang-Lee zero analysis.",
-    "plain": "Generative diffusion models create new data by gradually removing noise, and along the way a generated sample can commit to one category and then to one specific training example, which hurts its ability to generalize. This paper uses the mathematics of phase transitions from physics, specifically where a system's partition-function zeros lie in the complex plane, to classify these two commitment events. The author reports that speciation behaves like a second-order transition and that collapse, the onset of memorization, behaves like a first-order transition.",
-    "why": "It applies a established physics tool to a question about how machine-learning models generalize versus memorize, which is a live practical concern. The text is a theoretical analysis of one simplified model, so its relevance to real diffusion models rests on the claim that the leading zero sets the memorization width at finite training-set sizes; that claim is not independently tested in the text."
-   },
-   "abstract": "Yang and Lee showed that phase transitions are signaled by zeros of the partition function that approach the physical axis in the thermodynamic limit. Later work showed that the way in which the zeros approach the axis gives the order of the transition. However, partition-function zeros have not been located for any statistical-mechanics model of machine learning. Biroli and coworkers showed that the backward trajectories of a generative diffusion model on a two-class Gaussian mixture, with the exact empirical score, pass through two transitions: speciation, at which a trajectory commits to a class, and collapse, at which it commits to a single training image and can no longer generalize. This work presents the first computation of the zero loci of these transitions in complex diffusion time, thus extending Yang-Lee analysis to models of learning. For speciation, the joint density of $N$ cloned backward trajectories, introduced here, is shown to be identical to the partition function of the Curie-Weiss magnet and thus shares its well-known zero locus. These zeros approach the real axis along $45^\\circ$ rays, identifying speciation as a second-order transition. The rays also follow from K.C. Lee's two-phase cumulant expansion of the zero condition, which was developed for first-order transitions and is here extended to a second-order transition. For collapse, the training point on which a trajectory ends competes with a time-parameterized random energy model (REM) formed by the rest of its class, as found by Biroli and coworkers. The zeros show that collapse, which heralds the onset of memorization, is a first-order transition. Furthermore, its leading zero determines the width of the memorization regime at the finite training-set size conditions relevant to real diffusion models.",
    "source": "arxiv"
   }
  ]

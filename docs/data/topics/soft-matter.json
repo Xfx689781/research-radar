@@ -1,7 +1,60 @@
 {
  "slug": "soft-matter",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50132",
+   "title": "Condensation and order of nucleosome core particles are set by different contacts: a lattice model with histone-mark mixtures",
+   "url": "https://arxiv.org/abs/2612.50132",
+   "authors": [
+    "Ramanand Singh Yadav (Weizmann Institute of Science",
+    "Rehovot",
+    "Israel)",
+    "Bijaya Pathak (Academia Sinica",
+    "Taipei",
+    "Taiwan)",
+    "Akshay Chauhan (Indian Institute of Science Education",
+    "Research Pune",
+    "Pune",
+    "India)"
+   ],
+   "label": "arXiv:2612.50132v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Nucleosome core particles (NCPs) attract each other by face-to-face stacking, through the H4 tail and acidic patch, and non-specifically through their DNA; histone marks act differently on the two.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Nucleosome core particles (NCPs) attract each other by face-to-face stacking, through the H4 tail and acidic patch, and non-specifically through their DNA; histone marks act differently on the two. We study a two-dimensional lattice model of free NCPs, hexagons with two stacking and four rim faces and three contact energies (stacking $\\varepsilon_s$, rim-rim $\\lambda\\varepsilon_s$, disc-rim $x\\lambda\\varepsilon_s$), with exactly validated Monte Carlo moves. With a disc-rim contact ($x>0$), maps that form columns condense into a liquid-like condensate and later order into a columnar crystal; $(\\lambda,x)=(1,1)$ and $(2,1)$ condense and stay disordered. The orientation-averaged second virial coefficient predicts condensation without parameters; ordering, a threshold-defined onset, lags it 1.1-3.3-fold in $\\varepsilon_s/k_BT$ on cooling and is not captured by mean field. On one host map, where cooling and heating ramps locate ordering within 1.2%, a stacking-weakened (H4K16ac-like) minority leaves condensation unchanged but delays ordering, is depleted 2-3-fold from the liquid and about 20-fold from the crystal bulk, and after ordering adsorbs at the crystal surface, with partition coefficients predicted without fitting. Against published condensability of 112 defined nucleosomes, pooled at 1% in unmodified nucleosomes and condensed by polyamines, cobalt hexammine or PEG, we predict combined-mark from single-mark effects: with the same readout, contact-resolved assignments improve modestly on a uniform-site baseline (RMSE 0.28-0.33 vs 0.35), mainly through three hyperacetylated constructs. Within the model, H4-tail acetylation can act through stacking alone only in columnar-like condensates, and H2A.Z must lose more non-specific attraction than it gains in stacking; an H2A.Z-fitted minority is depleted 1.4-1.6-fold from the liquid.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.51012",
+   "title": "Brownian motion of an elliptical active particle in a narrow channel",
+   "url": "https://arxiv.org/abs/2612.51012",
+   "authors": [
+    "Shubhadip Nayak",
+    "Poulami Bag",
+    "Pulak K. Ghosh"
+   ],
+   "label": "arXiv:2612.51012v1",
+   "primary_category": "cond-mat.soft",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "We study Brownian diffusion of elliptical particles in a narrow and structureless two-dimensional channel filled with a highly viscous fluid.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "We study Brownian diffusion of elliptical particles in a narrow and structureless two-dimensional channel filled with a highly viscous fluid. Both the cases of active and passive particles are investigated, considering different orientations of the self-propulsion direction relative to the particle's body frame. We derive expressions for the stationary spatial and orientational distributions of elliptical disks under restricted rotational motion in the channel. Our study shows that, owing to configurational degeneracy (entropy), particles are most likely to remain at the center of the channel as long as the self-propulsion speed is weaker than the characteristic thermal velocity. In contrast, at sufficiently strong self-propulsion, particles prefer to remain near the walls. This wall accumulation leads to a drastic rise in diffusivity as the channel width increases just beyond the particle's major axis. Under these conditions, an active prolate particle (self-propulsion velocity aligned with the major axis) diffuses orders of magnitude faster than in free-space scenarios. Such a conspicuous excess diffusion is a distinctive feature of non-spherical active particles. In this regime, although the particle can rotate fully, confinement strongly influences its dynamics; we adopt a two-state Markov model to characterize unbiased transport of active particles. Further, our results establish that prolate active swimmers diffuse faster and are much more motile in the channel than the other configurations considered. These findings are potentially important for understanding the drift and diffusion of natural or artificial active swimmers, such as bacteria, viruses, self-propelled Janus particles, etc., where species are non-spherical and diffuse through narrow, confined structures.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49384",
    "title": "Equilibrium and Kinetics of DNA Origami Self-Association Measured by Gel Electrophoresis",
@@ -17,12 +70,12 @@
    "primary_category": "cond-mat.soft",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We investigate the equilibrium and kinetic parameters governing the self-association of DNA origami building blocks inside agarose gel using temperature-controlled, load-and-run electrophoresis.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We investigate the equilibrium and kinetic parameters governing the self-association of DNA origami building blocks inside agarose gel using temperature-controlled, load-and-run electrophoresis.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We investigate the equilibrium and kinetic parameters governing the self-association of DNA origami building blocks inside agarose gel using temperature-controlled, load-and-run electrophoresis. By analyzing the time evolution of monomer and dimer band intensity profiles, we extract the binding free energy, forward, and reverse rate constants inside the gel using a reaction-diffusion-advection framework that incorporates reversible monomer-dimer interconversion, diffusion and electrophoretic migration. The parameters obtained from gel electrophoresis are directly compared with independent measurements taken in the same buffer, but outside the gel, using static light scattering over a temperature range of 26-32 degree C. We find that the binding free energy extracted from the gel closely agrees with solution-phase measurements, while both the association and dissociation rate constants are reduced by more than an order of magnitude in the gel. In both environments, the dissociation rate increases with temperature, whereas the association rate exhibits a comparatively weak temperature dependence. These results demonstrate that for the DNA origami system studied here, gel electrophoresis provides a quantitative and accessible platform for determining equilibrium thermodynamics in solution while simultaneously enabling the measurement of kinetic parameters in confined, porous environments.",
    "source": "arxiv"
@@ -41,12 +94,12 @@
    "primary_category": "physics.flu-dyn",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "A widely accepted picture of the energy cascade in Newtonian turbulence involves vortices successively stretching smaller, next-generation vortices.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "A widely accepted picture of the energy cascade in Newtonian turbulence involves vortices successively stretching smaller, next-generation vortices.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "A widely accepted picture of the energy cascade in Newtonian turbulence involves vortices successively stretching smaller, next-generation vortices. To elucidate how a small amount of polymer modulates this process, we conduct direct numerical simulations of turbulence in polymer solutions with a relaxation time much longer than the largest-eddy turnover time. We visualize scale-decomposed vortices and examine the alignment between vorticity and strain rate across scales. Although the forcing-scale strain rate still stretches next-generation vortices, stretching between generations is significantly suppressed at smaller scales, where the flow becomes quasi-two-dimensional. This suggests that polymers modify the vortex-stretching picture of the energy cascade.",
    "source": "arxiv"
@@ -963,51 +1016,6 @@
     "why": "It shows how a small change in the liquid's stiffness can redirect how dried deposits form, which may matter for coatings, inks and other products where particles dry out of a liquid. The text is only an abstract, so the full scope and the strength of the proposed surfactant-like explanation cannot be judged from it alone."
    },
    "abstract": "Sessile droplets containing suspended solid particles often display drying patterns resembling a coffee-ring, with most colloids deposited at the contact line [1]. However, when the evaporation of a particle-laden droplet is strongly throttled due to being confined in a flat quasi-sealed cylindrical cell, the resulting drying patterns show an outer monolayer followed by an abrupt transition to a labyrinth-like fingering pattern[2]. Here we show how the fingering pattern changes when we introduce Laponite clay to the continuous aqueous phase of the droplet, which induces gelation of the aqueous phase of the colloidal sample during the drying process. On varying the Laponite concentration, the samples show vastly different drying behaviours ranging from cracking and fracturing as a result of induced elasticity, to fingering instabilities resembling patterns formed by aqueous colloid suspensions without any added clay, though the presence of small quantities of Laponite does alter the fingering morphology. We propose that the disc-shaped nano-clays stick to the colloidal surface, acting like a surfactant, which accounts for the morphological differences in the fingering regimes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00051",
-   "title": "Topological Origins of the Entanglement Length in Linear Polymers",
-   "url": "https://arxiv.org/abs/2612.00051",
-   "authors": [
-    "Kasturi Barkataki",
-    "Yunqi Li",
-    "Benjamin Aspinall",
-    "Eleni Panagiotou"
-   ],
-   "label": "arXiv:2612.00051v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Polymers: long chains of repeated units; a \"melt\" is many such chains packed together without solvent.\n- Entanglement: chains cannot pass through one another, so they act like tangled strings that resist flow.\n- Entanglement length (N_e): the typical chain length between effective entanglement points; here about 90 units.\n- Rheology: the study of how materials flow and deform.\n- Knot theory: a branch of topology that classifies tangles; the Jones polynomial is a standard knot invariant, and the trefoil is the simplest nontrivial knot.\n- Linking measures (Gauss linking integral, Milnor triple linking): numerical ways to quantify how loops or chain segments wind around each other, pairwise or in threes.\n- Molecular dynamics: computer simulation that moves each particle according to physical forces.",
-    "difficulty": "research-level",
-    "one_liner": "Molecular dynamics simulations of coarse-grained linear polymer melts use knot and linking invariants (Jones polynomial, second Vassiliev measure, Gauss linking integral, Milnor triple linking) to quantify single-chain, pairwise and triple-chain topological entanglement and relate it to the entanglement length.",
-    "plain": "Long plastic-like molecules in a melt get tangled with each other, and this tangling controls how the material flows. The authors used computer simulations of simplified polymer chains and applied mathematical tools from knot theory to measure how tangled the chains are at several levels. They report that a change in topological behaviour appears at a chain length of about 90 units, which they match to the known entanglement length, and that knots in longer chains become tighter.",
-    "why": "Entanglement length is a key parameter in polymer rheology, yet its microscopic origin is hard to pin down, so a quantitative topological measure could help connect molecular structure to flow behaviour. The text does not show how far these findings generalise beyond the simulated coarse-grained model, so their wider significance remains to be tested."
-   },
-   "abstract": "Polymer entanglement plays a central role in determining the dynamics and rheology of materials. Its microscopic origins however remain challenging to understand, partially due to the lack of meaningful quantitative approaches to account for the interplay of local topological constraints and the global polymer chain conformational complexity. Using molecular dynamics simulations of coarse-grained linear polymers in a melt, we develop a quantitative topological framework for measuring the single chain, pairwise and triple-chain entanglement and its relation to the entanglement length, a key parameter in describing polymer rheology. Our method is based on the Jones polynomial, the second Vassiliev measure, the Gauss linking integral, and the Milnor triple-linking measure, all of which are evaluated directly on linear polymers. We show that topological complexity at all levels grows systematically with molecular weight with a distinct hierarchy showcasing single and triple linking as more relevant to polymer entanglement effects. In particular, we find a topological transition at $N_e \\approx 90$ (the entanglement length) which signals the appearance of highly complex chain conformations analogous to classical knots and the emergence of a rare special type of triple linking. We find that knotting becomes tighter with molecular weight, with trefoil knots occupying a progressively smaller fraction of the polymer contour while retaining an approximately constant knot length, equal to $N_e$. These results suggest that the emergence of the entangled regime in linear polymers is accompanied by topological organization across multiple levels, extending beyond pairwise interaction (contacts) of chains alone.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00441",
-   "title": "Charged Colloidal Crystals as a Third Soft-Matter Brazovskii Platform",
-   "url": "https://arxiv.org/abs/2612.00441",
-   "authors": [
-    "Hao Wu"
-   ],
-   "label": "arXiv:2612.00441v1",
-   "primary_category": "cond-mat.soft",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "Brazovskii mechanism: a theory where thermal fluctuations of a soft mode at a finite wavelength, rather than at zero wavelength, turn a smooth change into an abrupt first-order transition. Colloids: micron-sized particles suspended in a liquid. Screened electrostatics: charges in a salty liquid interact over a short distance, the Debye length λ_D. Structure factor: a measure of how strongly a material scatters waves at each spacing, often probed by X-ray or light scattering. Spinodal: the point where a phase loses stability. Fisher–Widom line: a boundary separating regimes of different decay of correlations in fluids. Dilation field: the local fractional stretching or compression of a lattice, here θ = ∇·u. Gaussian approximation: a simplified treatment that keeps only quadratic terms, so fluctuations are treated as independent waves.",
-    "difficulty": "research-level",
-    "one_liner": "A theoretical derivation of a Gaussian shell-softening kernel for charged colloidal crystals, using the scalar dilation field as order parameter, showing a Brazovskii-type fluctuation-induced first-order transition with a spinodal at ξ_c=(1+√γ)² and a finite-interval numerical exponent of 0.502 for the structure-factor width.",
-    "plain": "The paper asks whether charged particles suspended in liquid, which arrange themselves into crystal-like lattices, can undergo the same kind of sudden structural change that has been seen in liquid crystals and block copolymers. The authors build a mathematical model from electrostatic screening and the elastic stiffness of the lattice, and they work out where the model becomes unstable and what spacing and decay patterns it predicts. The text presents these as derived predictions; it does not report experiments.",
-    "why": "If the model holds, it suggests charged colloidal crystals could be a tunable testbed for fluctuation-driven transitions, with peak position, peak width and real-space decay offering measurable links to one underlying description. The text does not include any experimental comparison, so whether these predictions match real suspensions is unknown from this text alone."
-   },
-   "abstract": "The Brazovskii mechanism describes fluctuation-induced first-order transitions associated with soft modes on a finite-wave-vector shell. Here we derive a Gaussian shell-softening kernel for charged colloidal crystals from screened electrostatic softening and nonlocal elastic rigidity, using the scalar dilation field $\\theta=\\nabla\\cdot\\mathbf u$ as the order parameter. A finite-range central-force lattice supplies the positive strain-gradient term, and Gaussian integration of the electrostatic field supplies the screened softening term. The kernel reaches its Gaussian spinodal at $\\xi_c=(1+\\sqrt{\\gamma})^2$ and yields the onset period $L\\approx2\\pi\\sqrt{\\ell\\lambda_D}$. The structure-factor width scales as $(\\xi_c-\\xi)^{1/2}$; a full-kernel numerical fit over a finite interval gives exponent $0.502$. The same kernel predicts a Fisher--Widom boundary and explicit oscillation and decay wave vectors. Peak position, peak width, and real-space decay are therefore related experimental probes of one microscopic action. Since particle charge, ionic strength, and lattice interactions provide distinct controls, these results establish charged colloidal crystals as a third soft-matter Brazovskii platform alongside liquid crystals and block copolymers.",
    "source": "arxiv"
   }
  ]

@@ -1,7 +1,50 @@
 {
  "slug": "quantitative-finance",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49526",
+   "title": "Optimal Retirement and Annuitization via Stochastic Vitality",
+   "url": "https://arxiv.org/abs/2612.49526",
+   "authors": [
+    "Criscent Birungi",
+    "Cody Hyndman"
+   ],
+   "label": "arXiv:2612.49526v1",
+   "primary_category": "q-fin.MF",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Traditional lifecycle models commonly rely on age-based mortality laws, which do not fully capture uncertainty in individual health dynamics.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Traditional lifecycle models commonly rely on age-based mortality laws, which do not fully capture uncertainty in individual health dynamics. This paper develops a vitality-based mortality framework in which death occurs when a latent health reserve is depleted, so that mortality risk evolves stochastically over the life cycle. The agent optimally chooses consumption, labor supply, portfolio allocation, and the timing of irreversible annuitization under joint financial and mortality risk, with utility defined over habit-adjusted consumption and leisure. We formulate the joint control and stopping problem as a two-dimensional variational inequality. Freezing the flow term in the reduced Hamilton-Jacobi-Bellman equation yields a closed-form continuation proxy and explicit consumption, labor and portfolio rules. On the interior working branch, higher vitality volatility raises consumption and lowers labor at given wealth and vitality, with the largest consumption effect at low vitality. The separable wealth dependence yields the Merton share. The annuity payout and the feasibility of purchase vary with vitality, and the location of an optimal stopping boundary remains undetermined. Our illustrations impose a feasible annuitization threshold. A feasible strategy financed by labor income gives an independent lower bound on the wealth required for immediate annuitization to be optimal. From a societal perspective, the vitality-based framework provides a quantitative basis for studying retirement decisions under heterogeneous, personalized longevity risk, and for connecting health uncertainty to annuity demand, late-life labor supply, and the design of retirement systems in aging populations.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49758",
+   "title": "Risk and ambiguity in linear credibility",
+   "url": "https://arxiv.org/abs/2612.49758",
+   "authors": [
+    "Christopher Bier-Wong"
+   ],
+   "label": "arXiv:2612.49758v1",
+   "primary_category": "q-fin.RM",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "In classical linear credibility, one combines two predictors of a policyholder's future risk premium: the collective premium and the individual claim average.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "In classical linear credibility, one combines two predictors of a policyholder's future risk premium: the collective premium and the individual claim average. In practice, however, the collective premium can be misspecified, historical claims can be affected by social inflation, and reporting or censoring mechanisms can cause dependence between the errors of both predictors. Because these sources of error are difficult to quantify directly, insurance portfolios face model ambiguity alongside the underlying risk. In this paper, we develop a distributionally robust credibility framework in the B\\\"uhlmann--Straub model to examine how ambiguity alters the weight placed on past claims. We show that ambiguity about the collective premium increases credibility, ambiguity about individual claims lowers it, and dependence uncertainty between their errors pushes credibility toward zero or one. Under Wasserstein ambiguity, the effective exposure of unusually large years is capped, and older periods are discounted to zero under nonstationary ambiguity. Under $f$-divergence ambiguity, classical exposure proportions remain optimal for exponential dispersion families, and higher moments determine whether credibility rises or falls.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49610",
    "title": "Volatility Drag in Short-Maturity Options on Leveraged Exchange-Traded Funds",
@@ -14,12 +57,12 @@
    "primary_category": "q-fin.PR",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "This paper studies short-maturity options on leveraged exchange-traded funds (LETFs).",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "This paper studies short-maturity options on leveraged exchange-traded funds (LETFs).",
+    "plain": "",
+    "why": ""
    },
    "abstract": "This paper studies short-maturity options on leveraged exchange-traded funds (LETFs). Although the effect of volatility drag on LETF returns is well understood, less is known about its impact on option prices. We first establish a new scaling rule that characterizes how leverage shapes the near-the-money implied volatility smile of LETF options as maturity tends to zero. This rule is universal in that it holds regardless of the specific model within a broad class of stochastic volatility models. We then isolate the effect of volatility drag on option prices by introducing a hypothetical benchmark that preserves the LETF's leveraged exposure and financing terms but incurs no drag. Using this benchmark, we quantify how much volatility drag reduces the prices of European, down-and-out barrier, and fixed-strike lookback calls. Our results show that volatility drag can have a substantial impact on option prices even at short maturities.",
    "source": "arxiv"
@@ -36,12 +79,12 @@
    "primary_category": "q-fin.RM",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Convexity and quasi-convexity of risk measures are commonly interpreted as a preference for diversification.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Convexity and quasi-convexity of risk measures are commonly interpreted as a preference for diversification.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Convexity and quasi-convexity of risk measures are commonly interpreted as a preference for diversification. The simplest and most natural scenario for diversification is that over a pool of independent and identically distributed (iid) risks, which widely appears in insurance and economics. A natural question is whether a preference for iid losses already imply convexity or quasi-convexity. We investigate this question through several notions of diversification for iid risks. In particular, we focus on iid diversification monotonicity (IDM), which requires that more balanced allocations of portfolio weights, in the sense of majorization, receive lower risk assessment. Our main result establishes that IDM is equivalent to functional convexity for shortfall risk measures, optimized certainty equivalents under a mild condition, and continuous distortion risk measures. Several weaker iid diversification requirements than IDM lead to different implications on functional convexity. These equivalence relations do not extend to general law-invariant monetary risk measures outside the considered classes.",
    "source": "arxiv"
@@ -858,50 +901,6 @@
     "why": "Many investment strategies are judged by how much they beat a benchmark, so framing the learning problem around that goal is a sensible design choice. The text presents this as a proof of concept on a small universe, so its general usefulness beyond these tests is not established here."
    },
    "abstract": "While most work on reinforcement learning for portfolio optimization assumes an action space of next-timestep portfolio weights, this study explores a novel approach in which the action space consists of recommended active weights with respect to a given benchmark. By asking the RL agent to learn only tilts with respect to a given set of benchmark weights rather than full portfolio weights, this approach reduces the burden placed on the RL agent in its goal to surpass the benchmark. Focusing on information ratio as the central measure of out-of-sample performance, we introduce the differential information ratio - a straightforward generalization to the context of active management of (Moody & Saffell, 1998)'s differential Sharpe ratio - as our reward function. Like (Sood et al, 2026), who use the differential Sharpe ratio for their RL reward, we compare our RL approach to strategies based on traditional mean-variance-optimization (MVO) methods, but within the context of an active management approach, where the RL agent learns active weights with respect to a given benchmark and the reward is defined specifically with respect to the benchmark. As a proof of concept, we implement our study on a universe of 11 SPY GICs sector ETFs for both a cap-weighted benchmark (SPY), and an equal-weighted benchmark, showing that our active RL-based methodology surpasses both benchmarks and the corresponding active MVO-based strategies.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01061",
-   "title": "Uniform Estimation of Portfolio Fourth Moments in a Basis of Sign Symmetry",
-   "url": "https://arxiv.org/abs/2612.01061",
-   "authors": [
-    "Xiaoyu Li",
-    "Zhizhou Sha",
-    "Shuozhe Li"
-   ],
-   "label": "arXiv:2612.01061v1",
-   "primary_category": "math.ST",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Portfolio weights: the fraction of money put in each asset; a portfolio's return is a weighted sum of asset returns.\n- Fourth moment: the average of the portfolio return raised to the fourth power; it captures tail risk and extreme days.\n- Co-kurtosis tensor: the multi-way table of fourth-moment relationships among all asset pairs and quadruples; large and costly to estimate.\n- Minimax rate: the best accuracy any estimator can guarantee in the worst case, and lower bounds show it cannot be beaten.\n- Sign symmetry in a basis: the distribution looks the same when signs of coordinates are flipped, in a chosen set of directions.\n- Orthogonal basis / eigenbasis: a set of mutually perpendicular directions, such as those given by principal components of a covariance matrix.\n- Median-of-means: a robust averaging method that resists heavy-tailed outliers.\n- Factor model: returns driven by a few common factors plus noise; eigengap is the gap between the largest eigenvalues that separates factor directions from the rest.\n- Effective rank: a measure of how many directions meaningfully contribute to variation.",
-    "difficulty": "research-level",
-    "one_liner": "The paper studies uniform estimation of portfolio fourth moments across all weight vectors under sign-symmetry assumptions in a chosen orthogonal basis, giving relative-error rates, matching lower bounds, and a factor-model extension tied to the eigenbasis of a covariance estimate.",
-    "plain": "The paper asks how well one can estimate the \"fourth moment\" of a portfolio, a measure of how much extreme swings tend to occur together, for every possible mix of assets at once, using a limited number of daily return observations. The authors show that if the returns have a certain symmetry in a suitable coordinate system, the problem reduces to estimating a set of simpler matrix entries, which can be done in polynomial time. They also derive matching lower bounds on the achievable accuracy and test the method on 49 daily industry portfolios.",
-    "why": "Portfolio risk models often need fourth-moment (co-kurtosis) information, which is hard to estimate when the number of assets is large relative to the sample size. The paper's relative-error rate and its link to effective rank may be useful for thinking about when such estimates are reliable, though the practical gains on real data are described as modest at moderate sample sizes."
-   },
-   "abstract": "We study uniform estimation of the portfolio fourth moment $m_4(w) = \\mathbb{E}\\langle w,x\\rangle^4$ over weights $w\\in\\mathbb{R}^n$ of $n$ assets from $T$ i.i.d. observations. Without structure, the minimax rate $\\sqrt{n/T}$ is attained only by exponential-time estimators, the sample cokurtosis tensor needs $T$ of order $n^2$ (sub-Gaussian case), and no polynomial-time procedure is known to succeed when $T$ is of order $n$. Motivated by even-core estimators, we analyze laws sign-symmetric in an orthogonal basis. In a known basis, normalizing $m_4(w)$ by the squared variance gives a quadratic form on the probability simplex, reducing uniform tensor control to entrywise matrix control: an $O(n^2T)$ median-of-means estimator attains uniform relative error $\\sqrt{\\mu\\log n/T}$ under eighth moments bounded by $\\mu$, matched by minimax lower bounds in $(n,T)$ for fixed $\\mu$ and jointly in $(n,\\mu,T)$ for $T\\ge\\mu\\log n$. For an eigenbasis of an independent covariance estimate $\\widehat{\\Sigma}$ in a factor model with $r$ sign-symmetric factors and a rotation-invariant bulk, only the $r$ factor directions matter, adding error $\\sqrt{\\mu_* r}\\|\\widehat{\\Sigma}-\\Sigma\\|_{\\mathrm{op}}/g$ on the scale $\\|\\Sigma\\|_{\\mathrm{op}}^2\\|w\\|^4$ ($g$ the eigengap). A one-factor Gaussian lower bound of order $\\sqrt{n\\sigma^2/(\\theta T)}$ (for $T$ above a threshold of order $n\\sigma^2\\theta/g^2$) links the rate to effective rank. We also derive the exact expectation of the HOSVD Gram matrix. Simulations confirm the contrast between relative and absolute scales and the bias floor without bulk rotation invariance, while studies on 49 daily industry portfolios show how non-stationarity and extreme-day concentration keep Gaussian and elliptical baselines competitive at moderate $T$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01555",
-   "title": "A Note on Geometric Spot Response and Smile Transport",
-   "url": "https://arxiv.org/abs/2612.01555",
-   "authors": [
-    "Tatsuki Nakajima"
-   ],
-   "label": "arXiv:2612.01555v1",
-   "primary_category": "q-fin.MF",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Implied volatility: the volatility that makes a model option price match the market price; its plot against strike is the \"smile\" or \"skew\".\n- Short-maturity regime: the asymptotic behaviour as time to expiry goes to zero.\n- Stochastic volatility: models where volatility is itself random and follows its own process.\n- Diffusion and Markov process: a continuously moving random process whose future depends only on its present state.\n- Quadratic covariation: a measure of how two random processes jointly fluctuate, used here to define the spot response.\n- Hamilton–Jacobi equation: a nonlinear partial differential equation from optimal control and geometry; here it links the smile's transport to a least-action quantity.\n- Gaussian curvature: a measure of how a surface bends, here applied to the metric induced by the diffusion.\n- Skew-stickiness ratio: a standard summary of how the smile moves when the spot price changes.",
-    "difficulty": "research-level",
-    "one_liner": "The paper gives a geometric reading of the short-maturity spot response of the implied-volatility smile for Markov diffusions, and uses a Hamilton–Jacobi relation in translation-invariant one-factor stochastic-volatility models to relate the smile's leading transport coefficients to the least action and the Gaussian curvature of the diffusion metric.",
-    "plain": "Option prices imply a \"smile\": the volatility needed to match market prices varies with strike. This note studies how that smile shifts when the underlying asset's price moves, for short-dated options, and describes that shift as movement along a geometric direction tied to the model. For one common family of stochastic-volatility models, it shows how the first terms of this shift are constrained, and how the first non-universal term can be written using the curvature of the model's geometry.",
-    "why": "It offers a geometric language for a known static-versus-dynamic restriction on smile behaviour in one-factor models, which may help organise model comparisons. The text does not show practical consequences beyond this reformulation, and its claims are limited to the stated model class."
-   },
-   "abstract": "We study the spot response of the implied-volatility smile in the short-maturity regime and relate it to the geometry of the underlying diffusion. A spot response defined through quadratic covariation admits a geometric interpretation, for Markov diffusions, as a directional derivative along the metric normal to log-forward level sets. Applying this response to short-maturity implied volatility defines a model-induced smile transport field. For a translation-invariant one-factor stochastic-volatility (1FSV) model, the Hamilton--Jacobi relation constrains the leading finite-moneyness transport in terms of the least action and its strike derivative. Its at-the-money expansion recovers the known universal short-maturity skew-stickiness ratio and shows that the first non-universal transport coefficient can be expressed using Gaussian curvature of the diffusion metric. The resulting framework provides a geometric reformulation of the known static--dynamic restriction in 1FSV models, linking quadratic-covariation response to short-time diffusion geometry.",
    "source": "arxiv"
   }
  ]

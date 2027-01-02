@@ -1,7 +1,50 @@
 {
  "slug": "galaxies",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49228",
+   "title": "Magnetic tidal Love number of a black hole in a collisionless halo",
+   "url": "https://arxiv.org/abs/2612.49228",
+   "authors": [
+    "Sayasachi Pal"
+   ],
+   "label": "arXiv:2612.49228v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "For a black hole surrounded by matter, fluid models predict different axial (magnetic) tidal Love numbers for the strictly static and irrotational closures.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "For a black hole surrounded by matter, fluid models predict different axial (magnetic) tidal Love numbers for the strictly static and irrotational closures. For collisionless matter, we derive the axial stress-energy perturbation from the linearized Vlasov equation with a retarded tide. In the slow-tide limit, an isotropic halo with no orbits lost to capture by the black hole reproduces the strictly static closure exactly. At high frequency, the velocity field approaches the irrotational limit. Anisotropic halos generally obey neither closure. In the models studied, radial bias reduces the slow-tide $\\ell=2$ Love number when the halo dominates apsidal precession. In this regime, the ratio to the static value ranges from 0.29 to 0.86 for halos whose anisotropy increases outward. The trend reverses when relativistic precession dominates, and tangential bias can then make the Love number negative. For circular orbits, the static problem in full general relativity reduces to a single equation with a radial permeability whose zeros generically preclude a regular static solution. We compute apsidal precession in adiabatically grown dark matter spikes from their truncated density profiles. Let $r_t$ denote the radius at which halo-induced and relativistic precession would cancel in an untruncated spike. For nearly Keplerian orbits, spikes truncated inside about $2r_t$ give a negative correction to the static closure, except near the black hole, where capture is important. The correction is positive for spikes extending beyond about $4r_t$. Between these radii, the sign and magnitude of the correction depend on the truncation. This pattern holds for both truncation prescriptions over the range of cusp slopes studied. Direct particle integrations support the predicted orbital response in each regime.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.49250",
+   "title": "Broad H$\\alpha$ persistence reveals contamination at the low-mass end of the DESI black hole census",
+   "url": "https://arxiv.org/abs/2612.49250",
+   "authors": [
+    "Subhadeep Dutta",
+    "Sabyasachi Pal"
+   ],
+   "label": "arXiv:2612.49250v1",
+   "primary_category": "astro-ph.GA",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Black hole masses below $10^{6}\\,M_\\odot$ in the first data release of the Dark Energy Spectroscopic Instrument (DESI) are based on a weak broad H$\\alpha$ line in one spectrum.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Black hole masses below $10^{6}\\,M_\\odot$ in the first data release of the Dark Energy Spectroscopic Instrument (DESI) are based on a weak broad H$\\alpha$ line in one spectrum. We have studied the persistence of the broad line in 424 galaxies of this census using Sloan Digital Sky Survey spectra taken typically 16 yr earlier. The spectra were fitted in two tests which treat ionized outflows differently, and the sensitivity was estimated using simulated lines. Below $10^{6}\\,M_\\odot$, the two tests detect a broad line at both dates in 34 and 33 of 118 galaxies, but 44 and 58 are expected if all lines are real and constant. Only 24 of 39 low-mass lines which the first test should easily find in DESI are detected, but 205 of 210 above $10^{6.5}\\,M_\\odot$. The fraction of real lines is estimated to be 75 per cent (95 per cent interval 65-83) below $10^{6.5}\\,M_\\odot$, or lower if false detections are frequent, and 99 per cent above. The low-mass end is contaminated, most probably by outflows. Only 14 of the 118 pass both tests at both dates, and their line widths are typically 1.6 times the published ones.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.51160",
    "title": "Not the Black Hole: Gaia Resolves a Flare in an Active Galaxy into a Likely Supernova beside the Nucleus",
@@ -13,12 +56,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Flares at the centres of galaxies show how black holes feed and tear stars apart.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Flares at the centres of galaxies show how black holes feed and tear stars apart.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Flares at the centres of galaxies show how black holes feed and tear stars apart. But stars also explode there, and images from the ground easily blend such a supernova with the nucleus. Gaia can tell them apart: for ten years this satellite scanned the whole sky again and again, resolving details of about $0.1''$. We demonstrate this with a visible flare of 2019 in the Seyfert galaxy NGC 2110, which had been attributed to its active nucleus. Gaia's individual observations, now public, show that the light came from a separate source, $0.65''$ or 110 pc in projection from the black hole. The source outshone the visible nucleus, faded fivefold in 54 days, and was absent both before and after. Its luminosity, its fading and its spectra, also taken by Gaia, show that it was most likely a supernova. To our knowledge, this is the first transient separated from a galaxy's nucleus in Gaia's published pixels. Gaia could have revealed a source ten times fainter, or one several times closer to the nucleus. Its archive holds such observations for galaxies over the whole sky. They can uncover supernovae that hide among the flares ascribed to black holes, and leave a cleaner sample of flares that are truly nuclear.",
    "source": "arxiv"
@@ -34,12 +77,12 @@
    "primary_category": "astro-ph.GA",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "We present a regularized classical-fluid description of spiral-galaxy rotation curves based on a Maxwell-like reformulation of fluid dynamics and a Boltzmann transport approximation for turbulent disk gas.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "We present a regularized classical-fluid description of spiral-galaxy rotation curves based on a Maxwell-like reformulation of fluid dynamics and a Boltzmann transport approximation for turbulent disk gas.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "We present a regularized classical-fluid description of spiral-galaxy rotation curves based on a Maxwell-like reformulation of fluid dynamics and a Boltzmann transport approximation for turbulent disk gas. A vorticity field constrained by boundary data near the galactic center is fitted to IC 0342, NGC 0660, NGC 1365, NGC 5194, NGC 5457, NGC 5236, and the Milky Way. The analytical model reproduces the main inner and outer features of the measured curves, but its phenomenological agreement does not by itself determine the underlying mass distribution or exclude dark components.",
    "source": "arxiv"
@@ -1046,48 +1089,6 @@
     "why": "Black hole mass estimates from this method are widely used across studies of galaxy growth, so a systematic shift of up to about 0.6 dex (a factor of roughly 4) for the most massive objects would matter if it holds. The text is a single-author reanalysis that depends on adopted thin-disk models and spin assumptions, so its size and robustness are not yet settled by independent checks."
    },
    "abstract": "Thin accretion disks around supermassive black holes (BHs) are thought to be the powerhouse of most active galactic nuclei (AGN). Given the disk luminosity and the spectral energy distribution (SED), one can derive the characteristic properties of AGN using scaling relationships between the disk luminosity at a certain wavelength, the size of the broad line region (BLR), and the width of the emission lines emitted by the gas surrounding the BH. In this paper, I discuss the limitations of the scaling relations used for decades to estimate the central BH mass and show that a BLR size based only on $(\\lambda L_{\\lambda}) ^{\\beta}$ leads, in many cases, to erroneous results. This is because the number of ionizing photons emitted by the disk, which underpins such scaling relations, depends on both BH mass and accretion rate and cannot be uniquely determined from monochromatic luminosities like $L_{5100}$ and $L_{3000}$. Adding a second term proportional to $\\lambda L_{\\lambda} /M_{BH}$ to the BLR size equation significantly changes $R_{\\rm BLR}$ and $M_{\\rm BH}$. I applied the two-term method to several large AGN samples and found that for the adopted thin-disk models with spin parameters of 0.7 or less, the new method yields black hole masses that are systematically smaller than conventional single-term estimates, by up to about 0.6 dex for the most massive AGN.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00175",
-   "title": "Formation of supermassive black holes in galactic nuclei. III. Merging intermediate-mass black holes and intermediate-mass ratio inspirals as LISA probes of seed growth",
-   "url": "https://arxiv.org/abs/2612.00175",
-   "authors": [
-    "Abbas Askar"
-   ],
-   "label": "arXiv:2612.00175v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Intermediate-mass black hole (IMBH): a black hole of roughly 100 to 100,000 times the Sun's mass, between stellar and supermassive sizes.\n- Supermassive black hole: a black hole of millions to billions of solar masses, found at galaxy centres.\n- Nuclear star cluster (NSC): a dense cluster of stars at the centre of a galaxy.\n- Dynamical friction: the drag that makes massive objects sink toward a galaxy's centre over time.\n- Eddington rate: the maximum steady growth rate of a black hole when gas pushes outward against its pull; 10% of it means growth well below that limit.\n- Gravitational waves: ripples in spacetime from merging black holes; LISA is a planned space detector for them.\n- Intermediate-mass ratio inspiral (IMRI): a smaller black hole spiralling into a much larger one, with mass ratio between about 1e-4 and 1e-2.\n- Gravitational-wave recoil: a kick that merging black holes can receive, which can eject them from the galaxy centre.\n- Population synthesis: statistical simulation of many galaxies to predict the overall population of events.",
-    "difficulty": "research-level",
-    "one_liner": "A population-synthesis study predicting how many gravitational-wave events from merging intermediate-mass black holes (and intermediate-mass ratio inspirals) the LISA space detector could see, and how gas accretion onto the central black hole changes those predictions.",
-    "plain": "The paper asks whether a future space-based gravitational-wave detector, LISA, could spot collisions between black holes of intermediate mass that sink into the centres of galaxies. These mid-sized black holes may be the seeds that grow into supermassive black holes. The authors simulate galaxies and their central star clusters across 42 models and count the expected detections.",
-    "why": "It links a open question about how supermassive black holes form to a specific observable signal that LISA could measure. The text expects only a few detections, so it is a constraint on the scenario rather than a confirmed test, and the authors also warn that other formation routes can produce similar signals."
-   },
-   "abstract": "Intermediate-mass black holes (IMBHs) formed in dense star clusters can reach galactic centres when their host clusters sink by dynamical friction and merge into nuclear star clusters (NSCs). These IMBHs could seed supermassive black holes or contribute to their growth. We predict the number and properties of mergers detectable with the Laser Interferometer Space Antenna (LISA) when multiple IMBHs reach the same nucleus, and assess whether these observations could constrain this formation and growth scenario. We extend our population synthesis of galaxies and NSCs to follow IMBH delivery, central black hole growth through gas accretion, mergers, and gravitational-wave recoil. We compute expected LISA detections for 42 models. In our fiducial model, the central black hole doubles its mass every 300 Myr, about 10% of the Eddington rate. We expect 2.3 detections in four years using the present-day number density of galaxies, or 0.76 using the observed number density of galaxies of the same stellar mass at the merger redshift. For NSCs assembled between redshifts 4 and 1, our models give 0.1-6 detections, depending mainly on how many IMBHs reach the nucleus and when they arrive. Gas accretion increases the fraction of detected heavy intermediate-mass ratio inspirals (IMRIs; mass ratios $10^{-4} \\le q < 10^{-2}$) from 2.3% to 23%. This difference remains when less favourable assumptions are combined, but with six times fewer detections. LISA could constrain this scenario, although few detections are expected. In our fiducial models, the probability of detecting at least one IMRI in four years is 41% with accretion and 5% without it. However, IMBHs merging with a pre-existing massive black hole also produce IMRIs. A high IMRI fraction alone would therefore not establish growth of a delivered seed by gas accretion. Other formation channels and model uncertainties must be considered.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00166",
-   "title": "Cosmic Distances from Neutrino Spectra",
-   "url": "https://arxiv.org/abs/2612.00166",
-   "authors": [
-    "Gonzalo Herrera"
-   ],
-   "label": "arXiv:2612.00166v1",
-   "primary_category": "astro-ph.CO",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- The cosmic distance ladder: a chain of distance methods, each calibrated by the one before, used to measure how fast the Universe expands (the Hubble constant).\n- Type Ia supernovae: exploding stars with a known peak brightness, used as standard candles to measure distance.\n- Neutrinos: nearly massless, weakly interacting particles; IceCube is a detector in Antarctic ice that records them.\n- Accreting supermassive black holes: black holes at galaxy centers that pull in gas; a hot surrounding region called a corona can accelerate protons, which produce neutrinos.\n- Spectral index: a number describing how the brightness of a source falls off across energies; a \"harder\" spectrum has more high-energy output.\n- Seyfert galaxies: galaxies with bright, active central black holes; NGC 1068 and NGC 4151 are two examples.\n- Calibration: fixing a relation using objects whose distances are already known independently.\n- Opacity to neutrinos: whether high-energy neutrinos are absorbed on their way across the Universe.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes using the energy spectrum of high-energy neutrinos from accreting supermassive black hole coronae, via a luminosity-hardness relation, as a distance indicator that could constrain the Hubble constant and neutrino opacity of the Universe.",
-    "plain": "Astronomers measure how far away objects are using a \"ladder\" of methods, almost all based on light. This paper proposes a different rung: the energy pattern of neutrinos, tiny particles that pass almost unhindered through space, coming from giant black holes at the centers of galaxies. The authors argue that brighter sources of these neutrinos look \"harder\" (carry more high-energy particles), which could be used to infer distance, similar to how brighter type Ia supernovae fade more slowly.",
-    "why": "If the relation holds, it would give a distance method that does not depend on light, which could help with the ongoing disagreement over the Hubble constant (the rate at which the Universe expands). The text only shows that the two brightest nearby Seyfert galaxies in IceCube data are consistent with the predicted relation, so its value depends on whether a larger sample supports it."
-   },
-   "abstract": "The cosmic distance ladder has so far been built almost entirely with photons. Here we show that high-energy neutrinos can measure cosmic distances with their own spectra. In the coronae of accreting supermassive black holes, the maximum proton energy sets both the neutrino luminosity and the spectral index seen by neutrino telescopes, so that brighter sources appear harder, much as brighter type Ia supernovae fade more slowly. The spectrum fixes where the proton cutoff lies but not how much power is injected below it, but in coronal models that normalization is expected to follow the black hole mass. Calibrated on nearby sources with redshift-independent distances, the relation would turn neutrino telescopes into a distance ladder able to measure the Hubble constant below 10% precision and to test the opacity of the Universe to high-energy neutrinos. The two currently brightest Seyfert galaxies in IceCube data, NGC 1068 and NGC 4151, are consistent with the predicted relation. Once established with a larger population of sources, this luminosity-hardness calibration would enable an independent, direct neutrino cosmology.",
    "source": "arxiv"
   }
  ]

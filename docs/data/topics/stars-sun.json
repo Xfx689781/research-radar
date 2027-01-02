@@ -1,7 +1,54 @@
 {
  "slug": "stars-sun",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50411",
+   "title": "Stellar Spectral Libraries for Stellar Population Studies",
+   "url": "https://arxiv.org/abs/2612.50411",
+   "authors": [
+    "Paula R. T. Coelho"
+   ],
+   "label": "arXiv:2612.50411v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "This talk presents a systematic review of stellar spectral libraries (SSLs) and their evolution in astronomical research, with a focus on their role in stellar population studies.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "This talk presents a systematic review of stellar spectral libraries (SSLs) and their evolution in astronomical research, with a focus on their role in stellar population studies. Through a literature search covering publications from 1899 to 2024, we trace the development of SSLs from early photographic surveys to modern high-resolution digital collections. We examine the current state-of-the-art in both observational and synthetic libraries, discussing their relative strengths and impacts on the field. The review highlights how technological advances expand the capabilities of libraries, and it discusses future perspectives with upcoming facilities and the challenges of managing increasingly large datasets.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50031",
+   "title": "Mass transfer from red giants makes old $\\alpha$-rich stars appear young",
+   "url": "https://arxiv.org/abs/2612.50031",
+   "authors": [
+    "Jiadong Li",
+    "Han-Yuan Zhang",
+    "Hans-Walter Rix",
+    "Yuan-Sen Ting",
+    "Yu-Ting Wang",
+    "Na'ama Hallakoun"
+   ],
+   "label": "arXiv:2612.50031v1",
+   "primary_category": "astro-ph.SR",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "The Milky Way's old thick disc contains $\\alpha$-rich stars whose present-day masses imply ages of only a few billion years.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The Milky Way's old thick disc contains $\\alpha$-rich stars whose present-day masses imply ages of only a few billion years. These apparently young stars may be old but have gained mass from red giants through stable transfer, which could leave the donor star's core as a white dwarf in a wide orbit. We test this prediction with Gaia DR4 astrometric orbits for a LAMOST sample of apparently young $\\alpha$-rich turn-off stars and subgiants with precise age estimates. After correcting for missed orbits, we find companions with periods of 316-1,778 days around 22 per cent of these stars, compared to 4 per cent of older $\\alpha$-rich stars. The mass distribution of these unseen companions peaks sharply at $\\sim 0.5 M_\\odot$. Their masses suggest that they are white dwarfs, left after giants lost their envelopes near the red giant branch tip. The age of the thick disc and the apparent ages of the mass gainers together constrain the initial masses of the donors. For a 12 Gyr thick disc, these two clocks point to red giants born with about $1 M_\\odot$. In the LAMOST sample, the excess is concentrated in low-eccentricity orbits of 500-1,000 days. The wide orbits and the mass gained both indicate stable transfer from an initially heavier star, which recent models allow but classical stability criteria do not. In our sample, one in six apparently young $\\alpha$-rich stars has a long-period companion in excess of the normal binary population, presumably the white-dwarf remnant of a red giant. This identifies stable mass transfer as an important channel for making old stars appear young.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50148",
    "title": "Large Solar Flare Prediction Using Multimodal Fusion Models with High-energy-density Parameters and Nonpotentiality-parameter Maps",
@@ -97,12 +144,12 @@
    "primary_category": "astro-ph.SR",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Previous studies show that the high photospheric free energy density (HED) region is closely related to solar flares and that HED parameter-based models perform well in flare prediction.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Previous studies show that the high photospheric free energy density (HED) region is closely related to solar flares and that HED parameter-based models perform well in flare prediction.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Previous studies show that the high photospheric free energy density (HED) region is closely related to solar flares and that HED parameter-based models perform well in flare prediction. However, HED parameters may not fully represent spatial structure within the region. To capture spatial features, we pioneer nonpotentiality-parameter (NP) maps for flare prediction. Using four data sets (HED parameters, NP maps, SHARP parameters, and SHARP magnetograms), we develop a parameter-based Transformer, an image-based MViT, and two multimodal fusion models for $\\geq$M-class flare prediction within 24 hr, and then compare model performance across different data inputs. For the probability-weighted fusion model, we apply SHAP and Grad-CAM++ to explain its member models. The main results are as follows: (1) NP map-based models outperform SHARP magnetogram-based models. (2) Models using HED parameters and NP maps both outperform those using SHARP parameters and magnetograms. HED parameter-based and SHARP parameter-based models outperform corresponding image-based models. (3) Using HED parameters and NP maps, the probability-weighted fusion model achieves the highest performance, with TSS and BSS values of $0.774\\pm0.056$ and $0.616\\pm0.056$, respectively. (4) SHAP analysis shows that $E_{\\mathrm{free}}$ has the greatest impact on Transformer predictions. (5) Grad-CAM++ values of four types of NP maps show moderate correlations with $E_{\\mathrm{free}}$, and weak correlations with other HED parameters, indicating partial overlap in information represented by NP maps and HED parameters. Together with the improved performance of the fusion model, these results suggest that NP maps may provide spatial structural information not fully represented by HED parameters.",
    "source": "arxiv"
@@ -120,12 +167,12 @@
    "primary_category": "astro-ph.HE",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Context.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Context.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Context. The radial motion of astrophysical sources modifies their observed spectral energy distributions through relativistic Doppler beaming, potentially producing measurable photometric variability. Aims. We investigate the wavelength dependence of Doppler-induced photometric variability in binaries and objects orbiting supermassive black holes, and explore its potential for identifying candidate dormant black-hole binaries. Methods. We apply relativistic transformations of spectral flux density to thermal emission models. For unresolved binaries, we combine the component fluxes and introduce a bolometrically defined characteristic temperature as an approximate guide to passband selection. We derive limiting orbital periods and velocities using the Roche-lobe constraint. Results. Representative main-sequence binaries exhibit peak-to-peak variations of several millimagnitudes, including approximately 0.003 mag for a K0V + M0V binary at 573--583 nm. Our illustrative thermal model of Cen X-3, which hosts an accreting neutron star, yields approximately 0.014 mag in the 5--30 keV band. For S2 in the Galactic centre, we obtain 0.024 mag in the $K$ band; dusty objects may exhibit larger fractional variations. The limiting orbital periods of detached black-hole binaries range from less than a day for compact main-sequence companions to several years for red supergiants. Conclusions. Precision multi-band photometry can complement spectroscopy and astrometry in characterising orbital motion and identifying candidate dormant black-hole binaries. Detectability depends on the component spectra, orbital configuration, passband, and competing variability.",
    "source": "arxiv"
@@ -1161,56 +1208,6 @@
     "why": "Knowing where these black holes form tells us how black holes and their companions are made, and the sample is the first large enough for such population studies. The paper's estimates depend on modelling choices, so the numbers should be read as model-based rather than settled; the authors also report a value for the lower edge of the pair-instability mass gap that they say agrees with gravitational-wave constraints."
    },
    "abstract": "The Gaia Data Release 4 (DR4) contains 26 candidate dormant black holes (BHs) in detached binaries with luminous companions, the first sample large enough for population studies. Their formation channel, isolated binaries or star clusters, remains a key open question. Here, we present a Bayesian inference study comparing their orbital periods, eccentricities, and mass ratios with two synthetic populations of detectable dormant BHs: one formed in low-mass young star clusters, simulated with the $N$-body code PeTar coupled with SEVN, and one formed through isolated binary evolution, simulated with SEVN under the same assumptions. With this approach, we aim to quantify how many dormant BHs formed dynamically in clusters. Our simulations indicate that $71_{-16}^{+11}\\%$ of all dormant BHs form in clusters, but, as they are harder to detect, they make up only $43_{-16}^{+16}\\%$ of the detected sample. The combined model is strongly preferred over purely isolated ($\\ln\\mathcal{B}=5.1$) and purely dynamical ($\\ln\\mathcal{B}=8.4$) models. If $\\sim16\\%$ of stars form in low-mass bound clusters, clusters are $\\sim4$ times more efficient per unit stellar mass than the field at forming detectable Gaia BHs. We classify eight systems, including Gaia BH1 and BH3, as likely to originate from clusters and ten as isolated, while six remain undetermined. Eccentricity is the main discriminant: all cluster-originated systems have $e \\geq 0.43$, while most isolated ones have $e\\leq0.21$. Using a weakly modelled inference method, we estimate the lower edge of the pair-instability mass gap to be at $\\sim43.7^{+7.1}_{-6.3}\\,$M$_\\odot$, consistent with gravitational-wave constraints. Our simulations indicate that, under state-of-the-art assumptions for natal kicks and binary evolution, both isolated binary evolution and cluster dynamics play a role in the evolution of dormant BHs.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01822",
-   "title": "Large-sample Statistics of Flares in Eclipsing Binaries Based on TESS and Gaia Data",
-   "url": "https://arxiv.org/abs/2612.01822",
-   "authors": [
-    "Yu-Fei Chen",
-    "Sheng-Bang Qian",
-    "Li-Ying Zhu",
-    "Xiao Zhou",
-    "Fang-Bin Meng",
-    "Er-Gang Zhao"
-   ],
-   "label": "arXiv:2612.01822v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Stellar flare: a sudden brightening of a star's surface, caused by magnetic energy being released.\n- Eclipsing binary: two stars orbiting each other so that they periodically block each other's light, producing dips in brightness.\n- TESS: a NASA space telescope that measures star brightness over time (light curves).\n- Gaia DR3: a catalog of precise star positions, distances and physical properties, used here for each component's parameters.\n- Spectral type: a classification (A, F, G, K, M) based on surface temperature; M stars are the coolest and dimmest common dwarfs.\n- Flare frequency distribution dN/dE: how often flares of a given energy occur; a steeper slope means small flares are much more common than big ones.\n- Superflare: an unusually energetic flare, far larger than typical solar flares.",
-    "difficulty": "research-level",
-    "one_liner": "A statistical survey of flares in 3420 TESS eclipsing binaries, using Gaia DR3 component parameters, that reports flare rates by spectral type, a flare frequency index near 1.68, and comparisons between binary and single-star flares.",
-    "plain": "Stars sometimes release sudden bursts of light called flares. This paper looks for them in a large set of star pairs that pass in front of each other (eclipsing binaries), using data from NASA's TESS satellite. The authors built an automated method to spot flares and estimate how much energy each one released, then compared flare behavior with the basic properties of the stars.",
-    "why": "Most earlier flare studies focused on single stars, especially rare superflares, so a large statistical sample is a useful complement. The results may bear on how stellar magnetic activity evolves and on whether flaring stars are hospitable to planets, though the text itself does not establish those links."
-   },
-   "abstract": "Stellar flares are one of the most prominent phenomena on the surface of stars, and they can have a profound impact on the space environment, constrain the stellar magnetic evolution theory, and support livable exoplanet surveys. Limited by observations, previous research was aimed at individual flaring stars, especially those with superflares. Here we searched for flares in a large-scale eclipsing-binary catalog to check their overall behavior. We constructed a new method to automatically recognize flares, extract the flare signal from a light-curve base on the adjacent flux-difference array, and calculate flare energy in terms of the synthetic luminosity of binaries. Utilizing this method, we analyzed 3420 Transiting Exoplanet Survey Satellite (TESS) eclipsing binaries, 1330 of which return 9090 flare signals. Based on the result, we provide statistics that show relations between flare behavior and individual component parameters that are obtained from Gaia DR3. The main conclusions include: (1) the flare rate among different spectral types of stars increases from A to M types, and over 60% of M-type stars in binaries have flares; (2) the frequency of flares $dN/dE \\sim 1.68 \\pm 0.05$, and this is similar to the most active G-type dwarfs; (3) flares on binaries emit more energy and last longer than those on single stars; (4) the peak ratio of flares is constrained partly by tidal potential, which may lead to multiple nanoflares causing an extended cooling timescale.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00156",
-   "title": "The Deep Euclid Bulge Survey: 150 million stars, the IMF across the bulge, and the discovery of wide binaries",
-   "url": "https://arxiv.org/abs/2612.00156",
-   "authors": [
-    "Cheyanne Shariat",
-    "Daniel R. Weisz",
-    "Kareem El-Badry",
-    "Andrew E. Dolphin"
-   ],
-   "label": "arXiv:2612.00156v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Galactic Bulge: the dense, dusty central region of the Milky Way, full of old stars.\n- Euclid and HST: space telescopes; Euclid gives wide, deep images, HST gives older images used to measure motion over 20 years.\n- Photometry and astrometry: measuring star brightness and precise positions on the sky.\n- Completeness: the fraction of real stars a survey actually detects at a given brightness; artificial star tests measure this.\n- Initial mass function (IMF): the relative number of stars born at each mass; its slope describes how steeply numbers fall with mass.\n- Wide binary: two stars orbiting each other at thousands of astronomical units (one au is the Earth–Sun distance), weakly bound and easily broken apart.\n- Proper motion: the apparent drift of a star across the sky over time; comoving pairs drift together.\n- Gaia DR3: a star-position reference catalog used to calibrate positions.",
-    "difficulty": "research-level",
-    "one_liner": "Using deep Euclid imaging of the Galactic Bulge (about 150 million stars over 5.1 deg²) combined with 2004–2005 HST images, this paper reports the stellar initial mass function, a wide-binary fraction about one-third of the solar neighborhood value, and a catalog meant to support the upcoming Roman Bulge survey.",
-    "plain": "The paper builds a large, deep star catalog of the central bulge of our Milky Way using the Euclid space telescope. From it, the authors estimate how many stars of each mass form and find that this pattern looks nearly the same across the inner bulge. They also find pairs of stars that drift together across the sky at wide separations, and fewer of them than near the Sun, which they attribute to passing stars breaking these pairs apart over billions of years.",
-    "why": "The bulge is a hard place to study because it is crowded and dusty, so a catalog that goes deeper and resolves more stars is useful in itself. It also gives the Roman telescope team a reference dataset and early positions for stars Roman will later monitor. The wide-binary deficit links star formation to the dynamical history of dense stellar environments, though the interpretation rests on the authors' modelling and should be checked by others."
-   },
-   "abstract": "We present a deep photometric and astrometric catalog of the Galactic Bulge with Euclid, containing about 150 million stars over 5.1 deg$^2$ at 0.1 arcsec resolution. By performing crowded-field photometry of all 16 exposures with DOLPHOT, we resolve about three times more stars and reach 2--3 mag deeper than the public Q2 catalog. Using artificial star tests, we quantify the survey sensitivity, finding 50% completeness at $I_E\\approx24$ (AB) in crowded fields and $I_E\\approx26.5$ in the sparsest (dustiest) regions. We calibrate stellar positions to the Gaia DR3 reference frame, reaching a precision of 0.7 mas at $I_E<20$ and 2.8 mas at $I_E\\approx24.3$. After correcting for extinction and incompleteness, the density of G/K stars falls from about 6,500 arcmin$^{-2}$ at 200 pc from the Galactic Center to about 2,700 arcmin$^{-2}$ at 400 pc. Scaling these densities, we predict that the five Roman bulge fields contain 120--260 million stars brighter than F146 = 23--25. The completeness-corrected catalog indicates a nearly uniform initial mass function across the inner bulge. The IMF slope ranges from $\\alpha=-2.31$ to $-2.50$ over 0.66--0.84 $M_\\odot$, with a mean of $-2.39\\pm0.05$. Combining Euclid with HST images from 2004--2005, we measure 20-year proper motions in two small regions with a precision of $\\sim0.1$ mas yr$^{-1}$. Both regions show an excess of comoving pairs at 1,000--4,100 au, revealing a population of wide binaries in the bulge. We infer an intrinsic wide binary fraction of about 2% at 1,000--5,000 au, roughly one-third that of the solar neighborhood. This deficit is well explained by disruption from stellar flybys in the dense bulge over about 10 Gyr. The catalog has roughly the resolution and depth of the Roman Galactic Bulge Time Domain Survey and provides an early astrometric epoch, optical reference and short-baseline light curves for stars Roman will monitor.",
    "source": "arxiv"
   }
  ]

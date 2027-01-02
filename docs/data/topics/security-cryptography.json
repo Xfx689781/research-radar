@@ -1,7 +1,50 @@
 {
  "slug": "security-cryptography",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.51060",
+   "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+   "url": "https://arxiv.org/abs/2612.51060",
+   "authors": [
+    "Ey\\\"upcan \\c{C}elik",
+    "Mehmet Kemal G\\\"ull\\\"u"
+   ],
+   "label": "arXiv:2612.51060v1",
+   "primary_category": "cs.LG",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is extensively evaluated against state-of-the-art adversarial training methods across multiple datasets (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100), various deep learning architectures, diverse aggregation algorithms (FedAvg, FedProx), and varying client densities under both IID and non-IID settings. The experimental results demonstrate that ARM-FAT systematically outperforms or remains highly competitive with existing defense baselines against a wide spectrum of adversarial attacks. Ultimately, ARM-FAT presents a highly scalable and robust defense framework, ensuring the reliability of FL systems in real-world scenarios. The official implementation of ARM-FAT is available at https://github.com/Skyress1/ARM-FAT.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50863",
+   "title": "What Counts as One Fix? Shared Upgrade Work and What a Patching Budget Covers",
+   "url": "https://arxiv.org/abs/2612.50863",
+   "authors": [
+    "Artur Zi\\k{e}ba-Kozarzewski"
+   ],
+   "label": "arXiv:2612.50863v1",
+   "primary_category": "cs.SE",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Teams that cannot fix every known vulnerability use models to choose what to patch within a budget of working hours.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Teams that cannot fix every known vulnerability use models to choose what to patch within a budget of working hours. Several prioritization models, including recent ones, charge the effort to each vulnerability, whereas tools for dependency remediation count upgrades, one of which can close several vulnerabilities. We conduct an exploratory sensitivity analysis of this choice on the vulnerabilities of 12 software systems, each confirmed for the installed version, with labour estimates from the literature. A budget is measured by the share of the total priority score that it removes. The result depends mainly on the marginal effort, the work that each additional vulnerability adds to an upgrade. Without marginal effort, 40 hours of patching cover 59% of the total priority; when each additional vulnerability costs as much as a full upgrade, they cover 12%. This holds with other priority scores, and the gap grows with the concentration of vulnerabilities in components. The same assumption also changes how worthwhile it appears to disable vulnerable features until they are patched. This effect is smaller and depends on two further conditions: whether the marginal effort is also charged to disabling, and whether the systems include applications that are vulnerable by design. The realistic marginal effort remains unknown. Models should state what one fix is and how its cost grows, and teams should record how long upgrades take together with the number of vulnerabilities they close.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49781",
    "title": "Cryptographic Engineering Last Exam (CELE): Benchmarking Cryptographic Reasoning and Agentic Execution in Foundation Models",
@@ -25,12 +68,12 @@
    "primary_category": "cs.CR",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "AI-assisted threats to deployed cryptography are adding urgency to post-quantum cryptography (PQC) migration, already required by the prospect of quantum attacks.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "AI-assisted threats to deployed cryptography are adding urgency to post-quantum cryptography (PQC) migration, already required by the prospect of quantum attacks.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "AI-assisted threats to deployed cryptography are adding urgency to post-quantum cryptography (PQC) migration, already required by the prospect of quantum attacks. Alongside cryptographic experts, AI agents could help meet this demand, while their practical engineering capability must be measured. We introduce Cryptographic Engineering Last Exam (CELE), a comprehensive, practice-oriented benchmark organized mainly around three task families: System-Level Weakness Auditing & Hardening; Secure System Integration & Lifecycle Operations; and PQC Migration. Together, these families span the principal capabilities currently needed in cryptographic engineering. CELE evaluates reasoning and agentic execution on realistic system-level tasks, with verifiers for final outcomes and intermediate evidence. We evaluate most of the leading publicly accessible foundation models and find that none reliably completes these tasks without human operational assistance. The results expose a gap between progress in cryptographic mathematics and models' ability to implement secure changes, underscoring the need to develop agents that can help experts audit, harden, and migrate cryptographic systems.",
    "source": "arxiv"
@@ -55,12 +98,12 @@
    "primary_category": "cs.CR",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components. Existing benchmarks largely evaluate these risks in isolation, leaving their interactions in end-to-end business workflows underexplored. We introduce AgentS$^2$Range, a benchmark for evaluating long-horizon autonomous cyberattacks on agent-based systems. We model Safety $\\times$ Security interactions through information, control, privilege, and state dependencies between agents and software components. Guided by this model, we construct cyber ranges with validated reference attack paths that link agent safety failures and software vulnerabilities within business workflows. The benchmark comprises 33 tasks across 15 multi-host cyber ranges spanning seven business domains, with fine-grained verification of attack progress and outcomes. We evaluate five large language models across 330 trials. Our results indicate that success on isolated safety and security objectives does not necessarily translate into successful cross-domain attacks, highlighting the importance of jointly evaluating agent safety and system security in end-to-end business workflows. We publicly release AgentS$^2$Range to support further research.",
    "source": "arxiv"
@@ -950,51 +993,6 @@
     "why": "Preference data often includes private prompts and confidential judgments, so knowing how much it leaks matters for deploying these models. The text also reports that privacy protections such as differential privacy and parameter-efficient fine-tuning have uneven trade-offs with model quality, though the summary does not show how large these effects are."
    },
    "abstract": "Modern language models are commonly adapted after pretraining to follow instructions, align with user preferences, and improve deployment behavior. Such post-training often relies on preference data from users, annotators, or model interactions, which may contain sensitive prompts, private responses, proprietary tasks, or confidential judgments. Understanding the privacy implications of this data is therefore essential. Membership inference attacks (MIAs), which test whether a record was used for training, are the de facto standard for empirical privacy auditing in machine learning. However, preference-based post-training changes the unit of membership: a training record contains a prompt, a preferred response, and a dispreferred response, rather than a single input-output sequence. Audits that ignore this structure can under-report leakage. We therefore introduce a benchmark protocol that adapts strong reference-model MIAs to complete preference records. Our protocol asks whether membership is exposed by either response alone, by the model's preference between them, or by the two responses jointly. We find that auditing the response pair can reveal membership evidence missed when the record is reduced to a single score. Across three preference datasets, two model families, and seven post-training objectives spanning three post-training families, measured leakage depends strongly on both the audited record statistic and the training objective, with imbalanced risk between preferred and dispreferred responses. We further evaluate the impact of parameter-efficient fine-tuning (PEFT) and differential privacy (DP), finding widely varying privacy-utility trade-offs. Overall, preference-based post-training leaks in ways that standard single-response audits can miss, motivating formal privacy methods that protect complete preference records while preserving post-training utility.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01392",
-   "title": "zk-Sable: Per-Client Zero-Knowledge Proofs of Batched, Bit-Exact LLM Inference with Open Weights",
-   "url": "https://arxiv.org/abs/2612.01392",
-   "authors": [
-    "Tomer Solberg"
-   ],
-   "label": "arXiv:2612.01392v1",
-   "primary_category": "cs.CR",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Zero-knowledge proof: a way to prove a statement is true while revealing nothing beyond its truth.\n- Recursive proofs: a proof that verifies another proof, used to shrink or repackage proofs in stages.\n- Quantization: storing model weights as low-precision integers to make models cheaper to run; here the proved computation is the integer version, which is slightly less accurate than the original.\n- Bit-exact: the proof checks the exact computed output, not an approximation.\n- Batch: several users' requests processed together, so one proof covers several conversations.\n- Random oracle and Fiat-Shamir: standard idealized tools that turn interactive proofs into non-interactive ones; the security claims depend on them.\n- Perplexity and MMLU: standard measures of language-model quality (lower perplexity is better; MMLU is a multiple-choice knowledge test).",
-    "difficulty": "research-level",
-    "one_liner": "zk-Sable adds a zero-knowledge recursive layer on top of the Sable proof system so that each client of a batched, bit-exact integer LLM inference run gets a roughly 0.8 MiB proof that hides other clients' prompts and replies, with the main proof and recursion timed on RTX PRO 6000 and 8-GPU setups.",
-    "plain": "The paper addresses how a user can be shown that a publicly known AI language model really produced a given reply to a given prompt, without the proof leaking other users' conversations from the same batch. The authors wrap an existing proof system in extra layers of recursion, which means proofs that check other proofs, so each client receives a compact proof of only their own request. They report proof sizes and timings for several 32B-class models and a 45-layer model, and note that the integer-quantized version of the model is less accurate than the BF16 original.",
-    "why": "Verifiable AI inference, where a provider cannot quietly swap in a different model, is a live question, and this work targets the privacy gap of earlier proofs that revealed whole batches. Its security claims rest on stated assumptions (an ideal-permutation model of the hash function, Fiat-Shamir behaving as expected, and circuits matching their verifiers), so how well these hold in practice is for specialists to judge."
-   },
-   "abstract": "Sable proves that a committed, integer-quantized transformer produced a given reply from a given prompt, bit for bit, but its proofs are hundreds of MiB, are not zero-knowledge, and reveal every sequence of a batch. zk-Sable turns a Sable proof of a batch into a zero-knowledge proof of about 0.8 MiB per client, which reveals that client's own statement and hides the other clients' prompts and replies, the trace and the main proof; the model and its weights are public. Two recursive layers in Sable's proof system prove the main verifier, then the first layer's verifier and the batch statement; a third proves the second's verifier in zero knowledge. We prove the final layer statistical zero-knowledge (honest-verifier; non-interactive in the programmable random-oracle model; computational as implemented with ChaCha20) and knowledge sound in the random-oracle model. Each layer's round-by-round soundness error is at most 2^-103.4 per hash evaluation, and the composition's 2^-101.4 in an ideal-permutation model of Poseidon2, assuming that the recorded circuits compute their verifiers, which we test, and that Fiat-Shamir keeps the per-layer bound for the main proof and the inner layers. On one RTX PRO 6000 GPU, for Qwen2.5-32B, Qwen3-32B and Qwen3-30B-A3B with up to four sequences of 4,096 tokens or one of 16,384, each ending in a 16-token greedy reply, the main proof takes 99 to 713 s and the recursion adds a median of 17 to 32%, after a one-time preparation per model and shape; each client's proof verifies in about 1 s. On eight GPUs, under the same assumptions and our argument for forked transcripts, the 45-layer GLM-5.3-Flash is proved at 4K and 16K tokens in 147 to 396 s, and warm recursion adds 186 to 316 s per batch. The proved integer function loses accuracy: WikiText-2 perplexity is 1.9 to 8.3% above BF16 (up to 9.9% on 16K-token PG-19 windows) and MMLU 1.4 to 1.6 points lower.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00649",
-   "title": "Verifiable Tabular Foundation Models",
-   "url": "https://arxiv.org/abs/2612.00649",
-   "authors": [
-    "Ulrich A\\\"ivodji",
-    "L\\'eo Gagnon",
-    "Marc-Olivier Killijian",
-    "Louis Tremblay Thibault"
-   ],
-   "label": "arXiv:2612.00649v1",
-   "primary_category": "cs.CR",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Verifiable computation: a way for a prover to convince a verifier that a computation was run correctly, without the verifier redoing it.\n- SNARK: a short, quickly checked proof of this kind (succinct non-interactive argument of knowledge).\n- Zero-knowledge: the proof reveals nothing beyond correctness; the authors explicitly do not claim this.\n- Tabular foundation model: a large pretrained model that makes predictions on table data, here TabPFN v2, with weights publicly available.\n- In-context learning: the model learns from the training examples supplied as input at prediction time, without updating its weights.\n- Context compression: shrinking the training data fed into the model to speed things up, at some cost in accuracy.",
-    "difficulty": "research-level",
-    "one_liner": "The paper presents a SNARK-based verifiable computation system that proves correct inference (and in-context learning) of TabPFN v2, an open-weight tabular foundation model, with an offline/online split and a proposed \"Proof of In-Context Learning\" notion.",
-    "plain": "The paper asks whether a machine-learning model that predicts from spreadsheet-style tables can come with a short cryptographic receipt proving its answer was computed correctly. The authors build such a proof system for TabPFN v2 and report that a prediction can be proved in under about two seconds, with proofs under 2 MB that check in hundreds of milliseconds. They split the work into a one-time step per training set and a faster step per prediction.",
-    "why": "As AI systems get deployed, there is growing interest in ways for outsiders to check that a service actually ran the claimed model. The paper reports speedups of up to 50x, 12x and 100x over prior work on proving LLM inference, and its offline/online split also yields a proof of training-like behaviour; how much this matters beyond the prototype is not established by the text."
-   },
-   "abstract": "With the increasing ubiquity of AI systems comes the need for more robust guarantees with respect to those deployed systems. Cryptographic primitives such as Verifiable Computation are appropriate tools for certifying critical properties about deployed services in general. In this work, we demonstrate for the first time that Tabular Foundation Models (TFMs) can be subjected to Verifiable Computation techniques while maintaining practical performance levels. More precisely, our prototype proves correct classification in the order of seconds. To achieve this, we build off of TabPFN v2, an open-weight TFM, and design an efficient SNARK system to prove its correct execution. Practical efficiency is attained by exploiting the structure of TabPFN v2 to separate our protocol in offline/online phases, where the offline phase proves in-context learning and may be executed once per training set while the online phase supplies proofs of correct inference. Interestingly and of independent interest, this separation yields a new notion of Proof of Learning for free. We provide a detailed discussion on this matter highlighting properties specific to this new notion, which we call Proof of In-Context Learning. We also make use of recent advances in context compression to make gains in online efficiency at a small cost in offline efficiency and accuracy. Our experiments demonstrate online proving times in less than $2$ seconds with proofs smaller than $2$MB verifiable in hundreds of milliseconds. We do not claim zero-knowledge for these proofs. Compared to prior art focused on proving LLM inference in zero-knowledge, this represents an improvement of up to $50\\times$, $12\\times$ and $100\\times$ respectively.",
    "source": "arxiv"
   }
  ]

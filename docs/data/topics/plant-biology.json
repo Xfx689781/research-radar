@@ -1,7 +1,61 @@
 {
  "slug": "plant-biology",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "biorxiv:10.64898/2026.12.21.775743",
+   "title": "Seed-applied biostimulants improve crop performance and re-shape drought-associated transcriptional responses in soybean and corn",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775743v1",
+   "authors": [
+    "Roelofs, D.",
+    "Krah, L.",
+    "Tang, J.",
+    "Gao, L.",
+    "McDermott, H.",
+    "Crusciol, C.",
+    "Bossolani, J.",
+    "Alves, C.",
+    "Cook, K.",
+    "Maude, S."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.21.775743 v1",
+   "primary_category": "plant biology",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Seed-applied biostimulants offer a promising strategy to improve crop performance under water limitation, yet how combining seaweed-derived compounds with other bioactive ingredients influences plant responses remains poorly understood.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Seed-applied biostimulants offer a promising strategy to improve crop performance under water limitation, yet how combining seaweed-derived compounds with other bioactive ingredients influences plant responses remains poorly understood. Here, we integrated greenhouse experiments under controlled water deficit, field trials and tran-scriptomic profiling to investigate the effects of an Ascophyllum nodosum-based formulation (APH-1037) and its combination with L-carnitine HCl (APH-1036) in soybean and corn. Under water deficit, APH-1036 increased pro-duction per plant by up to 80% in soybean and 18% in corn relative to drought-stressed controls, whereas APH-1037 increased production by up to 55% and 11%, respectively. In field experiments, APH-1036 increased soybean grain yield by 13.5% (400 kg ha-1) and corn grain yield by 11.2% (479 kg ha-1) at the most effective application rates, whereas APH-1037 produced smaller and less consistent yield responses. Transcriptomic profiling using reference genotypes compared APH-1037, L-carnitine HCl alone (APH-1076) and their combined formulation (APH-1036), revealing crop- and treatment-specific changes in genes associated with microtubule organization, cell division, photosynthesis and redox regulation during progressive water deficit. The combined formulation exhibited distinct transcriptional profiles relative to its individual components, suggesting potential non-additive molecular responses. Together, these findings indicate that combining seaweed-derived compounds with APH-1076 may modify plant transcriptional responses, while seed-applied biostimulants can partially mitigate drought-associated production losses and improve agronomic performance under field conditions.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.26.776824",
+   "title": "Exploring RNA-seq data to assess the metatranscriptome of microbiomes of field crops",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776824v1",
+   "authors": [
+    "Li, L.",
+    "Sajeevan, R. S.",
+    "Gisel, A.",
+    "Alexandersson, E."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.26.776824 v1",
+   "primary_category": "plant biology",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Background Existing crop RNA-seq data offer an opportunity to study plant-associated microbial communities.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background Existing crop RNA-seq data offer an opportunity to study plant-associated microbial communities. We compared two taxonomic classification workflows and examined how their outputs affected microbial taxon detection and analyses of community composition in potato and cassava datasets. Results We analysed leaf RNA-seq data from field-grown and controlled-climate potato and storage-root RNA-seq data from cassava. After host filtering, Kraken2 classified read pairs, whereas the DIAMOND-MEGAN6 (DM) pipeline classified assembled contigs. Community analyses used taxa detected by both workflows within each dataset. In field-grown potato, both workflows detected an association between sampling site and fungal community composition at the family, genus and species levels. In controlled-climate potato, both detected cultivar-associated differences in bacterial composition at the family and genus levels. In cassava, associations with root colour varied by workflow and microbial group. In a genotype-level sensitivity analysis, these associations remained significant for DM bacterial and Kraken2 fungal communities. Across six simulated RNA-seq samples, the dataset-level overlapping set included all 30 source species and all 29 source genera, with fewer non-source detections than either workflow alone at these taxonomic levels. At the species level, precision was 62.50% for the overlapping set, compared with 12.45% for Kraken2 and 44.78% for DM. At the family level, the overlapping set included 24 of 28 source families. Conclusions Existing crop RNA-seq data can be used to explore plant-associated microbial profiles, but inferred community patterns may depend on workflow choice. The mock benchmark supports using overlapping taxa to reduce non-source detections, without establishing greater accuracy of ecological inferences in the empirical datasets.",
+   "source": "biorxiv"
+  },
   {
    "uid": "biorxiv:10.64898/2026.12.22.774673",
    "title": "Molecular farming of bioactive lactoferrin in soybean seeds.",
@@ -30,12 +84,12 @@
    "primary_category": "plant biology",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Lactoferrin is an iron-binding protein with multiple functions, including roles in immune response and antioxidant activity.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Lactoferrin is an iron-binding protein with multiple functions, including roles in immune response and antioxidant activity.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Lactoferrin is an iron-binding protein with multiple functions, including roles in immune response and antioxidant activity. It has attracted growing interest because of its benefits for human health. Here we report the expression and characterization of bovine lactoferrin in soybean seeds. In-depth analysis of the transgenic plants and the purified protein demonstrates that soybean is an attractive platform for producing bioactive bovine lactoferrin, either as a purified ingredient or within a finished food product. These results support plant molecular farming as a scalable and potentially more sustainable alternative to conventional lactoferrin production.",
    "source": "biorxiv"
@@ -58,12 +112,12 @@
    "primary_category": "plant biology",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "The Groundnut Improvement Network for Africa (GINA) pools germplasm across two subspecies of Arachis hypogaea.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "The Groundnut Improvement Network for Africa (GINA) pools germplasm across two subspecies of Arachis hypogaea.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "The Groundnut Improvement Network for Africa (GINA) pools germplasm across two subspecies of Arachis hypogaea. We asked how much accuracy genomic prediction loses between subspecies, whether it is stable between seasons, and what the difference means for cross choice. We genotyped 1,049 accessions at 8,429 markers and phenotyped 284 core lines over two Ghanaian seasons. Within a subspecies, predictive ability spanned 0.12 to 0.49 across 13 traits and 0.320.45 for seed and pod weight. Between subspecies, 42% predictive ability was retained against 6971% under identical effects. Subspecies and trial were confounded, leaving part of that loss to trial interaction. Pod length, pod width and seed length maintained their ranking between seasons (genetic correlation 0.620.83) while plant height did not (0.000.05). Modelling genotype by season interaction changed predictive ability by at most 0.011, while a line's earlier record raised it to 0.43 from 0.30. Seed weight was highly heritable within a trial (broad-sense heritability 0.98). Multi-locus scans identified 23 significant markers among which the most significant was AX-176812054 on chromosome A04 for rust (p = 1.2 10??). For equal seed-weight gain per year, one field cycle must span 2.73.1 genomic cycles. Between-cluster crosses have 2.52.7 times the progeny variance of within-cluster crosses. Overall, genomic prediction supports selection on pod and seed traits within a subspecies and between seasons.",
    "source": "biorxiv"
@@ -1655,59 +1709,6 @@
     "why": ""
    },
    "abstract": "Barley (Hordeum vulgare L.) growth and productivity are sensitive to environmental fluctuations, such as changes in air humidity and the resulting vapour pressure deficit (VPD), which impact plant transpiration, stomatal conductance, and hence photosynthesis. We investigated the rapid stomatal and transcriptomic responses of barley to elevated VPD. Using a custom-built gas-exchange platform, stomatal conductance (Gs) was measured, and leaf RNA samples collected, at 10-minute intervals post-VPD increase. RNA-seq analysis was performed to assess changes in transcript abundance and affected pathways and networks. We found a hydropassive increase in Gs immediately following the VPD shift, followed by a sharp decline as an active response within 10 min, and a gradual recovery by 40 min, demonstrating rapid acclimation to VPD in barley. Rapid changes in transcript abundance for differentially expressed genes (DEGs) were seen, with sharp downregulation of some DEGs already 2 min after VPD increase. Key genes, including those encoding receptor-like kinases, an ABCG48 protein, and calcineurin-binding protein, were linked to rapid stress responses. These findings highlight adaptation to short-term VPD changes in barley through coordinated physiological and molecular mechanisms, providing insights into potential genetic targets for improving drought tolerance. This research contributes to strategies for enhancing water-use efficiency and resilience in barley under fluctuating environmental conditions.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.30.770425",
-   "title": "Prime editing validates the major functional variant of the flowering time gene Photoperiod-H1 in barley",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770425v1",
-   "authors": [
-    "Liu, S.",
-    "Buchmann, G.",
-    "Rütjes, T.",
-    "Akinade, G.",
-    "Mitterlechner, M.",
-    "Walla, A.",
-    "von Korff, M."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.30.770425 v1",
-   "primary_category": "plant biology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Barley is a major cereal crop; flowering time strongly affects yield and adaptation to climate.\n- Photoperiod response: plants sense day length, and Ppd-H1 is a gene involved in that response.\n- Alleles: different versions of the same gene; the natural ppd-H1 allele is one such version.\n- Pleiotropic effects: one gene influencing several unrelated traits at once.\n- CCT domain: a conserved protein region involved in regulating gene activity; the change sits here.\n- Prime editing: a precise gene-editing method that rewrites a chosen DNA sequence without cutting both strands.\n- FT1 (florigen): a gene whose product signals plants to flower; its lower expression is a key readout.\n- Core clock genes: genes that keep daily biological rhythms; these were found unchanged.",
-    "difficulty": "research-level",
-    "one_liner": "Using the PE5max prime-editing system, the authors introduced a single G-to-T change (G659W) into the CCT domain of barley Ppd-H1 in Golden Promise and show it reproduces the delayed flowering, reduced spike fertility and FT1 downregulation of the natural ppd-H1 allele.",
-    "plain": "Barley varieties grown in Europe often carry a natural version of a gene, called ppd-H1, that makes them flower later and affects how their heads develop and how they cope with heat stress. Several nearby genetic differences could be responsible, so the researchers used a precise gene-editing tool to add just one suspected change, a swap of glycine for tryptophan at position 659, into a barley line. The edited plants showed the same delayed flowering and reduced seed-producing ability as the natural version, which suggests this one change is the main driver.",
-    "why": "It gives direct experimental support, rather than only computer predictions, for which single genetic change drives several linked traits in a major crop. It also shows prime editing can move a specific natural variant into a cultivar, which may matter for breeding, though the text does not establish how broadly this would work in other varieties."
-   },
-   "abstract": "Prime editing enables to uncover the functional significance of natural genetic variation and harnessing it for crop improvement. The natural ppd-H1 haplotype of the barley photoperiod-response gene Ppd-H1 selected in European spring barley has pleiotropic effects on developmental timing, shoot and spike architecture, and stress susceptibility. Several linked non-synonymous polymorphisms have been proposed as the functional variants, but their individual contributions to these pleiotropic effects remain unresolved. In silico structural analyses suggested a natural glycine-to-tryptophan change (G659W) within the conserved CCT domain as a primary candidate for altering Ppd-H1 function. Using the PE5max prime-editing system, we introduced the corresponding G-to-T nucleotide substitution into a wild-type Ppd-H1 allele introgressed into the spring barley cultivar Golden Promise. The resulting Ppd-H1G659W line reconstituted the pleiotropic effects associated with the natural ppd-H1 variant, including delayed inflorescence development and flowering, and reduced spike fertility under both control and elevated temperatures. Ppd-H1G659W caused a strong downregulation of the florigen FLOWERING LOCUS T1 (FT1) but did not alter diurnal expression of core clock genes. Together, these findings provide direct experimental evidence that G659W is the major pleiotropic variant within the natural ppd-H1 allele and highlight the potential of prime editing in targeted allele transfer for crop improvement.",
-   "source": "biorxiv"
-  },
-  {
-   "uid": "biorxiv:10.64898/2026.11.30.770132",
-   "title": "Genome-Wide Analysis Reveals an Immune-Response-Like Transcriptional Program in Aluminum-Exposed Arabidopsis thaliana Roots",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770132v1",
-   "authors": [
-    "Zhang, L.",
-    "Bao, X.",
-    "Ding, Y.",
-    "Tabandeh, M.",
-    "Basit, F.",
-    "Deepak, V."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.11.30.770132 v1",
-   "primary_category": "plant biology",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Transcriptome: the set of gene activity levels in a tissue at a given time, measured by RNA sequencing (RNA-seq).\n- Upregulated: a gene is switched on or more active than in the control.\n- Immune response in plants: when pattern-recognition receptors detect microbial signals such as flg22 (a piece of bacterial flagellin), the plant turns on defense genes.\n- Gene Ontology (GO) analysis: a method that checks which biological processes a list of genes belongs to more often than chance.\n- Odds ratio: how much more likely a gene is to be upregulated in one group than another; values above 1 mean enrichment.\n- Core immunity response (CIR) genes: a reference set of defense genes used for comparison.\n- Hypoxia: low oxygen conditions, which aluminum exposure also appeared to involve.",
-    "difficulty": "research-level",
-    "one_liner": "Reanalysis of two public Arabidopsis root RNA-seq datasets shows that aluminum exposure preferentially upregulates core defense/immunity genes, overlapping partly with elicitor (flg22) responses and including the rapid stress response element (RSRE).",
-    "plain": "Aluminum dissolved in soil can harm plant roots, especially in acidic soils. This paper looks at gene activity in the roots of a model plant, thale cress (Arabidopsis), after short aluminum exposures, using data that other researchers had already published. The authors found that many of the genes switched on by aluminum are the same kinds of genes a plant uses to fight off microbes.",
-    "why": "It suggests that a metal stress may trigger part of the plant's immune-like alarm system, which could matter for how plants cope with mixed stresses in acidic soils. The text is based only on reanalysis of existing transcriptome data, so the link to real immune protection or to crop field conditions is not established here."
-   },
-   "abstract": "Previous transcriptomic studies of aluminum (Al) stress have largely focused on toxicity and tolerance, leaving its relationship with plant immune-response signatures poorly understood. We examined genome-wide transcriptional responses in two public Arabidopsis thaliana root RNA-sequencing datasets (25 {micro}M AlCl3 for 3 h and 10 {micro}M AlCl3 for 6 h). Gene Ontology analysis highlighted hypoxia- and defense-related responses at 3 h. Core defense/immune genes were preferentially upregulated in both datasets (odds ratios of 2.76 and 1.95), with enrichment persisting after expression stratification and exclusion of selected hypoxia- and oxidative-stress-associated genes. Immune-associated genes, including BIK1, PBL2, WRKY33, and CERK1, were significantly upregulated in both experiments. Among common elicitor-upregulated genes excluding core immunity response (CIR) members, 84.7% and 43.7% were upregulated, compared with 21.4% and 21.3% of genes outside these reference sets. Nine CIR genes were upregulated in both datasets, with no preferential upregulation relative to other common elicitor-responsive genes. Cross-stress comparisons revealed varying degrees of transcriptional similarity with elicitor and abiotic stress responses. The rapid stress response element (RSRE) was enriched among genes jointly upregulated by Al and flg22. Together, these findings reveal an immune-response-like transcriptional program in aluminum-exposed Arabidopsis roots.",
    "source": "biorxiv"
   }
  ]

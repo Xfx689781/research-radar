@@ -1,7 +1,57 @@
 {
  "slug": "systems",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.50573",
+   "title": "RTA-EP: Harnessing Ray Tracing Accelerators for Expert Prefetching in MoE Inference",
+   "url": "https://arxiv.org/abs/2612.50573",
+   "authors": [
+    "Xinjin Gao",
+    "Wei Chen",
+    "Sen Yang",
+    "Mingxin Tang",
+    "Xia Zhao"
+   ],
+   "label": "arXiv:2612.50573v1",
+   "primary_category": "cs.AR",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Small-batch Mixture-of-Experts (MoE) decoding is often limited by transfers of GPU-resident expert weights, which see little reuse across tokens.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Small-batch Mixture-of-Experts (MoE) decoding is often limited by transfers of GPU-resident expert weights, which see little reuse across tokens. The preceding attention phase can leave DRAM bandwidth and L2 capacity available for staging expert weights, with the opportunity varying across batch sizes and context lengths. However, routing identifies the required experts only after attention, and speculative transfers can delay attention through memory contention. We propose RTA-EP, a hardware-software co-design that repurposes otherwise idle ray tracing accelerators (RTAs) as autonomous expert-weight prefetchers. Software supplies predicted expert identifiers and fixed weight layouts before attention. RTAs reuse existing state and request-handling resources to generate requests and stage weight tiles in shared L2 independently of streaming multiprocessor (SM) instruction issue, limiting hardware additions. A configurable L2 protection budget, demand-priority arbitration, and queue-occupancy feedback limit interference. Routing feedback and expert consumption guide cancellation of speculative work and release of cache protection. We evaluate RTA-EP with all expert weights resident in GPU device memory. Across five MoE model configurations, RTA-EP achieves 1.07-1.26x per-layer speedup over no prefetching (geometric mean: 1.14x), with minor hardware overhead.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.50757",
+   "title": "Beyond Transmission Latency: Toward Low-Latency AI-Native ISAC with Efficient Inference",
+   "url": "https://arxiv.org/abs/2612.50757",
+   "authors": [
+    "Qiyang Guo",
+    "Ruikang Zhong",
+    "Weile Zhang",
+    "Xidong Mu",
+    "Hyundong Shin"
+   ],
+   "label": "arXiv:2612.50757v1",
+   "primary_category": "cs.NI",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Although artificial intelligence (AI) models have become an important enabler for the integrated sensing and communications (ISAC) system, the application of AI-enabled signal processing and decision-making introduces considerable additional inference latency, challenging the real-time processing ca…",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Although artificial intelligence (AI) models have become an important enabler for the integrated sensing and communications (ISAC) system, the application of AI-enabled signal processing and decision-making introduces considerable additional inference latency, challenging the real-time processing capability of AI-native ISAC systems. In this article, we first characterize the latency model of an AI-native ISAC system from an end-to-end perspective. Based on the proposed latency model, several representative low-latency design strategies are discussed. We then investigate efficient sequence-modeling architectures for low-latency channel state information (CSI) sensing. A CSI-based sensing framework is developed to analyze the impact of neural network architectures on inference efficiency and sensing performance. Extensive experiments on CSI-based localization tasks demonstrate that, compared with the conventional Transformer architecture, Mamba-based efficient sequence-modeling methods can effectively reduce inference latency while maintaining high localization accuracy across different CSI input dimensions, thereby achieving a more favorable accuracy-latency tradeoff. The results highlight the importance of low-latency model design for enabling efficient and real-time AI-native ISAC systems in future 6G networks.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.50512",
    "title": "Paper In, Proof Out: Near-Automatic Verification of Distributed Systems Proofs",
@@ -17,12 +67,12 @@
    "primary_category": "cs.DC",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Distributed protocols such as consensus underpin critical systems, yet subtle protocol flaws can go undiscovered for years as paper proofs are hard to review.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Distributed protocols such as consensus underpin critical systems, yet subtle protocol flaws can go undiscovered for years as paper proofs are hard to review.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Distributed protocols such as consensus underpin critical systems, yet subtle protocol flaws can go undiscovered for years as paper proofs are hard to review. Machine-checked proofs offer stronger assurance but are rarely built in practice, given the expertise and substantial effort they require. To challenge this state of affairs, we present Tagides, an end-to-end system that takes a distributed-protocol paper and uses AI agents to produce a machine-checked safety proof or a verified counterexample while confining human effort to specification review. Tagides pairs PyDaf, a Python DSL supplying distributed-system abstractions and proof-generating tactics compiled to Dafny, with an orchestrator that checks specifications against the paper and freezes them before proof and counterexample search, shrinking the search space and barring agents from altering protocol rules to make proofs pass. When proving the Streamlet protocol by hand, PyDaf cuts code by $3.5\\times$ relative to native Dafny. On ten core protocols, Tagides proves all eight safe ones while producing verified counterexamples on the two flawed ones (Zyzzyva and Original IBFT). Across 110 consensus papers, single unattended runs model 93 (84.5%) and prove safety for 37 (33.6%).",
    "source": "arxiv"
@@ -39,12 +89,12 @@
    "primary_category": "cs.AR",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Transformer-based models have revolutionized Automatic Speech Recognition (ASR) with high accuracy, but their deployment on edge devices is severely constrained by both the matrix-multiplication workload and data movement.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Transformer-based models have revolutionized Automatic Speech Recognition (ASR) with high accuracy, but their deployment on edge devices is severely constrained by both the matrix-multiplication workload and data movement.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Transformer-based models have revolutionized Automatic Speech Recognition (ASR) with high accuracy, but their deployment on edge devices is severely constrained by both the matrix-multiplication workload and data movement. This paper presents a low-power ASR accelerator through algorithm and hardware optimizations. The algorithm optimization exploits the sensitivity of Q/K/V inputs to merge tokens within a 16-token local window only on the inputs of the key and value projections (KV-LTM) for workload reduction, while retaining the sensitive inputs of the query projection for better performance. The hardware design minimizes external data access with phase-aware scheduling to schedule two matrix-multiplication engines in parallel during the KV-LTM phase and in a pipelined manner during the remaining phases, enabling intermediate data forwarding between engines without external memory access. The massive data movement of model weights is reduced by sharing weights among multiple computing blocks in each engine to enable spatial data reuse. The implementation in a 16-nm process consumes 60.6 mW and occupies a core area of 0.386 mm^2 at a 1 GHz clock frequency, with negligible performance loss compared to the software Whisper-Base model. The proposed accelerator achieves higher energy efficiency and area efficiency than previous works at the core level. At the system level, including external DRAM access, the accelerator achieves 44.7 us/token and 5.87 uJ/token for a 30-s audio window, paving the way for efficient ASR on resource-constrained edge devices.",
    "source": "arxiv"
@@ -1067,48 +1117,6 @@
     "why": "Clock accuracy underpins distributed databases, financial transactions, and telemetry, so reducing delay in the sync loop matters for those systems. The headline figures (up to 99.992% latency reduction, 20.2x faster convergence) come from the authors' own testbed as summarized in the abstract, so they should be read as preliminary until independent evaluation."
    },
    "abstract": "Precise time synchronization is critical for dis- tributed cloud systems and data center applications, yet re- mains challenging in heterogeneous environments. Existing IEEE 1588 Precision Time Protocol (PTP) implementations rely on a hybrid architecture that combines hardware timestamping with software-based control loops, introducing non-deterministic delays between when timestamps are generated, offsets computed, and then clock is corrected. These delays can span thousands of clock cycles, causing the computed offset to become stale and limiting achievable synchronization accuracy. Furthermore, this latency is often exacerbated in heterogeneous cloud environments due to additional virtualization and orchestration layers. In this work, we present a SmartNIC architecture for in-network PTP processing, that moves the entire synchronization loop, including timestamping, packet processing, offset computation, and PTP Hardware Clock (PHC) control, into the dataplane. Our design integrates a P4-programmable pipeline with custom RTL modules enabling low-latency and deterministic clock synchronization while remaining compatible with IEEE-1588 PTP. We implement our design on an FPGA-based platform and evaluate it on a heterogeneous cloud testbed; demonstrating up to 99.992% or 12,650x reduction in client-side PTP processing latency, up to 20.2x faster convergence time & improved synchronization accuracy.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00723",
-   "title": "Multi-Tier Autonomic Resource Orchestration Framework for Dynamic Service Elasticity across Federated Cloud Environments",
-   "url": "https://arxiv.org/abs/2612.00723",
-   "authors": [
-    "Nitin Sikri"
-   ],
-   "label": "arXiv:2612.00723v1",
-   "primary_category": "cs.DC",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Cloud computing: renting computing power, storage and networking from remote data centres instead of owning servers.\n- Autoscaling: automatically adding or removing resources as load changes.\n- Horizontal vs. vertical scaling: adding more machines versus giving existing machines more capacity.\n- Containers: lightweight packages that bundle an application with what it needs to run.\n- Feedback control loop: measure a system, compare it to a target, and adjust, repeatedly.\n- Hybrid and federated clouds: mixes of private and public clouds, or several providers cooperating.\n- OpenNebula: an open-source platform for managing cloud infrastructure.\n- Quality of Service (QoS): the level of performance a customer is promised.",
-    "difficulty": "intermediate",
-    "one_liner": "Proposes Cloud-SAP, a five-layer autonomic (self-adjusting) resource orchestration framework that uses feedback control loops at each layer to scale tenant applications across hybrid and federated clouds, with a proof-of-concept on OpenNebula.",
-    "plain": "Cloud providers rent out computing capacity, and a customer's application has to keep running well when demand goes up and down. This paper describes a framework that manages that capacity in five stacked layers, from individual machines up to negotiation between different cloud companies. Each layer adjusts resources automatically, and the authors report that in their tests and simulations this cut deployment cost by 20% compared with scaling at a single layer.",
-    "why": "Keeping applications responsive while controlling cloud bills matters to any organisation that runs services on rented infrastructure. The text reports only a single cost figure from the authors' own experiments and simulations, so the result should be read as preliminary until independent tests confirm it."
-   },
-   "abstract": "The Cloud-SAP framework employs a layered autonomic computing strategy to retain Quality of Service (QoS) of tenant applications in heterogeneous and distributed cloud environments. Cloud computing uses a layered architecture composed of five levels: first, execution environment controllers (EAC); second, containerised workload orchestrators (CWO); third, application stack managers (AS); fourth, cloud instance provisioners (CP); and fifth, \"federated cloud\" (FC) manager for negotiating between providers. Adaptive scaling through horizontal and vertical provisioning is facilitated by feedback control loops at all levels. A proof-of-concept implementation on OpenNebula and extensive experiments and simulations validate the approach. The results indicate that the solution reduces the cost of deployment by 20% as compared to single-layer scaling solutions, while enabling consistent application performance through coordinated decisions made across abstraction layers. The architecture is ideal for hybrid and federated clouds with efficient collaboration of multiple providers for dynamic workloads. This approach offers an agnostic federation model for providers and a reference architecture that can be reused for enterprise cloud systems with complex multi-layered resource management.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01528",
-   "title": "Effective Parallel Discrete Event Simulation on NUMA Machines through Ubiquitous Simulation-Object State",
-   "url": "https://arxiv.org/abs/2612.01528",
-   "authors": [
-    "Francesco Quaglia"
-   ],
-   "label": "arXiv:2612.01528v1",
-   "primary_category": "cs.DC",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- NUMA (Non-Uniform Memory Access): in multi-processor machines, each processor reaches nearby memory faster than distant memory.\n- Parallel discrete event simulation (PDES): a method for running a simulation split into objects that exchange timed events, spread across many processors.\n- Simulation object state: the data an object holds at a given simulated time, which must be read and updated as events are processed.\n- Replication: keeping several copies of the same data so each processor can use a nearby one; updates must be propagated to all copies.\n- Shared-memory multiprocessor and POSIX/Linux: the hardware and operating-system setting in which PARSIR runs.",
-    "difficulty": "research-level",
-    "one_liner": "The paper proposes replicating the state of every simulation object across all (or several) NUMA nodes of a shared-memory machine so that parallel discrete event simulation workers can always read local copies, and reports integrating this into the PARSIR platform.",
-    "plain": "Large multi-processor computers split their memory into zones that are fast for some processors and slow for others. This paper studies how to run large computer simulations on such machines when the work shifts unpredictably over time. The authors keep a copy of each simulated object's state in every memory zone, so whichever processor handles an object can read it locally, and they note that because real workloads mostly read rather than write, keeping these copies up to date costs little.",
-    "why": "Memory placement on NUMA hardware is a practical performance limit for parallel software, and the approach targets cases where static or dynamic placement of objects cannot be optimized. The text only describes the design and its integration into PARSIR; it gives no measured results in the excerpt, so its actual benefit is not shown here."
-   },
-   "abstract": "One of the characteristics of modern multiprocessor machines is Non-Uniform-Memory-Access (NUMA). It has been integrated in the chipset in order to enable scalability of memory accesses by different CPUs to different RAM zones, in particular the NUMA-local ones. At the same time, NUMA-remote zones of memory are accessed with higher latency and imposing higher traffic on the interconnection network across memory components. We face this problem in the context of Parallel Discrete Event Simulation (PDES) by proposing a ubiquity-based solution where the state of any simulation object is present at any time instant in all (or multiple) NUMA-nodes. It can therefore be accessed by the CPU running a worker thread of the PDES engine exploiting NUMA locality. Our solution provides the support for managing the object-state replicas transparently via instrumentation and operating system services. Also, it allows the exploitation of the natural read-intensiveness of real-world workloads for making the cost to update the state replicas negligible. Our solution addresses the core problem related to the impossibility of optimizing (either statically or dynamically) the placement of simulation objects (their states) on the different NUMA-nodes. This is typical in scenarios of non-isotropic variable workloads along the simulation time axis. We integrated our NUMA-ubiquity proposal in the open source PARSIR (PARallel SImulation Runner) platform, which has been recently developed for effectively running PDES on top of shared-memory multiprocessor machines and Posix/Linux operating systems.",
    "source": "arxiv"
   }
  ]

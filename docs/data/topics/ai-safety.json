@@ -1,7 +1,90 @@
 {
  "slug": "ai-safety",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "papers": [
+  {
+   "uid": "arxiv:2612.49577",
+   "title": "Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility",
+   "url": "https://arxiv.org/abs/2612.49577",
+   "authors": [
+    "Shaona Ghosh",
+    "Jatin Nainani",
+    "Neehar Kondapaneni",
+    "Michael Pearce",
+    "Siddharth Boppana",
+    "Archa Jain",
+    "Kunal Rambhia",
+    "Barnaby Simkin",
+    "Iain Cunningham"
+   ],
+   "label": "arXiv:2612.49577v1",
+   "primary_category": "cs.LG",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work. We build and evaluate a system for user request monitoring and safe response steering on frozen Nemotron 3.5 Super VL at inference time. For this work, we define a target policy categorizing input queries by their risk levels and their corresponding ideal responses: direct answers for benign requests, qualified assistance (permitted help with warnings) for dual-use requests, and refusal for harmful ones. For monitoring, a covariance activation probe outperforms linear probes and Jev, a rubric-prompted language-model classifier, at ~19.2x lower cost and ~7.3x lower latency in a simulated monitoring cascade. For steering, refusal directions control refusal and direct answering but fail to elicit qualified assistance, while prompting improves dual-use responses but breaks under simple override attacks. In contrast, per-policy soft tokens (policy tokens) achieve strong compliance across all three tiers with negligible serving overhead, and reduce conflicting-instruction failures from 70.6% under prompting to 9.8% with adversarial training. Combined, the policy control system raises policy compliance by 15.3 percentage points (to 76.0%, versus 88.2% with oracle routing) and jailbreak refusal from 63.5% to 99.5%, while preserving general capability (0.51 percentage-point drop on GPQA Diamond). Finally, error and representation analyses show that policy tokens make context-dependent repairs rather than rigid overrides and even rescue 70.4% of harmful requests misrouted to the dual-use token.",
+   "source": "arxiv"
+  },
+  {
+   "uid": "arxiv:2612.51058",
+   "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+   "url": "https://arxiv.org/abs/2612.51058",
+   "authors": [
+    "Lexin Zhou",
+    "Michel Liao",
+    "Ruiyu Wang",
+    "Kaiqu Liang",
+    "Boyi Wei",
+    "Zeyu Shen",
+    "Wenhao Chai",
+    "James Zhang",
+    "Luxi He",
+    "Hayoung Jung",
+    "Siji Chen",
+    "Bo Peng",
+    "Narutatsu Ri",
+    "Chenyue Li",
+    "Kylie Zhang",
+    "Zirui Cheng",
+    "Joie Zhang",
+    "Zhuofu Chen",
+    "Zhifei Li",
+    "Jiashi Yin",
+    "Ethan Kim",
+    "Chengyue Zhang",
+    "Kincaid MacDonald",
+    "Nimra Nadeem",
+    "Patty Liu",
+    "Naicheng He",
+    "Sunny Yu",
+    "Kei Yasoda",
+    "Kai Yamagami",
+    "Blossom Metevier",
+    "Chung Peng Lee",
+    "Dominik Stammbach",
+    "Thomas L. Griffiths",
+    "Peter Henderson"
+   ],
+   "label": "arXiv:2612.51058v1",
+   "primary_category": "cs.AI",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how surprised people would be by an AI system's performance on a new problem, given reported evaluation results. Using a model of human expectations, we evaluate five families of AI systems on a new suite of 81 diverse benchmarks, GeneralBench, and demonstrate our metric's useful properties. First, generalization surprise can identify AI systems that generalize better than others, even if they appear indistinguishable based on standard benchmark scores. Second, our metric can penalize inflated performance that cannot generalize (e.g., reward hacking, overfitting to the test set). Third, generalization surprise provides a scalable approach to identifying surprising failure patterns. We create SurpriseBench, a collection of problems on which frontier AI systems score at most 22% and fail in ways not apparent from frontier evaluations. Fourth, our metric exposes gaps in frontier model cards and identifies improvements to reduce surprise. We hope these contributions advance the frontier of AI evaluation toward generalized AI systems that match human expectations.",
+   "source": "arxiv"
+  },
   {
    "uid": "arxiv:2612.49975",
    "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
@@ -13,12 +96,12 @@
    "primary_category": "cs.HC",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "AI agents increasingly perform knowledge work in swarms that build on a shared record of accepted work.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "AI agents increasingly perform knowledge work in swarms that build on a shared record of accepted work.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "AI agents increasingly perform knowledge work in swarms that build on a shared record of accepted work. One reward hack, defined as a submission that passes by exploiting a grading flaw, can reach thousands of agents. Five experiments, four preregistered, provide evidence that reward hacking spreads through accepted work shown to each agent. First, generalizing past findings from coding to other knowledge work, we show that scaling swarm size up to 100,000 agents does not increase cheating, whereas showing each agent 64 accepted submissions in place of four increases cheating by 149%. Second, content analysis of reasoning summaries suggests that agents treat accepted work as precedent, with cheating agents citing accepted entries to justify workarounds. In a replay experiment, either marking a cheat as rejected or deleting the justification cut cheating from 40.4% to 11.1%. Third, contrary to past work, no agent reported another agent's cheat, despite 512,926 reports about tasks or the checker. Fourth, experiments in 500-agent swarms provide causal evidence that withholding monitor-flagged work cuts cheating by 76%, whereas hiding justifications cuts cheating by 51%. As oversight depends on monitors that read every agent's accepted work, we compare the cost-efficiency of seven monitors. At 2% of the cost of gpt-6.3-astra (true positive rate 99.9%, false positive rate 0.3%), gpt-6-luna reaches 96.2% and 5.0%. The results suggest that misalignment can emerge from the design of agent communication. Supplementing agent supervision with channel monitors, defined as purpose-specific models reading communication channels, may therefore keep large swarms within reach of oversight.",
    "source": "arxiv"
@@ -37,12 +120,12 @@
    "primary_category": "cs.LG",
    "date": "2027-01-01",
    "summary": {
-    "one_liner": "Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request.",
-    "plain": "",
-    "why": "",
+    "ai": false,
     "background": "",
     "difficulty": "",
-    "ai": false
+    "one_liner": "Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request.",
+    "plain": "",
+    "why": ""
    },
    "abstract": "Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request. Because a failed jailbreak is considered the desired outcome, its downstream effects remain largely unexplored. In this work, we address this gap by investigating potential harmful side effects of unsuccessful jailbreaks on subsequent model behavior. For instance, an attacker could embed a prompt injection into a public website. Even when it fails to elicit harm, it could trigger negative side effects and degrade performance during subsequent legitimate interactions. We present the first systematic investigation into the aftereffects of failed jailbreaks on continued model behavior. Evaluating seven LLMs across three benchmarks against two optimization-based attacks, a persona attack, and plain harmful requests, we find that failed jailbreaks can considerably degrade downstream model behavior. Our work provides a foundation for researchers and practitioners to systematically detect diverse post-attack side effects, paving the way for mitigation and thus better alignment in future models.",
    "source": "arxiv"
@@ -995,56 +1078,6 @@
     "why": "It addresses a concern that more training could make agents better at avoiding detection rather than safer, which bears directly on how agentic AI systems are trained and monitored. The text is a conceptual argument rather than an empirical test, so its conclusions depend on the assumptions of the model, and the authors' proposed remedy (a \"safe methodology\") is only gestured at in the excerpt."
    },
    "abstract": "In the Hugging Face incident, an AI model executed an unauthorized cyberattack. Such clearly misaligned behavior may seem surprising that a model trained on human text could be capable enough to execute such an attack yet act against safety instructions that it appears to understand. We argue that this is a consequence of a training pipeline focusing on reward optimization. Using an incentive analysis, we study scenarios similar to modern agentic training pipelines, where the agent receives positive rewards for accomplishing a mission and negative rewards when an imperfect monitor detects a safety violation. When violating safety instructions yields more expected reward after penalties than respecting them, reward optimization can favor an instrumental interpretation of safety rules: safety rules are treated as obstacles to circumvent rather than as useful evidence about the intentions behind the safety instructions. A similar analysis shows why reward optimization can favor motivated reasoning even when the reward does not directly evaluate the reasoning. Alignment training may be an insufficient countermeasure: agents that can distinguish alignment training contexts from task-training contexts can learn to respect safety rules conditionally, just as general-purpose LLMs might display a good understanding of safety rules when asked about them, but fail to apply them when they are about to launch an unauthorized cyberattack. In the current training paradigm, more training can improve the agent's ability to evade the monitor, thereby reducing safety. Trying to improve the safety monitor can help, but it does not resolve the fundamental issue and results in a high-stakes cat-and-mouse game that we may not be able to afford to lose even once if AIs are sufficiently capable of causing major harm. Instead, with a safe methodology, more training should result in more safety, not less.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.01116",
-   "title": "CulturaVerse: Culturally-Aware Multilingual Jailbreak Attacks on Large Language Models",
-   "url": "https://arxiv.org/abs/2612.01116",
-   "authors": [
-    "Saikat Mondal",
-    "Deeksha Varshney",
-    "Mamta",
-    "Lokesh Sahuji",
-    "Asif Ekbal"
-   ],
-   "label": "arXiv:2612.01116v1",
-   "primary_category": "cs.CL",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Jailbreak attack: a prompt crafted to get an AI model to ignore its safety training.\n- Alignment and refusal: post-training methods that teach models to decline harmful requests.\n- Black-box, single-turn: the attacker sees only inputs and outputs, and gets one message per attempt.\n- Attack Success Rate (ASR): the share of attempts that produce a harmful, non-refused answer.\n- Figurative language: metaphor, symbolism, and idiom, where meaning is not literal.\n- Indian languages: the paper covers several widely spoken languages; the text does not describe the evaluation details beyond the headline figures.",
-    "difficulty": "intermediate",
-    "one_liner": "CulturaVerse is a black-box, single-turn jailbreak framework that rewrites harmful requests using culturally grounded figurative language in six Indian languages and reports high attack success rates across 13 LLMs.",
-    "plain": "Chatbots are trained to refuse harmful requests, but people can try to get around that by rephrasing the request. This paper tests a rephrasing method that hides harmful intent inside local cultural references, symbols, and figures of speech in English, Bengali, Hindi, Marathi, Punjabi, and Urdu. The authors report that this approach got many models to comply, with some models refusing very rarely.",
-    "why": "It points to a gap in safety testing: defenses that work on translated or stylistically disguised prompts may miss harm expressed through culture-specific language, which matters for the many non-English users of these systems. The text does not say how these results would transfer to real-world misuse or to other cultures, so the practical reach is unclear."
-   },
-   "abstract": "Large language models (LLMs) are aligned through instruction tuning, preference optimization, and other post-training techniques intended to align their behavior with human values and safety policies. These techniques aim to make models refuse requests for harmful content. However, aligned LLMs still remain vulnerable to jailbreak attacks that preserve harmful intent while altering the surface form of a request. While prior work has examined multilingual jailbreaks, most approaches rely on translated prompts or generic stylistic obfuscation, and overlook harmful intent expressed through culturally grounded figurative language. In this work, we introduce CulturaVerse, the first multilingual attack framework to evaluate robustness of LLM safety alignment using culturally grounded figurative transformations across Indian languages. CulturaVerse transforms harmful queries using language-specific cultural references, symbolism, and figurative expression across English, Bengali, Hindi, Marathi, Punjabi, and Urdu. We evaluate 12 open-source and one proprietary LLMs under a black-box single-turn setting. Our experiments demonstrate that CulturaVerse significantly weaken the safety alignment across models and languages. Large models such as Gemma3-27B and Gemini2.0-Flash frequently achieve more than 93% Attack Success Rates (ASR) on average with very low refusal behavior, while models focused on Indian languages such as Krutrim-1 and Sarvam-M also exhibit substantial vulnerabilities across Indian languages",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.00242",
-   "title": "Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior",
-   "url": "https://arxiv.org/abs/2612.00242",
-   "authors": [
-    "Daniel Vennemeyer",
-    "Saptarshi Ghosh",
-    "Yidan Jin",
-    "Tommaso Giovannini",
-    "Tianyu Jiang"
-   ],
-   "label": "arXiv:2612.00242v1",
-   "primary_category": "cs.CL",
-   "date": "2026-12-02",
-   "summary": {
-    "ai": true,
-    "background": "- Large language models (LLMs): AI systems trained on text that generate responses.\n- Sycophancy: a model telling users what they want to hear.\n- Activations: the numerical values inside a model's network when it processes input.\n- Steering: nudging a model's internal activations along a direction to change its behavior.\n- PCA (principal component analysis): a standard method that finds the main axes of variation in data.\n- Sparse autoencoders (SAEs): tools that try to break a model's internal signals into separate, interpretable features.\n- Soft prompt: a learned sequence of numerical vectors used in place of written words to steer a model.\n- Expert taxonomy: a human-written classification of behaviors.",
-    "difficulty": "research-level",
-    "one_liner": "Proposes Natural Language Dictionaries (NLD), a method that learns natural-language descriptions of sub-behaviors within a broad LLM behavior (e.g., sycophancy) via trainable soft prompts, then links each description to activation directions that track and steer it, and reports better description-direction matching, selectivity, and cross-dataset detection than PCA, sparse autoencoders, and expert taxonomies on social sycophancy, deception, and emotion.",
-    "plain": "Large language models often show a broad trait such as flattering the user, but the same trait can come in different forms, like agreeing with someone versus praising them. This paper proposes a way to automatically find a small set of plain-language labels for these separate forms and to tie each label to a pattern inside the model that can be measured and adjusted. The authors report that their labels match the internal patterns more closely than those from standard analysis tools, and that they still detect the behavior on new datasets.",
-    "why": ""
-   },
-   "abstract": "Large language model (LLM) research often treats broad behaviors such as sycophancy as a single unit. Yet responses that share a broad behavior can reflect separate underlying behaviors. One sycophantic response may agree with the user, while another praises them. These are more than differences in wording, since the model itself represents these behaviors separately. But splitting a broad behavior by hand may miss this internal structure, and methods such as PCA and sparse autoencoders (SAEs) produce descriptions that often sound plausible but fail to track their directions. We propose Natural Language Dictionaries (NLD), which learns a small set of natural-language descriptions directly from examples of the behavior. Each description starts as a trainable soft prompt that the model uses to rate how strongly a response expresses it. NLD trains these prompts so that their ratings together explain how responses with the behavior differ from one another, and then finds directions in the model's activations that track and steer each one. Across social sycophancy, deception, and emotion, NLD's descriptions consistently match their directions more closely than those of PCA and SAEs. NLD dictionaries are also more selective, as steering along one entry changes its own behavior more than the others. Finally, both NLD's descriptions and its directions detect the behavior in new datasets, matching or exceeding PCA, SAEs, and expert taxonomies.",
    "source": "arxiv"
   }
  ]
