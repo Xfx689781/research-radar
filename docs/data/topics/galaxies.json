@@ -3,49 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49228",
-   "title": "Magnetic tidal Love number of a black hole in a collisionless halo",
-   "url": "https://arxiv.org/abs/2612.49228",
-   "authors": [
-    "Sayasachi Pal"
-   ],
-   "label": "arXiv:2612.49228v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "For a black hole surrounded by matter, fluid models predict different axial (magnetic) tidal Love numbers for the strictly static and irrotational closures.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "For a black hole surrounded by matter, fluid models predict different axial (magnetic) tidal Love numbers for the strictly static and irrotational closures. For collisionless matter, we derive the axial stress-energy perturbation from the linearized Vlasov equation with a retarded tide. In the slow-tide limit, an isotropic halo with no orbits lost to capture by the black hole reproduces the strictly static closure exactly. At high frequency, the velocity field approaches the irrotational limit. Anisotropic halos generally obey neither closure. In the models studied, radial bias reduces the slow-tide $\\ell=2$ Love number when the halo dominates apsidal precession. In this regime, the ratio to the static value ranges from 0.29 to 0.86 for halos whose anisotropy increases outward. The trend reverses when relativistic precession dominates, and tangential bias can then make the Love number negative. For circular orbits, the static problem in full general relativity reduces to a single equation with a radial permeability whose zeros generically preclude a regular static solution. We compute apsidal precession in adiabatically grown dark matter spikes from their truncated density profiles. Let $r_t$ denote the radius at which halo-induced and relativistic precession would cancel in an untruncated spike. For nearly Keplerian orbits, spikes truncated inside about $2r_t$ give a negative correction to the static closure, except near the black hole, where capture is important. The correction is positive for spikes extending beyond about $4r_t$. Between these radii, the sign and magnitude of the correction depend on the truncation. This pattern holds for both truncation prescriptions over the range of cusp slopes studied. Direct particle integrations support the predicted orbital response in each regime.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.49250",
-   "title": "Broad H$\\alpha$ persistence reveals contamination at the low-mass end of the DESI black hole census",
-   "url": "https://arxiv.org/abs/2612.49250",
-   "authors": [
-    "Subhadeep Dutta",
-    "Sabyasachi Pal"
-   ],
-   "label": "arXiv:2612.49250v1",
-   "primary_category": "astro-ph.GA",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Black hole masses below $10^{6}\\,M_\\odot$ in the first data release of the Dark Energy Spectroscopic Instrument (DESI) are based on a weak broad H$\\alpha$ line in one spectrum.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Black hole masses below $10^{6}\\,M_\\odot$ in the first data release of the Dark Energy Spectroscopic Instrument (DESI) are based on a weak broad H$\\alpha$ line in one spectrum. We have studied the persistence of the broad line in 424 galaxies of this census using Sloan Digital Sky Survey spectra taken typically 16 yr earlier. The spectra were fitted in two tests which treat ionized outflows differently, and the sensitivity was estimated using simulated lines. Below $10^{6}\\,M_\\odot$, the two tests detect a broad line at both dates in 34 and 33 of 118 galaxies, but 44 and 58 are expected if all lines are real and constant. Only 24 of 39 low-mass lines which the first test should easily find in DESI are detected, but 205 of 210 above $10^{6.5}\\,M_\\odot$. The fraction of real lines is estimated to be 75 per cent (95 per cent interval 65-83) below $10^{6.5}\\,M_\\odot$, or lower if false detections are frequent, and 99 per cent above. The low-mass end is contaminated, most probably by outflows. Only 14 of the 118 pass both tests at both dates, and their line widths are typically 1.6 times the published ones.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.51160",
    "title": "Not the Black Hole: Gaia Resolves a Flare in an Active Galaxy into a Likely Supernova beside the Nucleus",
    "url": "https://arxiv.org/abs/2612.51160",

@@ -3,49 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49784",
-   "title": "Explicit adelic index and local congruence bounds for abelian varieties of GL_2-type",
-   "url": "https://arxiv.org/abs/2612.49784",
-   "authors": [
-    "Junyun Chen"
-   ],
-   "label": "arXiv:2612.49784v1",
-   "primary_category": "math.NT",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Let $A$ be an abelian variety over a number field $K$ with $\\operatorname{End}_K(A)=\\operatorname{End}_{\\overline K}(A)=\\mathcal{O}_E$, where $E$ is a totally real field of degree $\\dim A$.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Let $A$ be an abelian variety over a number field $K$ with $\\operatorname{End}_K(A)=\\operatorname{End}_{\\overline K}(A)=\\mathcal{O}_E$, where $E$ is a totally real field of degree $\\dim A$. We obtain an explicit upper bound for the index of the adelic Galois image in the group of integral $\\mathcal{O}_E$-linear automorphisms with scalar determinant. For each prime $\\ell$, including $\\ell=2$ and the primes ramified in $E$, we determine an explicit level at which the principal congruence subgroup of $\\mathrm{SL}_2(\\mathcal{O}_E\\otimes_{\\mathbb{Z}}\\mathbb{Z}_\\ell)$ lies in the closed derived group of the $\\ell$-adic image. The proof combines isogeny estimates with a study of commutators in the local Galois images. For elliptic curves without complex multiplication we improve Lombardo's local bounds at every prime.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50681",
-   "title": "Proofs of two conjectures on Ap\\'ery-like numbers $S_n$",
-   "url": "https://arxiv.org/abs/2612.50681",
-   "authors": [
-    "Yu-Tian Li",
-    "Zhi-Hong Sun"
-   ],
-   "label": "arXiv:2612.50681v1",
-   "primary_category": "math.NT",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We prove Conjectures 2.2 and 2.3 of Z.-H.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We prove Conjectures 2.2 and 2.3 of Z.-H. Sun on the Ap\\'ery-like numbers $S_n$ (\\emph{International Journal of Number Theory} \\textbf{13} (2017), 835--851). For primes $p\\equiv1,3\\pmod8$, we differentiate a terminating Watson identity and interpolate a polynomial modulo $p^2$ to express $S_{(p-1)/2}$ in terms of a known binomial sum. A two-digit expansion then gives the congruence for $S_{(p^2-1)/2}$ modulo $p^2$. For primes $p\\equiv5,7\\pmod8$, we prove $S_{(p^2-1)/2}\\equiv p^2\\pmod{p^3}$ by showing that every coefficient of an auxiliary polynomial is divisible by $p$. Delaygue's digit-divisibility theorem gives $p^r\\mid S_{(p^r-1)/2}$ for every integer $r\\ge1$.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.51196",
    "title": "Infinitely many primes of basic reduction for some abelian six-folds",
    "url": "https://arxiv.org/abs/2612.51196",

@@ -3,53 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.51151",
-   "title": "Magnetic-order control of spin and anomalous Hall transport in the layered antiferromagnet EuMn2Bi2",
-   "url": "https://arxiv.org/abs/2612.51151",
-   "authors": [
-    "Sundeep Kapila",
-    "Bhaskaran Muralidharan"
-   ],
-   "label": "arXiv:2612.51151v1",
-   "primary_category": "cond-mat.mtrl-sci",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "EuMn2Bi2 is a predicted layered antiferromagnet in which three magnetic orders lie within 3 meV per formula unit of one another.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "EuMn2Bi2 is a predicted layered antiferromagnet in which three magnetic orders lie within 3 meV per formula unit of one another. From relativistic DFT+U, maximally localized Wannier functions and Kubo and Boltzmann transport, we compute the full intrinsic spin Hall conductivity (SHC) tensor, the anomalous Hall conductivity (AHC), the charge conductivity and the spin Hall angle of four magnetic orders as a function of carrier density. In the orders with the ground-state Eu stacking, hole doping raises $\\sigma^z_{xy}$ three- to fivefold, from about 40-70 to about 200 (hbar/e) S/cm at $10^{21}$ holes/cm$^3$, independent of the Mn moment direction, while electron doping suppresses it. The Eu and Mn stacking, not the moment direction, controls the response: ferromagnetic Eu layers move the spin Hall response from the in-plane to the out-of-plane geometry and are the only order with an anomalous Hall effect ($\\sigma_{yz}$ of about -20 S/cm at charge neutrality, up to -62 S/cm on light hole doping, changing sign at $1.7\\times10^{20}$ electrons/cm$^3$), and G-type Mn stacking suppresses the c-axis conductivity three- to fourfold. For $4.5\\times10^{20}$-$10^{21}$ holes/cm$^3$ and a relaxation time of 10 fs the spin Hall angles reach 5-11% in plane and 11-28% out of plane. The anomalous Hall effect is thus an electrical fingerprint of the Eu order, and p-type EuMn2Bi2 is a candidate for magnetically switchable spin-charge conversion.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.49803",
-   "title": "Dual-branch Neural Quantum States",
-   "url": "https://arxiv.org/abs/2612.49803",
-   "authors": [
-    "Wenli Duan",
-    "Lu Zhong",
-    "Lei Wang",
-    "Pan Zhang",
-    "Ying Tang"
-   ],
-   "label": "arXiv:2612.49803v1",
-   "primary_category": "cond-mat.str-el",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Neural quantum states (NQS) provide a powerful framework for quantum many-body systems.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Neural quantum states (NQS) provide a powerful framework for quantum many-body systems. Conventional NQS naturally incorporate physical symmetries but rely on costly Markov chain Monte Carlo sampling, whereas autoregressive models allow efficient ancestral sampling but face a fundamental tension between sequential generation and physical symmetries. Here, we introduce DuoNQS, a new framework that reconciles these two as dual branches of a single network, serving as both a symmetry-preserving wave function and an autoregressive sampler. This unification enables highly efficient ancestral sampling without sacrificing accuracy. For the spin-$1/2$ square-lattice $J_1$-$J_2$ Heisenberg model on periodic lattices at $J_2/J_1=0.5$, DuoNQS can simulate $20\\times20$ sites on a single GPU and reach at least a 14.77-fold speedup over the best baseline per variational step. Finite-size scaling shows suppressed magnetic and valence-bond orders with an algebraic decay of spin correlations, implying a gapless quantum spin liquid. Through symmetry-preserving autoregressive modeling, DuoNQS opens new avenues for exploring large-scale quantum many-body systems.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.49755",
    "title": "Fractional quantum Hall liquid-superfluid transition for bosons in the lowest Landau level",
    "url": "https://arxiv.org/abs/2612.49755",

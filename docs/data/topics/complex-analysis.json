@@ -3,51 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.50229",
-   "title": "Cohomology Dimension Growth for Seminegative Line Bundles on $q$-Concave Manifolds",
-   "url": "https://arxiv.org/abs/2612.50229",
-   "authors": [
-    "Huan Wang"
-   ],
-   "label": "arXiv:2612.50229v1",
-   "primary_category": "math.CV",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Let $X$ be a $q$-concave manifold of dimension $n$, and let $(L,h^L)$ and $(E,h^E)$ be holomorphic Hermitian line bundles on $X$.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Let $X$ be a $q$-concave manifold of dimension $n$, and let $(L,h^L)$ and $(E,h^E)$ be holomorphic Hermitian line bundles on $X$. Assume that $L$ is seminegative on a superlevel set of the exhaustion function that contains the exceptional set. We prove that $\\dim H^j(X,L^k\\otimes E)\\leq C\\,k^j$ for $0\\leq j\\leq n-q-1$ and all $k\\geq 1$, and the order $k^j$ cannot be improved in general. It is the $q$-concave counterpart of the corresponding estimate $O(k^{n-j})$ with $j\\geq q$ for the cohomology dimension for semipositive line bundles on $q$-convex manifolds. These results can be viewed as an asymptotic version of the Andreotti-Grauert finiteness theorem and a refinement of weak holomorphic Morse inequalities.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.49481",
-   "title": "The counting problem for roots of harmonic trinomials with vanishing constant coefficient",
-   "url": "https://arxiv.org/abs/2612.49481",
-   "authors": [
-    "Gerardo Barrera",
-    "Waldemar Barrera",
-    "Juan Pablo Navarrete",
-    "Roberto Zamora-Zamora"
-   ],
-   "label": "arXiv:2612.49481v1",
-   "primary_category": "math.CV",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "In this manuscript, we study the roots of harmonic trinomials with vanishing constant coefficient and non-zero complex coefficients in degrees $n>m>k\\geq1$.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "In this manuscript, we study the roots of harmonic trinomials with vanishing constant coefficient and non-zero complex coefficients in degrees $n>m>k\\geq1$. For each of the three possible positions of the conjugate variable, we give an exact formula for the number of roots in every open disk centered at the origin. The formula reduces the problem to real polynomials and a real function of one variable. We count each non-zero root once and the origin with weight $k$. When the term of degree $k$ or $n$ is conjugated, this real function can change its monotonicity twice, whereas for harmonic trinomials with non-zero constant coefficient it changes at most once. We count each occurrence of an integer value on the resulting intervals of monotonicity and treat their endpoints separately. When the conjugated term has degree $k$, $m$ or $n$, respectively, the total number of roots is at most \\[ 3n+2k-4,\\qquad n+2m+2k,\\qquad n+2m+2d\\left\\lceil\\frac{2k}{\\pi d}\\arcsin\\!\\left(\\frac{m-k}{n-k}\\right)\\right\\rceil, \\] where $d=\\gc(n+k,m-k)$ in the third bound. Here $\\gc$ denotes the greatest common divisor and $\\lceil x\\rceil$ denotes the smallest integer that is larger than or equal to $x$. We also obtain a refinement of the first bound involving $\\gc(n+k,m+k)$. For the second family the maximum is $n+2m+2k$ for every admissible triple of exponents. For the first family the maximum is equal to $n+2k+2\\,\\gc(n+k,m+k)$ whenever $\\gc(n+k,m+k)\\geq k$, and for the third family the maximum is equal to $n+2m$ under an explicit condition on the exponents. All three bounds grow at most linearly in $n$ and imply the inequality conjectured by Wilmshurst for the corresponding family. For each $n\\geq3$, the maximum over the three families, all admissible $m,k$ and all non-zero coefficients is $5n-6$.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.49405",
    "title": "Spherical Beltrami Tensors: A Representation of Spherical Bijections for Map Compression and Cortical Registration",
    "url": "https://arxiv.org/abs/2612.49405",

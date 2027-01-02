@@ -3,52 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.50425",
-   "title": "Are Four-Nucleon Forces Negligible in Ab Initio Nuclear Calculations?",
-   "url": "https://arxiv.org/abs/2612.50425",
-   "authors": [
-    "Xin Zhen",
-    "Rongzhe Hu",
-    "Junchen Pei",
-    "Furong Xu"
-   ],
-   "label": "arXiv:2612.50425v1",
-   "primary_category": "nucl-th",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We report the first study of in-medium many-body correlations induced by chiral four-nucleon forces (4NFs) at N$^3$LO.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We report the first study of in-medium many-body correlations induced by chiral four-nucleon forces (4NFs) at N$^3$LO. The attractive contributions of 4NFs at the Hartree-Fock level compete with repulsive many-body correlations, which are strongly enhanced by the three-nucleon background in symmetric nuclear matter, resulting in a small net attraction in pure neutron matter but a non-negligible net repulsion in symmetric nuclear matter. The total 4NF contributions become increasingly significant at higher densities, increasing the pressure of symmetric nuclear matter by up to $38\\%$ near twice saturation density and softening the symmetry energy at suprasaturation densities. Our findings demonstrate the need to consider 4NFs in quantitative comparisons between microscopic predictions for dense nuclear matter and constraints from heavy-ion collisions.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50295",
-   "title": "Microscopic tracking of isospin currents and migration dynamics in heavy-ion collisions at Fermi energy",
-   "url": "https://arxiv.org/abs/2612.50295",
-   "authors": [
-    "P. Napolitani",
-    "G. -A. Bocicorec"
-   ],
-   "label": "arXiv:2612.50295v1",
-   "primary_category": "nucl-th",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Taking the system Ca+Ca at 35 AMeV as a reference, we build a microscopic simulation of neutron and proton currents characterising nuclear systems at Fermi energies.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Taking the system Ca+Ca at 35 AMeV as a reference, we build a microscopic simulation of neutron and proton currents characterising nuclear systems at Fermi energies. In particular, we focus on the combination of collective and dissipative processes occurring at midrapidity, related to isospin transport and fluctuations, and triggered by a sudden density drop. Along the neck, or the low-density thread of matter that forms at midrapidity, we track the evolution of fragment precursors, identified as mean-field ripples which might eventually emerge as individual nuclear fragments. The Boltzmann-Langevin One Body approach is well adapted to track inhomogeneity growth in two-component fermionic systems, handling both collective motion and dissipative regimes. For this analysis, we employ a specifically tailored new version of such model which adopts recent SAMi Skyrme interactions.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50323",
    "title": "Probing nuclear structure with directed flow in $^{20}$Ne+$^{20}$Ne collisions at $\\sqrt{s_{\\rm NN}}=3$ GeV",
    "url": "https://arxiv.org/abs/2612.50323",

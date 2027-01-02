@@ -3,57 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.50387",
-   "title": "Transitions from high to low transport and spontaneous imbalance in interchange-driven Alfv\\'enic turbulence",
-   "url": "https://arxiv.org/abs/2612.50387",
-   "authors": [
-    "William A. Clarke",
-    "Alexander A. Schekochihin",
-    "Toby Adkins",
-    "Plamen G. Ivanov",
-    "Michael A. Barnes",
-    "David N. Hosking",
-    "Jonathan Squire"
-   ],
-   "label": "arXiv:2612.50387v1",
-   "primary_category": "physics.plasm-ph",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We study a fluid model of the buoyancy-driven dynamics of an unstably stratified, magnetised plasma, which describes both a magnetically confined $Z$-pinch and a magnetically threaded atmosphere under gravity.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We study a fluid model of the buoyancy-driven dynamics of an unstably stratified, magnetised plasma, which describes both a magnetically confined $Z$-pinch and a magnetically threaded atmosphere under gravity. We derive its equations for both systems from magnetohydrodynamics and, for the fusion system, also as a collisional limit of gyrokinetics with strong electron- or ion-temperature-gradient drive. The model has a single dimensionless parameter, $\\Lambda$: for the atmosphere, the ratio of the Brunt-V\\\"ais\\\"al\\\"a frequency to the Alfv\\'en frequency; for the $Z$-pinch, the normalised pressure gradient. At large $\\Lambda$, energy is injected both into 2D interchange modes and directly into 3D fluctuations near the parallel outer scale, and is transferred to small scales via an Alfv\\'enic turbulent cascade. The leading coherent channel for nonlocal energy transfer out of the 2D modes is a secondary Kelvin-Helmholtz-type instability that persists at finite parallel wavenumbers. Below a critical value of $\\Lambda$, the dynamics collapse into a 2D, electrostatic state: zonal flows suppress turbulence in high-shear regions, while the pressure gradient flattens where the shear is weak, forming a \"staircase\" profile. Heat transport in this regime is highly sensitive to the form of the dissipation: Laplacian viscosity leads to predator-prey oscillations between turbulent bursts and zonal-flow suppression, while higher-order dissipation allows robust transport barriers to persist indefinitely. Finally, if the 2D motions are artificially suppressed (a simple model of line-tying), the system can undergo a subcritical transition to sustained turbulence, which we argue is enabled by fast magnetic reconnection. This state spontaneously breaks the symmetry of the Alfv\\'en waves' propagation direction, giving rise to imbalanced Alfv\\'enic turbulence; we develop a scaling theory for its heat flux.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.49807",
-   "title": "Discriminator-based inner-layer forcing model for wall turbulence",
-   "url": "https://arxiv.org/abs/2612.49807",
-   "authors": [
-    "Ming Liu",
-    "Zhuchen Liu",
-    "Chisachi Kato",
-    "Yosuke Hasegawa"
-   ],
-   "label": "arXiv:2612.49807v1",
-   "primary_category": "physics.flu-dyn",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "High-fidelity numerical simulations of wall-bounded turbulent flows are limited by the prohibitive computational cost of resolving fine-scale dynamics in the near-wall region.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "High-fidelity numerical simulations of wall-bounded turbulent flows are limited by the prohibitive computational cost of resolving fine-scale dynamics in the near-wall region. To overcome this limitation, we propose a novel discriminator-based inner-layer forcing model that accurately reproduces near-wall turbulence on coarse grids. A neural-network discriminator is first trained to distinguish instantaneous fluctuating velocity fields at a certain wall-parallel plane obtained from fine and coarse direct numerical simulations. The discriminator is used to construct a target fluctuation field, from which an artificial body forcing is determined and imposed in \\textit{a posteriori} simulations on coarse grids. The model is applied to fully developed turbulent channel flows over $Re_b = 4600$--$40000$ ($Re_\\tau = 150$--$1000$). Although the forcing is applied only to the fluctuating velocity component at the single wall-parallel plane near each wall, it substantially improves the mean and fluctuating velocities throughout the channel. The optimal forcing location is found to be $y^+ = 20$, where the mean relative error in the skin-friction coefficient is reduced from 29.53\\% to 7.19\\% when averaged over cases with different Reynolds numbers and discrimination-region sizes. The model remains effective at higher Reynolds numbers, and a discriminator trained at low $Re_\\tau$ can also be transferred to high-$Re_\\tau$ flows. Furthermore, accurate predictions are successfully achieved even when utilizing a local discrimination region of $l_x^+\\times l_z^+ = 300\\times150$, opening up the possibility of developing a localized forcing model suitable for large-scale LES of wall-bounded flows.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50381",
    "title": "A closed-form solution for the maximum spreading of an impacting drop",
    "url": "https://arxiv.org/abs/2612.50381",

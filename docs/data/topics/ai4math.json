@@ -3,54 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.50718",
-   "title": "Go\\'eland: A Concurrent, Certifying, and Complete Tableau-Based First-Order Theorem Prover",
-   "url": "https://arxiv.org/abs/2612.50718",
-   "authors": [
-    "Julie Cailler",
-    "David Delahaye",
-    "Olivier Hermant",
-    "Simon Robillard",
-    "Johann Rosain"
-   ],
-   "label": "arXiv:2612.50718v1",
-   "primary_category": "cs.LO",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Free-variable tableaux provide a natural framework for automated reasoning on first-order formulas, but eager branch closure raises a fundamental completeness issue: instantiating variables shared by several branches may prevent the remaining branches from closing.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Free-variable tableaux provide a natural framework for automated reasoning on first-order formulas, but eager branch closure raises a fundamental completeness issue: instantiating variables shared by several branches may prevent the remaining branches from closing. We present Go\\'eland, a concurrent, certifying first-order theorem prover based on a destructive tableau proof-search procedure. Branches are explored independently and exchange candidate closing substitutions through an agreement mechanism. Nested agreement layers reconcile these substitutions, while backtracking and the recording of unsuccessful candidates allow proof search to recover from incompatible instantiations. We prove the completeness of this non-monotonic procedure using iterative deepening on quantifier-rule applications and a well-founded ordering on mappings into a reference closed tableau. This argument addresses eager closure directly, without relying on a separate global-closure procedure. We describe the implementation in Go, where lightweight concurrent processes communicate through channels, together with extensions for deduction modulo theory, equality reasoning, and rank-1 polymorphism. Finally, proof reconstruction and deskolemization translate free-variable tableau proofs into sequent- calculus proofs, from which Go\\'eland produces certificates for Rocq, Lambdapi, and SC- TPTP. The resulting architecture combines concurrent proof search with a complete search strategy and independently checkable proof output.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50600",
-   "title": "Beyond Homogeneity: A Classification of Conservation Laws in Neural Networks",
-   "url": "https://arxiv.org/abs/2612.50600",
-   "authors": [
-    "Alexandru Cr\\u{a}ciun",
-    "Debarghya Ghoshdastidar",
-    "Harish Guruprasad Ramaswamy"
-   ],
-   "label": "arXiv:2612.50600v1",
-   "primary_category": "cs.LG",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "A conservation law is a function of the parameters that remains constant along gradient flow, irrespective of the training data and the loss function.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "A conservation law is a function of the parameters that remains constant along gradient flow, irrespective of the training data and the loss function. For homogeneous activations, one such law is known for each hidden neuron. We determine when nonconstant conservation laws exist, and whether the neuron laws account for all of them. For fully connected networks of any depth and width with biases and a non-affine real-analytic activation, a nonconstant law exists if and only if the activation is a shifted power or an exponential. In both cases every conservation law is, near a generic parameter, a function of the neuron laws. Without biases only monomials remain, and we count all laws for scalar output. The proof reduces the question to a single neuron. The gradient of a law acts on each hidden neuron through one number, and perturbing the neuron shows that this number vanishes unless the activation is a power or an exponential. The same idea classifies the laws of a recurrent layer, and it shows that deep convolutional networks have no laws for activations such as softplus, GELU, and $\\tanh$. We also describe how the laws behave when attention, convolutional, and fully connected blocks are composed, and we bound the drift of the neuron laws when they are not exact. All theorems and propositions of the main text are formalized in Lean 4.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50513",
    "title": "Symbolic Informalization of Lean's Mathlib with Applications to Navier-Stokes and Riemann",
    "url": "https://arxiv.org/abs/2612.50513",

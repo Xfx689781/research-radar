@@ -3,62 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.51179",
-   "title": "Clio: Long Video Generation with Memory Caching",
-   "url": "https://arxiv.org/abs/2612.51179",
-   "authors": [
-    "Arshia Izadyari",
-    "Alireza Mirrokni",
-    "Sadegh Mohammadian",
-    "Ali Najar",
-    "Ali Behrouz"
-   ],
-   "label": "arXiv:2612.51179v1",
-   "primary_category": "cs.CV",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long durations remains difficult because full attention over the entire video history is prohibitively expensive. Recent approaches based on neural memories offer a more scalable alternative, yet they can still struggle to retain and reuse relevant information from earlier video segments, leading to degraded coherence over long horizons. Motivated by this gap, We present Clio, a scalable framework for long video generation that enhances neural memories with a caching mechanism. Clio caches compact representations of video context at segment boundaries and retrieves relevant cached memories when generating segments. By integrating these retrieved memories with the online memory state, the model reuses long-range information without attending to all past tokens. Combining local self-attention for short-range visual detail with cached neural memories for long-range consistency, Clio enables efficient long video generation while better preserving temporal and semantic coherence across distant scenes.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50039",
-   "title": "AttendCAM: a simple, better and reliable way for vision transformer interpretability",
-   "url": "https://arxiv.org/abs/2612.50039",
-   "authors": [
-    "Haotong Shi",
-    "Linlin Yang",
-    "Yawen Zheng",
-    "Butuo Li",
-    "Yiyue Xu",
-    "Ling Zhang",
-    "Xiao Zhong",
-    "Anlong Yuan",
-    "Zhoujun Yuan",
-    "Linlin Wang",
-    "Taotao Dong"
-   ],
-   "label": "arXiv:2612.50039v1",
-   "primary_category": "cs.CV",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Transformer architecture has been becoming an indispensable component in computer vision field.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Transformer architecture has been becoming an indispensable component in computer vision field. To obtain visualization maps for Vision Transformer (ViT), current technique either rely on attention maps, or on other techniques such as combination of relevance back propagation with attention gradients. In this work, we accomplished ViT visualization simply and reliably using derivatives of attention map of last layer in ViT. Specifically, we first constructed a one hot array indicating the desired class as 1, which was then multiplied with original prediction values to obtain visualization scores. Second, classical back propagation and chain rules were used for visualization scores mentioned above, and derivatives of attention map of last layer in ViT were calculated and visualized. Third, pixel regions excised by our heatmap has been tested for classification accuracy, and it is found that its classification performance is linearly correlated with original model performance and architecture. Our technique was benchmarked on open-sourced datasets. Compared with existing ViT interpretability methods, our technique was much simpler, more efficient and more or less predictable.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.49915",
    "title": "Computer Vision for Education in the Era of Multimodal Foundation Models",
    "url": "https://arxiv.org/abs/2612.49915",

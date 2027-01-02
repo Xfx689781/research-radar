@@ -3,48 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.50151",
-   "title": "Wall-crossing in $\\mathcal{N}=2$ gauge theories and coproducts on shifted loop quantum group",
-   "url": "https://arxiv.org/abs/2612.50151",
-   "authors": [
-    "Yegor Zenkevich"
-   ],
-   "label": "arXiv:2612.50151v1",
-   "primary_category": "hep-th",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We describe a family of coproducts on shifted loop quantum group $U_v^b(L\\mathfrak{sl}_2)$ which includes coproducts of both Drinfeld and Drinfeld-Jimbo type.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We describe a family of coproducts on shifted loop quantum group $U_v^b(L\\mathfrak{sl}_2)$ which includes coproducts of both Drinfeld and Drinfeld-Jimbo type. The coproducts are naturally parametrised by a moduli space partitioned into chambers by codimension one walls associated to Drinfeld twist transformations. This structure gives a universal in $N_c$ and $N_f$ description of wall-crossing in $4d$ $\\mathcal{N}=2$ $SU(N_c)$ gauge theories with $N_f \\leq 2N_c$ fundamental hypermultiplets at weak coupling. We also prove the trace formula for Schur indices of these theories.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.49761",
-   "title": "Ruijsenaars-Schneider model and defects in 5d $\\mathcal{N}=1^*$ theory",
-   "url": "https://arxiv.org/abs/2612.49761",
-   "authors": [
-    "Norton Lee"
-   ],
-   "label": "arXiv:2612.49761v1",
-   "primary_category": "hep-th",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We study codimension-two Grukov-Witten type monodromy defects in 5d $\\mathcal{N}=1^*$ supersymmetric gauge theory compactified on a circle.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We study codimension-two Grukov-Witten type monodromy defects in 5d $\\mathcal{N}=1^*$ supersymmetric gauge theory compactified on a circle. Mathematically, the vacuum expectation value (vev) of the monodromy defect is the generating function of the equivariant Chern polynomial integrals over the moduli space of instantons on the orbifold space $\\mathbb{C}_1\\times \\mathbb{C}_2/(\\mathbb{Z}/p\\mathbb{Z})$, a.k.a affine Laumon space. We show that the vev of the regular monodromy defect in 5d $\\mathcal{N}=1^*$ supersymmetric gauge theory is the eigenfunction of the elliptic Ruijsenaars-Schneider model in the Nekrasov-Shatashvili limit.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50467",
    "title": "Local geometric structures in Leibniz gauge theories",
    "url": "https://arxiv.org/abs/2612.50467",

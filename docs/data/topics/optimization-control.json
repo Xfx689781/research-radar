@@ -3,50 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.50172",
-   "title": "A survey on bounding techniques for stochastic optimization problems",
-   "url": "https://arxiv.org/abs/2612.50172",
-   "authors": [
-    "Francesca Maggioni",
-    "Andrea Spinelli"
-   ],
-   "label": "arXiv:2612.50172v1",
-   "primary_category": "math.OC",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Stochastic programming is one of the main mathematical optimization frameworks for modeling and solving decision-making problems under uncertainty.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Stochastic programming is one of the main mathematical optimization frameworks for modeling and solving decision-making problems under uncertainty. The computational complexity of such problems, however, often poses significant challenges, particularly when dealing with large-scale instances involving multiple stages and a large number of scenarios. In this context, several approximation techniques have been developed to provide lower and upper bounds on the optimal objective value, thereby enabling the assessment of the quality of approximate solutions without necessarily solving the original problem to optimality. In this paper, we review and discuss the main bounding techniques for stochastic optimization problems, considering both two-stage and multi-stage formulations. We first examine approaches based on functional and distributional approximations, highlighting their connections with the generalized moment problem. We then consider bounding techniques based on scenario grouping, examining their theoretical foundations and practical implementation. The main methods are illustrated through numerical examples and a computational study on a multi-stage stochastic inventory management problem. Finally, we discuss recent methodological developments, including extensions to stochastic programming with decision-dependent uncertainty and multi-horizon stochastic optimization, as well as the integration of bounding techniques with decomposition algorithms.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.49940",
-   "title": "Time-Dependent Exponents for Prescribed Convergence and Stabilization of Nonlinear Dynamical Systems",
-   "url": "https://arxiv.org/abs/2612.49940",
-   "authors": [
-    "Victoria Grushkovskaya",
-    "Alexander Zuyev"
-   ],
-   "label": "arXiv:2612.49940v1",
-   "primary_category": "math.OC",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "A logarithmic framework for constructing dynamical systems with prescribed convergence rates of solutions is developed.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "A logarithmic framework for constructing dynamical systems with prescribed convergence rates of solutions is developed. The construction is based on a time-dependent exponent (TDE) that determines the convergence rate and generates the corresponding autonomous scalar differential equation. Different choices of this exponent lead to polynomial, stretched-exponential, exponential, hyperexponential, and finite-time convergence. Particular attention is paid to the relation between the growth of the exponent and the asymptotic behavior of solutions. In the context of nonlinear control, the scalar dynamics under consideration are applied to feedback design as a comparison equation for a Lyapunov function or a sliding variable. The construction also allows the reaching times of several sliding variables to be synchronized by an appropriate choice of their scaling parameters. Numerical examples include a controlled Lorenz system, a double integrator, a nonlinear pendulum with matched disturbances, and an underactuated rigid body controlled by two torques.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.49337",
    "title": "Convergence of Stationary Markov Perfect Equilibria in Finite-State Ergodic Games",
    "url": "https://arxiv.org/abs/2612.49337",

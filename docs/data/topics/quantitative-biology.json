@@ -3,50 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49439",
-   "title": "Modeling behaviorally mediated biological control of potentially toxic invasive pests",
-   "url": "https://arxiv.org/abs/2612.49439",
-   "authors": [
-    "Daniel Str\\\"{o}mbom",
-    "Jacqueline Brochu",
-    "Leah Rudolph"
-   ],
-   "label": "arXiv:2612.49439v1",
-   "primary_category": "q-bio.PE",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "The emergence of predator responses to novel or potentially toxic prey is a challenge in understanding and managing biological invasions.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "The emergence of predator responses to novel or potentially toxic prey is a challenge in understanding and managing biological invasions. Native predators often fail to exploit an invader upon first contact, and classical predator-prey models provide little insight into how such feeding behaviors originate or spread. Behavioral processes, including individual learning, social transmission, and avoidance of toxic prey, may therefore play an important role in determining whether effective biological control can arise. The spotted lanternfly (Lycorma delicatula) provides a recent representative example. Although management efforts in newly invaded regions have relied heavily on non-biological controls, a growing number of native predators have been observed attacking lanternflies, and recent theoretical work shows that social learning in birds can, under certain conditions, produce a collective feeding response capable of suppressing the pest. Predator species, however, differ widely in sociality and sensitivity to prey toxicity, and it remains unclear how these factors interact to shape the likelihood, speed, and extent of control. Here we develop a general behavioral framework encompassing all combinations of predator sociality and toxicity sensitivity. The models describe how predators adopt a novel prey type through spontaneous innovation, direct experience, and social observation, and each admits explicit solutions. We identify conditions under which different predator types may generate collective control, quantify their relative rates of behavioral adoption, and characterize how toxicity and information transmission determine long-term outcomes. Although motivated by the lanternfly system, the framework applies broadly to invasive prey whose consumption must be learned or socially transmitted, and may reduce risks associated with traditional biocontrol programs.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50854",
-   "title": "How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans",
-   "url": "https://arxiv.org/abs/2612.50854",
-   "authors": [
-    "Frank E. Bobe III"
-   ],
-   "label": "arXiv:2612.50854v1",
-   "primary_category": "q-bio.NC",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "The roundworm C.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "The roundworm C. elegans has 302 neurons and a published wiring map. We ask how much inborn behavior a simulated worm gets from that map. We wired a 302-neuron network from the adult connectome, put it in a two-dimensional body on a simulated plate, and scored it on 20 inborn abilities against marks that we set ourselves. In this model the wiring alone gives almost none of the behavior: the worm gets almost nowhere and meets 1 or 2 of the 15 marks we tested. With 42 connections that we added by hand, which we call lines and which supply 79 to 95% of the drive to the five command cell types, 15 abilities meet their marks on at least 17 of 20 fresh random seeds. The measures averaged over the seeds meet 17 marks. A single seed meets 15 to 17, and 6 seeds meet all 17. These scores belong to a fixed mix of eight closely related parameter sets: one of them, the weakest, did clearly worse alone. The lines do much of this by themselves. With every mapped connection between neurons set to zero, 10 of the 17 abilities still pass on at least four of five seeds, among them most answers to a single stimulus. Four of the ten need no net forward movement. What this worm loses is forward crawling, and with it its speed, proper back-ups, turns and reaching food by smell. Those take the wiring and the lines together. Even with both, the worm crawls about twice as fast as a real one, and signals do not spread through the model as they do in recordings of real worm brains. That agreement is lost as soon as the map is run as a network of our simple neurons, before any line is added. We report a worm that behaves on a simulated plate, not a faithful brain, and make no claim about wiring in general.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50318",
    "title": "Transposons-endowed chromosome-naive initiation networks delineate transcriptomic identity signatures of development, aging, and aging-associated disorders across 21 human brain regions",
    "url": "https://arxiv.org/abs/2612.50318",

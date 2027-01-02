@@ -3,67 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.50951",
-   "title": "Few-Shot Causal Effect Estimation for New Continuous Treatments via Foundation Model Embeddings",
-   "url": "https://arxiv.org/abs/2612.50951",
-   "authors": [
-    "Sophie M. Woodward",
-    "James C. Kitch",
-    "Mauricio Tec",
-    "Francesca Dominici",
-    "Claudio Battiloro"
-   ],
-   "label": "arXiv:2612.50951v1",
-   "primary_category": "stat.ME",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Estimating exposure-response functions (ERFs) for continuous treatments is a central problem in causal inference.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Estimating exposure-response functions (ERFs) for continuous treatments is a central problem in causal inference. Existing methods are typically developed for a fixed treatment type and do not address few-shot settings, where a new, sparsely observed treatment is of interest. In many such settings, structured but complex multimodal attributes of the new treatment, such as text descriptions of environmental exposures or graph-structured representations of chemical properties, may be available. Pretrained foundation models, including large language and vision models, can now encode these attributes as embeddings, i.e., as low-dimensional vectors in which treatments with similar properties plausibly lie close together. Here, we study ERF estimation for a new, sparsely observed continuous treatment by borrowing information from multiple datasets involving other treatments, confounders, and outcomes. Viewing each treatment type as a task, we propose a transfer framework that combines task-specific outcome models using weights based on embeddings of treatment attributes. Our method is lightweight, interpretable, and compatible with distributed or privacy-constrained settings. A theoretical analysis characterizes how task similarity, sample size, and covariate shift determine when borrowing across tasks is beneficial. Finally, experiments on synthetic and real-world data demonstrate the effectiveness of our framework for estimating ERFs of new treatments in few-shot settings.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.51038",
-   "title": "Performant and transportable risk models for coronary heart disease from EHR data",
-   "url": "https://arxiv.org/abs/2612.51038",
-   "authors": [
-    "Aahlad Puli",
-    "Shreyas Bhave",
-    "Mark Goldstein",
-    "Mert Ketenci",
-    "Pierre Elias",
-    "Sumit Chopra",
-    "Glenn Fishman",
-    "Stuart Katz",
-    "John Dodson",
-    "Yindalon Aphinyanaphongs",
-    "Hao Zhang",
-    "Carmel Pe'er",
-    "Shalmali Joshi",
-    "No\\'emie Elhadad",
-    "Adler Perotte",
-    "Rajesh Ranganath"
-   ],
-   "label": "arXiv:2612.51038v1",
-   "primary_category": "cs.LG",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Clinical guidelines recommend risk scores to guide preventive care for coronary heart disease (CHD).",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Clinical guidelines recommend risk scores to guide preventive care for coronary heart disease (CHD). The current approach for building risk scores, which produced widely used ones such as Framingham, PCE, and the recent PREVENT, relies on experts to impose constraints on the set of inputs to the score and the survival curve that is estimated. These constraints exclude informative features and may limit performance when the underlying assumptions do not hold. We introduce COronary heart Disease risk Evaluation with Transformers (CODET), a score built by relaxing the expert-imposed constraints. CODET uses an expanded input space with features that are available in the electronic health record (EHR) from typical patient-provider interactions, which avoids additional screening burden. CODET uses deep survival analysis powered by the SetTransformer++ architecture, which relaxes the distributional assumptions made by previous CHD risk scores. At both a large metropolitan hospital system where CODET is trained and a similarly large external system, CODET is well-calibrated and consistently outperforms expert-recommended scores at discriminating risk levels, with gains that persist across race, sex, and ethnicity strata. These results position CODET as a viable alternative to existing CHD risk scores, operating without changing clinical workflows.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.49754",
    "title": "Causal Inference of Conditional Average Main and Interaction Effects for Full Factorial Designs with Three Levels",
    "url": "https://arxiv.org/abs/2612.49754",

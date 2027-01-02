@@ -3,6 +3,48 @@
  "updated": "2027-01-02",
  "papers": [
   {
+   "uid": "medrxiv:10.64898/2026.12.31.26371842",
+   "title": "Social Support, Education, and Conflict Exposure as Determinants of Mental Health in Sudan: A Population-Based Assessment Using the Mental Health Quotient",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.31.26371842v1",
+   "authors": [
+    "Mohamedelrasheed, S.",
+    "Tapalo, O.",
+    "Alebeed, M.",
+    "Eltom, K.",
+    "Malik, S.",
+    "Idris, A.",
+    "Abdelhadi, E.",
+    "Ibrahim, M.",
+    "Ali, H. A.",
+    "Almak, M. E.",
+    "Ahmed, M. A.",
+    "Yahia, M.",
+    "Mamoun, S.",
+    "Abubaker, R.",
+    "Bushra, N.",
+    "Nasr, A.",
+    "Koko, M.",
+    "Abdallah, M. O. E.",
+    "Parameshwaran, D.",
+    "Thiagaraja, T. E.",
+    "Newson, J. J.",
+    "Bakhit, Y."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.31.26371842 v1",
+   "primary_category": "public and global health",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Background: Mental health is shaped by social, economic, and cultural determinants, but population-level evidence from Sudan remains limited, particularly during the ongoing armed conflict.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Background: Mental health is shaped by social, economic, and cultural determinants, but population-level evidence from Sudan remains limited, particularly during the ongoing armed conflict. This study assessed mental health in Sudan and examined associations between Mental Health Quotient (MHQ) scores and sociodemographic characteristics, social support, and conflict exposure. Methods: Respondents completed a 47-item assessment of emotional, social, cognitive, and physical capacities and problems, aggregated into an overall mind health score, the MHQ, for adults aged 18 years and older. Sudanese participants were recruited through social media platforms during pre-war and wartime periods. A total of 1,599 participants completed the questionnaire (62.9% female, 33.0% male, and 4.1% with undetermined gender). A Social Support Index (SSI) was calculated using structural and functional indicators of social support networks. Further analyses examined MHQ scores by gender, age, education, SSI, and pre-war versus wartime periods. Results:. Scores in the normal healthy range spanned from 0 to 200 for the overall MHQ, with an average score of approximately 100 (SD 45), and from 0 to 100 with average scores between 48 (SD 21) and 55 (SD 22) for sub scores in each of the 6 mental health subcategories. Overall, 2.46% (41/1599) and 13.09% (218/1599) of respondents were classified as clinical and at-risk, respectively, with negative scores. Female participants had significantly lower MHQ scores than male participants. MHQ scores increased with higher educational attainment and age, peaking among participants aged 85 years and older. Male participants reported higher SSI scores than female participants; however, gender differences were not significant within individual age strata. Higher SSI scores were strongly associated with higher MHQ scores, with median MHQ scores increasing from below zero among participants with low social support to approximately +100 among those with high social support. Although overall MHQ scores did not differ significantly between the pre-war and wartime periods, participants aged 18-24 and 25-34 years had significantly lower MHQ scores during the war than older adults. Conclusions: These findings highlight the importance of strengthening educational opportunities and social support networks, particularly for young people, in mental health policy and intervention planning in Sudan. Larger-scale and more representative data collection is needed to enable a more comprehensive assessment of mental health in the Sudanese population.",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.29.26371671",
    "title": "Replant or revise? A decision tree cost-utility analysis of traumatic digital amputation for Colombia",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371671v1",

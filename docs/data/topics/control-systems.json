@@ -3,50 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49520",
-   "title": "Distributed Pursuit for Encirclement and Capture via Robust Control Barrier Functions",
-   "url": "https://arxiv.org/abs/2612.49520",
-   "authors": [
-    "Dinesh Patra",
-    "Deepak G",
-    "Ashish R. Hota"
-   ],
-   "label": "arXiv:2612.49520v1",
-   "primary_category": "eess.SY",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We consider a pursuit-evasion scenario in which a team of pursuers must capture an evader with an unknown strategy while keeping it inside the convex hull of their positions and avoiding collisions with one another and with static obstacles.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We consider a pursuit-evasion scenario in which a team of pursuers must capture an evader with an unknown strategy while keeping it inside the convex hull of their positions and avoiding collisions with one another and with static obstacles. Existing encirclement strategies rely on kinematic or linear models, are mostly limited to the plane, and do not account for collision and obstacle avoidance. In this paper, we show that signed areas in two dimensions and signed volumes in three dimensions are necessary and sufficient certificates of encirclement and encode them as robust CBF constraints for pursuers with general control-affine dynamics. These constraints are affine in the pursuers' inputs and account for the worst-case evader input. Furthermore, we enforce these constraints, together with input, collision, and obstacle avoidance constraints, through a distributed safety filter that minimally modifies a nominal controller that is designed to provide capture guarantees. Numerical case studies with a single-integrator evader and either single-integrator pursuers in two and three dimensions or planar unicycle pursuers illustrate the effectiveness of the proposed framework. A software-in-the-loop case study with quadrotors in Gazebo further validates the controller in a high-fidelity simulation.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.49425",
-   "title": "Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control",
-   "url": "https://arxiv.org/abs/2612.49425",
-   "authors": [
-    "Zakaria Lemhaouri"
-   ],
-   "label": "arXiv:2612.49425v1",
-   "primary_category": "cs.RO",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Vision-language-action (VLA) models are gaining increasing attention in aerial robotics.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Vision-language-action (VLA) models are gaining increasing attention in aerial robotics. In existing approaches, these models can interpret visual observations and natural language instructions to generate reference waypoints, while a separate autopilot handles stabilization and trajectory tracking. In this letter, we investigate the capability of a lightweight Transformer, a fundamental building block of VLA models, to perform low-level quadrotor control as a first step toward a unified navigation and flight control architecture. Through imitation learning, the Transformer learns from a Koopman-based model predictive controller (KQ-LMPC) to directly generate individual motor thrust commands. Closed-loop simulations demonstrate that the proposed controller achieves centimeter-level tracking accuracy on previously unseen trajectories while producing smoother motor commands than the expert. Furthermore, the Transformer exhibits superior generalization capabilities compared with a similarly sized multilayer perceptron when the number and temporal distribution of reference waypoints differ from those encountered during training. Finally, a controlled ablation study highlights the contribution of learned cross-attention to trajectory tracking accuracy.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.49444",
    "title": "Stochastic Model Predictive Control with Bilinear Gaussian Process-Koopman Models",
    "url": "https://arxiv.org/abs/2612.49444",

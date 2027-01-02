@@ -3,50 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49840",
-   "title": "Long-time dynamics of a free boundary model with preferred density at the fronts in a spatially periodic environment",
-   "url": "https://arxiv.org/abs/2612.49840",
-   "authors": [
-    "Wenjie Ni"
-   ],
-   "label": "arXiv:2612.49840v1",
-   "primary_category": "math.AP",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "This paper is concerned with the long-time behavior of solutions of a diffusive logistic equation with two free boundaries in a spatially periodic environment, assuming, as in Du (2024), that the species maintains a preferred population density $\\delta>0$ at both free boundaries.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "This paper is concerned with the long-time behavior of solutions of a diffusive logistic equation with two free boundaries in a spatially periodic environment, assuming, as in Du (2024), that the species maintains a preferred population density $\\delta>0$ at both free boundaries. Although the free boundaries may advance or retreat, Du showed that in a homogeneous environment spreading always occurs in both directions provided that $\\delta$ is less than the carrying capacity of the environment. It is shown here that the situation can be quite different in a spatially periodic environment, where a spreading--vanishing--transition trichotomy holds, and necessary and sufficient conditions are obtained for each of the three alternatives to occur for some initial data. In particular, spreading may occur in only one direction even when the intrinsic growth rate is positive everywhere and there is no advection. Moreover, for fixed initial data, spreading occurs in both directions for all small spatial periods $L$ if the average of the intrinsic growth rate is greater than $\\delta$, whereas in general the long-time behavior of the solution may change infinitely many times as $L$ tends to zero or to infinity.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50022",
-   "title": "Stationary axisymmetric exterior flows around a rotating cylinder with free boundary and contact line",
-   "url": "https://arxiv.org/abs/2612.50022",
-   "authors": [
-    "Chun Liu",
-    "Yasunori Maekawa",
-    "Zhirun Zhan"
-   ],
-   "label": "arXiv:2612.50022v1",
-   "primary_category": "math.AP",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "This paper studies the stationary axisymmetric Navier-Stokes equations around a rotating infinite cylinder with free boundary and contact line.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "This paper studies the stationary axisymmetric Navier-Stokes equations around a rotating infinite cylinder with free boundary and contact line. We consider the general contact angle between 0 and $\\pi$, and the Navier-slip boundary condition is imposed on the rotating cylinder. The fluid domain is unbounded also in the horizontal direction, and we show the existence of steady state when the rotation speed of the cylinder is small enough. It is revealed that the rotation of infinite cylinder creates the two dimensional rotating flow decaying in the scale critical order. This anisotropic decay structure makes the analysis complicate in nonflat unbounded fluid domains. To overcome difficulty we develop a new iteration scheme in the analysis of the linearized problem, which enables us to obtain detailed decay estimates both for the fluid flow and for the free interface in a natural algebraic order.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50167",
    "title": "Free boundary structure in a fully nonlinear long-range segregation model",
    "url": "https://arxiv.org/abs/2612.50167",

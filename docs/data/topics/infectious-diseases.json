@@ -3,6 +3,38 @@
  "updated": "2027-01-02",
  "papers": [
   {
+   "uid": "medrxiv:10.64898/2026.12.31.26371844",
+   "title": "Breath analysis for respiratory virus detection in symptomatic adults with a point-of-care GC-MS: a proof-of-concept study",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.31.26371844v1",
+   "authors": [
+    "Pichkar, Y.",
+    "Manolakos, S.",
+    "McRae, D.",
+    "Vasquez, G.",
+    "Kibelka, G.",
+    "Miley, K.",
+    "Joyce, M.-R.",
+    "Trejo Paz, C.",
+    "Davis, C.",
+    "McCartney, M.",
+    "Borras, E.",
+    "Chaudhary, A."
+   ],
+   "label": "medRxiv doi:10.64898/2026.12.31.26371844 v1",
+   "primary_category": "infectious diseases",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "Infectious diseases remain a leading cause of global morbidity, mortality, and economic disruption, with respiratory infections imposing a substantial burden on healthcare systems worldwide.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "Infectious diseases remain a leading cause of global morbidity, mortality, and economic disruption, with respiratory infections imposing a substantial burden on healthcare systems worldwide. Breath volatile organic compounds (VOCs) could support non-invasive testing for respiratory viruses, but most evidence comes from laboratory instruments. We sampled the breath of symptomatic adults directly onto CLARION, a point-of-care gas chromatograph-mass spectrometer, to evaluate whether the VOCs captured here can differentiate symptomatic PCR-positive from PCR-negative participants. We built logistic regression models, evaluated by repeated cross-validation, for three viruses. The area under the receiver operating characteristic curve (AUROC) was 0.83 for influenza, 0.76 for coronavirus and 0.59 for rhinovirus. The compounds involved moved in different directions: nine of the ten selected most often for influenza, including pentadecane and isoprene, were higher in infected participants, whereas eight of the ten for coronavirus, including acetone and tridecane, were lower. Only pentadecane passed false-discovery rate correction. Breath VOCs discriminated influenza and coronavirus from PCR-negative illness, suggesting that a single breath sample on a point-of-care device can be read for multiple pathogens in settings with limited access to laboratory testing.",
+   "source": "medrxiv"
+  },
+  {
    "uid": "medrxiv:10.64898/2026.12.30.26371748",
    "title": "Evaluation of the performance of multiplex lateral flow assays in ambulatory patients presenting with acute respiratory symptoms in Hong Kong",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371748v1",

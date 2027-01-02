@@ -3,48 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49678",
-   "title": "Improved bounds on selecting the $i$-th largest of $n$ elements for $n \\le 32$",
-   "url": "https://arxiv.org/abs/2612.49678",
-   "authors": [
-    "William Pugh"
-   ],
-   "label": "arXiv:2612.49678v1",
-   "primary_category": "cs.DS",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Let $V_i(n)$ be the number of comparisons needed, in the worst case, to find the $i$-th largest of $n$ distinct elements.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Let $V_i(n)$ be the number of comparisons needed, in the worst case, to find the $i$-th largest of $n$ distinct elements. Of the 210 cells with $n \\le 32$ and $3 \\le i \\le \\lceil n/2 \\rceil$, 58 were already known exactly, and we improve a bound in 149 of the others. In 27 cells we now prove the exact value. Of the other improved cells, 116 have tighter upper and lower bounds, 3 a tighter upper bound only and 3 a tighter lower bound only. For the median the upper bound falls by 8 to 13 comparisons for $n$ from 20 to 30, and from 88 to 65 at $n = 32$. Every improved upper bound comes from a strategy found by a search program. Each strategy is checked by a short verifier in Python, printed in this paper, or by a transliteration of it into Rust when the strategy is too large for Python. Some lower bounds come from an exhaustive search that writes a refutation, checked by a second short verifier. The rest come from rules that relate neighboring cells, among them a rule of Sch\\\"onhage's that Knuth states without proof, which we prove. We also explain why a conjecture of the 1996 paper by Gasarch, Kelly and Pugh, that it is never wrong to compare two elements that have not been compared with anything, is false, and give a weaker form that has no known counterexample. If the weaker form is true, our exhaustive search gives one more lower bound, $V_5(25) \\ge 38$, and with it two more exact values; these are not counted above.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50921",
-   "title": "Better Perpetual Scheduling: 5/4-Approximate Bamboo Garden Trimming and 15/4-Approximate Polyamorous Scheduling",
-   "url": "https://arxiv.org/abs/2612.50921",
-   "authors": [
-    "Sebastian Wild for the Pinwheelhouse Group"
-   ],
-   "label": "arXiv:2612.50921v1",
-   "primary_category": "cs.DS",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We give a polynomial-time $\\frac54$-approximation algorithm for Bamboo Garden Trimming and a polynomial-time $\\frac{15}4$-approximation for Polyamorous Scheduling, its generalization from stars to arbitrary multigraphs.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We give a polynomial-time $\\frac54$-approximation algorithm for Bamboo Garden Trimming and a polynomial-time $\\frac{15}4$-approximation for Polyamorous Scheduling, its generalization from stars to arbitrary multigraphs. The second algorithm is greedy, and its schedules have heat at most $\\frac{15}4\\,G^*$, where $G^*$ is the largest sum of growth rates at a vertex. In the decision version, every instance of local density at most $\\frac4{15}\\approx0.267$ is feasible, and, by a computer-assisted proof, every instance of local density at most $0.2796$. Both approximation guarantees and the bound $\\frac4{15}$ are formally verified in Lean.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50490",
    "title": "Improved Lower Bounds for Three Non-Adaptive Bit Probes",
    "url": "https://arxiv.org/abs/2612.50490",

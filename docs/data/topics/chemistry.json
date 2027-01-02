@@ -3,50 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49426",
-   "title": "A Distant Molecule Exposes Errors in the Reactivity Trends of Machine-Learned Interatomic Potentials",
-   "url": "https://arxiv.org/abs/2612.49426",
-   "authors": [
-    "Hossein Batebi"
-   ],
-   "label": "arXiv:2612.49426v1",
-   "primary_category": "physics.chem-ph",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Chemists adjust the rate of a reaction by changing substituents, even far from the bonds that form or break.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Chemists adjust the rate of a reaction by changing substituents, even far from the bonds that form or break. Potentials learned from quantum chemical data predict such effects at low cost, but not necessarily for the right reason. Many potentials adjust atomic charges over the entire system, which is known to let charge pass between distant molecules. Here we show that this artifact is related to errors in predicted reactivity trends and that a local charge adjustment suppresses it. As a test, we placed nitrobenzene or N,N-dimethylaniline 100 Angstrom away from a reaction, where exchanging them has no influence. In 18 of 24 released models, the exchange changed the barrier of ester hydrolysis or a Diels-Alder reaction, by up to 1.9 kcal/mol, whereas genuine remote effects are about 1 kcal/mol. This false effect tracked the direction of errors for bonded substituents, and five models with a large false effect contradicted published rate constants. We then trained twelve models further with a global or local charge adjustment. Both versions reached a mean error of 0.22 kcal/mol for new esters, but their errors for the Diels-Alder reaction, which was absent from training, were 0.74 and 0.39 kcal/mol. The local version repaired the trends on average, but not the absolute barriers. The test does not detect models that transmit too little of an effect and was not informative for aldehyde hydration. The test is provided as a program, requires no reference data and reveals whether a model responds to a molecule that cannot matter.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.49683",
-   "title": "Core and Virtual Natural Orbital Truncation of Dynamical Self-Energy in Self-Consistent GF2",
-   "url": "https://arxiv.org/abs/2612.49683",
-   "authors": [
-    "Munkhorgil Wang",
-    "Antoine Marie",
-    "Dominika Zgid"
-   ],
-   "label": "arXiv:2612.49683v1",
-   "primary_category": "physics.chem-ph",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We investigate the accuracy and computational efficiency of orbital-space truncation in fully self-consistent second-order Green's function theory (GF2).",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We investigate the accuracy and computational efficiency of orbital-space truncation in fully self-consistent second-order Green's function theory (GF2). We introduce a natural-orbital (NO) basis constructed from the correlated one-particle density matrix obtained in a single-shot $G_0W_0@HF$ calculation. Natural occupations are then used to identify orbitals that can be excluded from the dynamical self-energy, while retaining the complete orbital space in the static self-energy and Dyson equation throughout self-consistency. We examine frozen-core (FC), frozen-virtual (FV), and combined FC+FV approximations by calculating first ionization potentials for 17 closed-shell systems from the GW100 set. The results reveal distinct roles of core and virtual orbital truncation. Retaining 50\\% of the virtual NOs reduces the computational time for dynamical self-energy evaluation by approximately 40\\% per GF2 iteration, with a mean absolute ionization-potential error of 0.037 eV relative to full-space GF2. Combining FC and FV increases the fraction of excluded spatial orbitals to 42.8\\% at a virtual occupation cutoff of $5\\times10^{-4}$, while maintaining an ionization-potential error of 0.041 eV, below 1 kcal/mol. In contrast, core freezing alone provides comparatively modest computational savings and becomes the dominant source of error as the virtual space approaches completeness. Despite their coupling through self-consistency, the errors associated with FC and FV become nearly additive as the retained virtual space expands, although substantial error cancellation can occur in individual systems. These findings establish natural-occupation-based virtual truncation as an effective strategy for reducing the computational cost of self-consistent GF2 while preserving the accuracy of valence ionization potentials.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.49679",
    "title": "Information and Sensitivity Bounds in Nanoscale Electron Transport",
    "url": "https://arxiv.org/abs/2612.49679",

@@ -3,49 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.50711",
-   "title": "A smooth Jordan curve spanning infinitely many embedded minimal surfaces",
-   "url": "https://arxiv.org/abs/2612.50711",
-   "authors": [
-    "J\\\"urgen Jost"
-   ],
-   "label": "arXiv:2612.50711v1",
-   "primary_category": "math.DG",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "It is an old problem in the theory of minimal surfaces in $\\R^3$ whether Jordan curves can bound infinitely many minimal surfaces.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "It is an old problem in the theory of minimal surfaces in $\\R^3$ whether Jordan curves can bound infinitely many minimal surfaces. Examples have been constructed of single Jordan curves that are smooth except at one point, and of configurations of several smooth Jordan curves that bound infinitely many embedded minimal surfaces. The first class of examples of such single Jordan curves depended on the bridge principle, while the examples for several Jordan curves used symmetries of the boundary configuration not shared by minimal surfaces with that boundary. Also, a recent example of Luo and Wan constructs a smooth Jordan curve bounding infinitely many minimal disks that have a branch point at the boundary. \\\\ We construct a smooth Jordan curve in Euclidean three-space bounding infinitely many compact \\emph{embedded} minimal surfaces of unbounded genus. We start with an example with several smooth Jordan curves and connect them by bridges to obtain a single smooth Jordan curve. Since this necessarily destroys the symmetries on which the original examples depended, the construction then requires very delicate glueing arguments that use some sophisticated techniques developed by White and Kapouleas.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50784",
-   "title": "Left-invariant metrics of negative Ricci curvature on complex semisimple Lie groups",
-   "url": "https://arxiv.org/abs/2612.50784",
-   "authors": [
-    "Shaoqiang Deng",
-    "Zhigang Li"
-   ],
-   "label": "arXiv:2612.50784v1",
-   "primary_category": "math.DG",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We prove that a connected complex semisimple Lie group of positive dimension admits a left-invariant Riemannian metric of negative Ricci curvature if and only if its total complex rank is at least two.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We prove that a connected complex semisimple Lie group of positive dimension admits a left-invariant Riemannian metric of negative Ricci curvature if and only if its total complex rank is at least two. For $\\mathrm{SL}(2,\\mathbb C)$ and $\\mathrm{PSL}(2,\\mathbb C)$, every left-invariant Riemannian metric has a strictly positive Ricci direction. The construction uses the root system of a compact real form and does not require the classification of simple Lie algebras. We also determine which orthogonality patterns among the simple ideals are realizable. In particular, for a product of at least two complex rank-one groups, shortening a single direction of a suitable product metric yields negative definite Ricci curvature. Alternatively, one can lengthen at most two directions, regardless of the number of factors. For quasi-split real semisimple Lie groups, the same construction gives a complete criterion. Among nonzero quasi-split real semisimple Lie algebras, strict negativity fails only for $\\mathfrak{sl}_2(\\mathbb R)$ and $\\mathfrak{sl}_2(\\mathbb C)$.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50944",
    "title": "Complete embedded minimal surfaces in solid tori",
    "url": "https://arxiv.org/abs/2612.50944",

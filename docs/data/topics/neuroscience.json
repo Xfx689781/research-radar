@@ -3,29 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "biorxiv:10.64898/2026.12.27.776283",
-   "title": "Dynamic Neural Plasticity and Brain Network Reorganization in Music and Braille Training Using Graph Theoretical Analysis",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776283v1",
-   "authors": [
-    "Chu, C.",
-    "Honari, H.",
-    "Hong, D."
-   ],
-   "label": "bioRxiv doi:10.64898/2026.12.27.776283 v1",
-   "primary_category": "neuroscience",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "The brain is known to reorganize its networks in response to stimuli such as training-based learning.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "The brain is known to reorganize its networks in response to stimuli such as training-based learning. However, the impacts of specific learning modalities on whole-brain topology are less widely understood. In this study, we present a novel longitudinal analysis of fMRI data from the LEARNING BRAIN dataset (Olszewska et al. 2026a) across three training conditions: cross-modal Braille reading (n = 16), within-modality piano training (n = 24), and Control with no targeted training (n = 17). Functional connectivity matrices were calculated using the Schaefer 456 atlas to create networks at various densities based on proportional thresholds. Global measures of network topology and regional nodal betweenness were calculated. We conducted longitudinal comparisons between the groups from the baseline time point to the end of training. Our findings revealed that, relative to the Control group, piano training was associated with lower normalized clustering and small-worldness, and longer characteristic and normalized path length in the network topological change analysis. However, these effects were not detected by the primary linear mixed model. Comparatively, Braille training did not differ from the Control group on global measures. However, a significant difference emerged between the Music and Braille groups in characteristic and normalized path length. These results suggest that within-modality sensorimotor training may be associated with less locally segregated and more widespread network organization, while cross-modal Braille learning may be associated with more localized changes. At the regional level, no nodes survived correction, though several nominal nodes emerged. We performed an exploratory brain-behavior analysis which nominally linked regional reorganization to Braille reading performance. Thus, graph theoretical analysis applied in this context offers a valuable, task-independent approach to examine learning-induced plasticity in different types of skills. By distinguishing how distinct learning modalities reorganize brain networks, this approach may, in the long term, help inform how training-based interventions are matched to different patterns of reorganization.",
-   "source": "biorxiv"
-  },
-  {
    "uid": "biorxiv:10.64898/2026.12.30.777524",
    "title": "Topological Inference of Gamma Oscillation Mechanisms",
    "url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777524v1",
@@ -48,6 +25,29 @@
     "ai": false
    },
    "abstract": "Distinct physiological mechanisms can give rise to qualitatively similar neural dynamics, making their origin difficult to infer. This raises the question of whether the geometric organization of neural dynamics can provide information about their underlying mechanisms. We investigate this question using persistent homology rank functions and supervised machine learning, with pyramidal interneuron network gamma (PING) and interneuron network gamma (ING) as mechanistically distinct test cases. Simulated local field potentials are paired to closely match overall amplitude and dominant gamma frequency, then represented through delay coordinate reconstruction, one-dimensional persistent homology, and rank functions. Classification using support vector machines demonstrates that rank functions outperform the evaluated waveform, spectral, and persistence image comparators. Direct analysis of the rank functions identifies reproducible differences in the organization of persistent loops across filtration scales. The distinction remains informative under measurement and simulation perturbations. Application to sustained hippocampal gamma bursts in rats and mice reveals both PING-like and ING-like topological signatures, with the former predominating across animals and sleep-wake states. These findings establish rank functions as an interpretable representation of mechanistically distinct simulated gamma dynamics and illustrate their potential for relating experimental neural activity to mechanistically defined reference systems.",
+   "source": "biorxiv"
+  },
+  {
+   "uid": "biorxiv:10.64898/2026.12.27.776283",
+   "title": "Dynamic Neural Plasticity and Brain Network Reorganization in Music and Braille Training Using Graph Theoretical Analysis",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776283v1",
+   "authors": [
+    "Chu, C.",
+    "Honari, H.",
+    "Hong, D."
+   ],
+   "label": "bioRxiv doi:10.64898/2026.12.27.776283 v1",
+   "primary_category": "neuroscience",
+   "date": "2027-01-02",
+   "summary": {
+    "one_liner": "The brain is known to reorganize its networks in response to stimuli such as training-based learning.",
+    "plain": "",
+    "why": "",
+    "background": "",
+    "difficulty": "",
+    "ai": false
+   },
+   "abstract": "The brain is known to reorganize its networks in response to stimuli such as training-based learning. However, the impacts of specific learning modalities on whole-brain topology are less widely understood. In this study, we present a novel longitudinal analysis of fMRI data from the LEARNING BRAIN dataset (Olszewska et al. 2026a) across three training conditions: cross-modal Braille reading (n = 16), within-modality piano training (n = 24), and Control with no targeted training (n = 17). Functional connectivity matrices were calculated using the Schaefer 456 atlas to create networks at various densities based on proportional thresholds. Global measures of network topology and regional nodal betweenness were calculated. We conducted longitudinal comparisons between the groups from the baseline time point to the end of training. Our findings revealed that, relative to the Control group, piano training was associated with lower normalized clustering and small-worldness, and longer characteristic and normalized path length in the network topological change analysis. However, these effects were not detected by the primary linear mixed model. Comparatively, Braille training did not differ from the Control group on global measures. However, a significant difference emerged between the Music and Braille groups in characteristic and normalized path length. These results suggest that within-modality sensorimotor training may be associated with less locally segregated and more widespread network organization, while cross-modal Braille learning may be associated with more localized changes. At the regional level, no nodes survived correction, though several nominal nodes emerged. We performed an exploratory brain-behavior analysis which nominally linked regional reorganization to Braille reading performance. Thus, graph theoretical analysis applied in this context offers a valuable, task-independent approach to examine learning-induced plasticity in different types of skills. By distinguishing how distinct learning modalities reorganize brain networks, this approach may, in the long term, help inform how training-based interventions are matched to different patterns of reorganization.",
    "source": "biorxiv"
   },
   {

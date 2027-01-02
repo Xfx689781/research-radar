@@ -3,52 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.51083",
-   "title": "Stable time evolution of perturbations of rapidly rotating neutron stars in full general relativity",
-   "url": "https://arxiv.org/abs/2612.51083",
-   "authors": [
-    "C. J. Kr\\\"uger"
-   ],
-   "label": "arXiv:2612.51083v1",
-   "primary_category": "gr-qc",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We present a number of modifications to a previously published set of time evolution equations that govern perturbations of arbitrarily rotating neutron stars in full general relativity.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We present a number of modifications to a previously published set of time evolution equations that govern perturbations of arbitrarily rotating neutron stars in full general relativity. These changes remove several sources of instabilities that were inherent to the previous formulation. In the hydrodynamics, an energy functional shows that standard artificial viscosity may inject energy into the system; a suitably weighted alternative is purely dissipative. We further reformulate the fluid equations to eliminate a cancellation error in the outer layers of the star, and adopt fourth-order weighted Kreiss-Oliger dissipation whereby physical modes are much less damped than by second-order viscosity. In the spacetime evolution, we control gauge violations through constraint damping and suppress residual gauge modes by replacing the Hilbert gauge with a damped gauge. With the resulting scheme, perturbations can be evolved stably on rotating neutron star models where this previously failed, allowing a reliable extraction of their mode frequencies.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.49178",
-   "title": "Model-Independent Approaches to Gamma-Ray Burst Cosmology: Progress and Prospects",
-   "url": "https://arxiv.org/abs/2612.49178",
-   "authors": [
-    "Wen-Tao Jiang",
-    "Xiu-Juan Li",
-    "Yan-Kun Qu",
-    "Yu-Peng Yang",
-    "Shuang-Xi Yi"
-   ],
-   "label": "arXiv:2612.49178v1",
-   "primary_category": "astro-ph.HE",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Gamma-ray bursts (GRBs) probe the early universe, with a photometric redshift estimate of $z\\simeq9.4$ for GRB 090429B and a spectroscopic measurement of $z\\simeq8.2$ for GRB 090423.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Gamma-ray bursts (GRBs) probe the early universe, with a photometric redshift estimate of $z\\simeq9.4$ for GRB 090429B and a spectroscopic measurement of $z\\simeq8.2$ for GRB 090423. However, GRBs are not natural standard candles, and the calibration of their luminosity correlations has long faced fundamental difficulties due to the \"circularity problem\"---that is, the calculation of the relevant energy variables itself depends on cosmological model assumptions. The review compares three calibration routes: simultaneous fitting, low-redshift calibration with Type Ia supernovae, and calibration with observational $H(z)$ data from cosmic chronometers. It also examines machine learning as a reconstruction tool across these routes. We trace representative cosmological constraints to their burst samples, calibration data, and cosmological assumptions. Published analyses show how GRBs extend the redshift coverage of the Hubble diagram and provide consistency tests with supernovae, baryon acoustic oscillations, and measurements of the expansion rate. In the A118 and X-ray Platinum examples, adding GRBs did not reduce the reported uncertainty in the matter density parameter. Examples based on the Amati and Dainotti relations illustrate how sample selection, intrinsic scatter, and the geometry used in distance calibration shape these tests.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.49189",
    "title": "Millisecond-scale structures in stellar winds of massive stars probed by fast radio bursts",
    "url": "https://arxiv.org/abs/2612.49189",

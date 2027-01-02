@@ -3,49 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.50912",
-   "title": "Positive Energy and the Maximum Entropy of AdS Black Holes",
-   "url": "https://arxiv.org/abs/2612.50912",
-   "authors": [
-    "Peng-Xiang Hao",
-    "Zhe-fei Yu"
-   ],
-   "label": "arXiv:2612.50912v1",
-   "primary_category": "hep-th",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "A black hole with scalar hair can maximize entropy at fixed mass yet never minimize free energy.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "A black hole with scalar hair can maximize entropy at fixed mass yet never minimize free energy. We prove this in four-dimensional anti-de Sitter gravity with spherical symmetry. If regular, time-symmetric, untrapped centers have nonnegative energy, the classical equilibrium free energy equals that of pure gravity at every temperature. For a quadratic potential and fixed Robin boundary conditions we derive a sharp area bound including nonstatic exteriors. A linear calculation on the vacuum black hole of the same mass determines when hair increases the maximum entropy.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.49214",
-   "title": "Coherent Quantum Hairy Black Holes from Gravitational Decoupling",
-   "url": "https://arxiv.org/abs/2612.49214",
-   "authors": [
-    "Henrique Navarro"
-   ],
-   "label": "arXiv:2612.49214v1",
-   "primary_category": "gr-qc",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "This MSc dissertation is based on the paper arXiv:2602.20386 [hep-th].",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "This MSc dissertation is based on the paper arXiv:2602.20386 [hep-th]. Black holes provide a unique arena for testing gravity in the strong-field regime. Although gravitational-wave observations and black hole imaging have established their astrophysical existence, fundamental issues such as spacetime singularities and the classical no-hair conjecture remain unresolved. In this work, we investigate the quantum properties of a hairy black hole obtained through the gravitational decoupling (GD) method, a systematic framework for generating new solutions of Einstein's field equations by decoupling gravitational sources. We apply the coherent-state approach to quantum black holes to analyze quantum corrections to the GD geometry, implementing a graviton condensate. We examine how these corrections modify the spacetime structure, with particular emphasis on the regularization of the central singularity, the horizon structure, and the effective matter distribution. Our results provide insight into the interplay between GD and quantum effects, offering a consistent framework for exploring regular hairy black holes beyond the classical regime.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50791",
    "title": "Gravitational Wave Echoes from Dyonic Black Holes in Non-Linear Electrodynamics",
    "url": "https://arxiv.org/abs/2612.50791",

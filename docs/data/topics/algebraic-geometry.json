@@ -3,52 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.50584",
-   "title": "Categories of matrix factorizations for (-1)-shifted potentials",
-   "url": "https://arxiv.org/abs/2612.50584",
-   "authors": [
-    "Artan Sheshmani",
-    "Angel Toledo",
-    "Shing-Tung Yau"
-   ],
-   "label": "arXiv:2612.50584v1",
-   "primary_category": "math.AG",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We construct a derived dg-category of matrix factorizations associated to an affine derived scheme Spec(A) and a cohomology class $f\\in H^{-1}(A)$.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We construct a derived dg-category of matrix factorizations associated to an affine derived scheme Spec(A) and a cohomology class $f\\in H^{-1}(A)$. We then prove an equivalence between a quotient of this dg-category and the affine singularity category of To\\\"en--Vezzosi, in the style of Orlov's theorem relating matrix factorizations and singularity categories for classical affine Landau--Ginzburg models.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50888",
-   "title": "Hyperbolicity of moduli spaces of $K$-trivial varieties in positive characteristic",
-   "url": "https://arxiv.org/abs/2612.50888",
-   "authors": [
-    "Jefferson Baudin",
-    "Zsolt Patakfalvi",
-    "Yang Zhang"
-   ],
-   "label": "arXiv:2612.50888v1",
-   "primary_category": "math.AG",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We show that any smooth projective family $f \\colon X \\to Y$ of varieties with trivial canonical bundle over a smooth projective base $Y$ over an algebraically closed field of positive characteristic is isotrivial, provided that there exists a fiber $X_y$ satisfying $H^{\\mathrm{dim}(X_y)}(X_y, W\\mat…",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We show that any smooth projective family $f \\colon X \\to Y$ of varieties with trivial canonical bundle over a smooth projective base $Y$ over an algebraically closed field of positive characteristic is isotrivial, provided that there exists a fiber $X_y$ satisfying $H^{\\mathrm{dim}(X_y)}(X_y, W\\mathcal{O}_{X_y, \\mathbb{Q}}) \\neq 0$, and either $Y$ has virtually solvable fundamental group, or satisfies $\\mu_{\\max}(\\Omega^1_Y) \\leq 0$. This result is sharp in the sense that, for example, the excluded loci in the moduli spaces of principally polarized abelian varieties are covered by $\\mathbb{P}^1$'s, which give non-isotrivial families even after forgetting the polarization (and there is a similar result for K3 surfaces too). Also, the assumptions on the base are close to some of the best known results in characteristic zero, and hence believed to be close to optimal. During the proof, we also show that any $F$-isocrystal over a smooth projective variety $Y$ with $\\mu_{\\max}(\\Omega^1_Y) \\leq 0$ has constant slopes, generalizing results of Tsuzuki and d'Addezio on abelian varieties.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.49442",
    "title": "K-stability of moduli spaces of rank-two bundles over curves",
    "url": "https://arxiv.org/abs/2612.49442",

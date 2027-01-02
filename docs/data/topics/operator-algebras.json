@@ -3,50 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.50072",
-   "title": "Strong Convergence and Extension Theory of Reduced Brown Algebras",
-   "url": "https://arxiv.org/abs/2612.50072",
-   "authors": [
-    "Amudhan Krishnaswamy-Usha",
-    "Malay Mandal"
-   ],
-   "label": "arXiv:2612.50072v1",
-   "primary_category": "math.OA",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We study finite-dimensional approximations and strong convergence in reduced Brown algebras.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We study finite-dimensional approximations and strong convergence in reduced Brown algebras. A strongly convergent block-Haar random matrix model yields the MF property. For $n\\geq2$, we show that the Brown--Douglas--Fillmore extension semigroup of the reduced Brown algebra is not a group. We extend these conclusions to reduced quantum homomorphism algebras under suitable assumptions on the tracial source. Using a Weyl-unitary realization and uniform rapid decay estimates, we strengthen Baraquin's convergence in $*$-distribution of the traces of powers of the defining unitary matrix to strong convergence. We also obtain exact formulas for the reduced norms of these traces. Finally, we bound the rate at which the norms of polynomials in these traces converge.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50377",
-   "title": "The strong Atiyah conjecture for graphs of groups with arbitrary edge groups",
-   "url": "https://arxiv.org/abs/2612.50377",
-   "authors": [
-    "Nidhal Mghirbi",
-    "Seth Douglas"
-   ],
-   "label": "arXiv:2612.50377v1",
-   "primary_category": "math.GR",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We prove the strong, algebraic and center-valued Atiyah conjectures for groups of bounded torsion obtained from finite groups by directed unions and graphs of groups with arbitrary edge groups.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We prove the strong, algebraic and center-valued Atiyah conjectures for groups of bounded torsion obtained from finite groups by directed unions and graphs of groups with arbitrary edge groups. We also identify the regular closure of the group algebra with its universal localization at the matrices invertible over the affiliated operators. This proves Conjecture 7.2 of S\\'anchez-Peralta. The same conclusions hold with Linnell's class as the starting class. The proof expresses a von Neumann rank as a minimum over edge projections. We find a minimizing projection over the regular closure of the edge algebra by adjoining free letters centralizing a subgroup and differentiating linear relations in a universal localization. Applications include exact ranks over subgroups of $\\mathrm{GL}_2(\\mathbb{Q})$ and invariance of ranks under automorphisms of the complex field.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.51090",
    "title": "GP-Crystallization of ${U}_{q,\\mathbbm{1}}(n)$, ${U}_{q,\\Theta}(3)$",
    "url": "https://arxiv.org/abs/2612.51090",

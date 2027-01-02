@@ -3,49 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49362",
-   "title": "Note on the algebraic topology of a pair $(X,\\xi\\in H^1(X;\\mathbb R))$",
-   "url": "https://arxiv.org/abs/2612.49362",
-   "authors": [
-    "Dan Burghelea"
-   ],
-   "label": "arXiv:2612.49362v1",
-   "primary_category": "math.AT",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "For a direct system parametrized by $t\\in \\mathbb R$ one refers to $J$ as the map from the inverse limit to the direct limit of the system.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "For a direct system parametrized by $t\\in \\mathbb R$ one refers to $J$ as the map from the inverse limit to the direct limit of the system. In this note one considers the systems generated in the $r$-dimensional homology with coefficients in the field $\\kappa$ by a pair $(X, \\xi \\in H^1(X;\\mathbb R))$, where $X$ is a compact ANR, for which the linear map $J$ is a well-defined homotopy invariant of the pair $(X,\\xi)$, denoted by $J^\\xi_r$, and one calculates it in more familiar terms. As pointed out in the errata \\cite{B2} to \\cite{B}, the main result of \\cite{B} holds true provided the cohomology class $\\xi$ of the \"topological closed one\"-form $\\omega$ satisfies the conclusion of main Theorem of this note.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50424",
-   "title": "Persistent simplicial LS-Category and Topological Complexity",
-   "url": "https://arxiv.org/abs/2612.50424",
-   "authors": [
-    "Navnath Daundkar",
-    "Priyavrat Deshpande"
-   ],
-   "label": "arXiv:2612.50424v1",
-   "primary_category": "math.AT",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "In this paper, we introduce and study a persistent variant of simplicial LS-category.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "In this paper, we introduce and study a persistent variant of simplicial LS-category. We first establish several computational tools for simplicial LS-category by obtaining both upper and lower bounds. In particular, for clique complexes of graphs, we establish an upper bound in terms of the number of facets of their cores. We also obtain lower bounds by introducing the notion of weighted essential simplicial category, which is inspired by the role of cohomology class weights in the classical (continuous) setting. We then develop the basic theory of persistent simplicial LS-category and conclude with some preliminary results and observations concerning persistent simplicial topological complexity.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50916",
    "title": "Report on the first Jane Street Math+AI Workshop",
    "url": "https://arxiv.org/abs/2612.50916",

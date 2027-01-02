@@ -3,58 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49599",
-   "title": "DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation",
-   "url": "https://arxiv.org/abs/2612.49599",
-   "authors": [
-    "Zhaoyan Qian",
-    "Yanan Zhou",
-    "Jinhe Tang",
-    "Ruixiao Dai",
-    "Weiming Zhi"
-   ],
-   "label": "arXiv:2612.49599v1",
-   "primary_category": "cs.RO",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Long-horizon bimanual dexterous manipulation requires bimanual coordination of the arms, dexterous control of the fingertips, and task reasoning about task progress.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Long-horizon bimanual dexterous manipulation requires bimanual coordination of the arms, dexterous control of the fingertips, and task reasoning about task progress. However, a policy learns only what its supervision contains, and each kind of supervision covers only part of these capabilities. Imitation learning reproduces demonstrated coordination but not the in-hand motion that teleoperation fails to show. Reinforcement learning (RL) discovers such motion yet explores a long task poorly. A language-model agent reasons about goals but cannot control the fingers. We hypothesize that assigning each capability to the supervision able to supply it completes tasks that no single kind completes alone. We introduce DexFacet, a capability-factored learning (CFL) paradigm. The agent gives each hand a goal in every stage, imitation learns the demonstrated coordination, and local RL learns the in-hand motion that one hand is missing. On a real robot, DexFacet performs cube brushing, barcode scanning and screwing by alternating imitation and local RL policies.Project website: https://aus.bot/research/dexfacet/",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.49893",
-   "title": "One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models",
-   "url": "https://arxiv.org/abs/2612.49893",
-   "authors": [
-    "Shubh Garg",
-    "Divyansh Pandey",
-    "Kapil Wanaskar",
-    "Aman Chadha",
-    "Vinija Jain",
-    "Gaytri Jena",
-    "Amit Sheth"
-   ],
-   "label": "arXiv:2612.49893v1",
-   "primary_category": "cs.CV",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We introduce a diagnostic benchmark and controlled multi-objective training framework to characterize the role of complementary learning objectives in nuisance-robust world models.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We introduce a diagnostic benchmark and controlled multi-objective training framework to characterize the role of complementary learning objectives in nuisance-robust world models. First, diagnostic evaluation reveals systematic confounding: a large pretrained video world model (V-JEPA 2) ranks lighting changes above moved objects after camera rotation (AUC 0.40), while seven prediction-based objectives trained with one architecture reach at most 0.55 AUC on revisits. Second, an identifiability proposition with explicit rank and nuisance-coverage assumptions, tested by a pre-registered simulation sweep, explains why prediction loss alone does not guarantee separation of world change from nuisance, while paired supervision can separate covered nuisance directions. Third, our benchmark comprises six test sets (9,311 pairs), spanning held-out simulated houses, real rescans and kitchens, with trivial and supervised reference scores and pre-registered decision rules. Fourth, interaction contrast introduces a second objective, needing no manual change annotations, through equal-weight scalarization, improving revisit AUC from 0.54 to 0.77 and raising discrimination under darkness to an AUC point estimate of 0.54 (0.06 to 0.28 for prediction-based baselines). Relative to DINOv3, the normal-light difference is not statistically significant. Objective-component ablations and multidimensional evaluations characterize the sources of robustness gains and the remaining performance trade-offs.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50307",
    "title": "Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots",
    "url": "https://arxiv.org/abs/2612.50307",

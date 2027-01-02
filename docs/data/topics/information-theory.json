@@ -3,54 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49229",
-   "title": "Inter-Session Coding in Undirected Networks: One Unicast, One Multicast",
-   "url": "https://arxiv.org/abs/2612.49229",
-   "authors": [
-    "Xindan Zhang",
-    "Sirui Liu",
-    "Zongpeng Li",
-    "Xiying Fan",
-    "Baochun Li"
-   ],
-   "label": "arXiv:2612.49229v1",
-   "primary_category": "cs.IT",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Network coding allows intermediate nodes to combine the information they receive before forwarding it.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Network coding allows intermediate nodes to combine the information they receive before forwarding it. Intra-session coding combines information only within a single session, whereas inter-session coding allows information from different sessions to be combined so that a single transmission can serve multiple sessions. We show that in undirected networks, inter-session coding can offer a throughput advantage over intra-session coding alone even with just one unicast and one multicast. Our key idea is to merge two of three unicasts into a single multicast and connect the multicast receivers to the original network in a way that preserves the coding advantage. This construction transforms any undirected three-unicast network with a coding advantage into an undirected network with two sessions in which inter-session coding offers a throughput advantage. We use this construction to obtain a 28-vertex network with one unicast and one multicast with three receivers. We prove that the throughput advantage of inter-session coding over intra-session coding alone is $98/97$. After removing one of the multicast receivers, we show that inter-session coding still offers a throughput advantage of $162/161$ and characterize the capacity regions with and without inter-session coding. Finally, we prove that for one unicast and one multicast with $k$ receivers, the throughput advantage of inter-session coding is at most $2-1/k$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50120",
-   "title": "Decision-Feedback-Based Differential Space-Time Line Coding for Non-Constant Modulus Constellations",
-   "url": "https://arxiv.org/abs/2612.50120",
-   "authors": [
-    "Han-Gyeol Lee",
-    "Jingon Joung",
-    "Hamid Jafarkhani"
-   ],
-   "label": "arXiv:2612.50120v1",
-   "primary_category": "cs.IT",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Differential space-time line coding (DSTLC) is a full spatial diversity technique for noncoherent communication with a single transmit antenna and multiple receive antennas.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Differential space-time line coding (DSTLC) is a full spatial diversity technique for noncoherent communication with a single transmit antenna and multiple receive antennas. In DSTLC encoding, a power scaling factor for power normalization incurs amplitude ambiguity, limiting the use of non-constant modulus constellations. To address this limitation, this paper proposes a decision-feedback-based DSTLC scheme that estimates the power scaling factor from previously detected symbols at the receiver. The amplitude ambiguity can be resolved by using the estimated power scaling factor to compensate for power normalization at the receiver, and the proposed decision-feedback-based DSTLC scheme can use non-constant modulus constellations, including quadrature amplitude modulation. To evaluate the effect of error propagation on the performance, the approximate symbol error rate and mean error burst length are analyzed using a finite-state Markov model of the decision-feedback process. In addition, lower and upper bounds on the symbol error rate prove that the proposed scheme achieves full spatial diversity under quasi-static channels. The analyses show that the proposed scheme is robust against error propagation. Numerical results over time-varying channels verify the accuracy of the analyses and confirm that, for higher-order constellations, the proposed scheme can outperform conventional DSTLCs using phase-shift keying and amplitude and phase-shift keying, as well as differential space-time block coding using quadrature amplitude modulation.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50020",
    "title": "Arithmetic Coding as a Tool for Accelerating Constrained Codes",
    "url": "https://arxiv.org/abs/2612.50020",

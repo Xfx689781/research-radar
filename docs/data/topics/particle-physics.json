@@ -3,53 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.50925",
-   "title": "Nucleon scalar charges from lattice QCD at the physical point in the continuum limit",
-   "url": "https://arxiv.org/abs/2612.50925",
-   "authors": [
-    "C. Alexandrou",
-    "C. Iona",
-    "G. Koutsou",
-    "Y. Li",
-    "S. Paul",
-    "G. Spanoudes"
-   ],
-   "label": "arXiv:2612.50925v1",
-   "primary_category": "hep-lat",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We present the scalar charges of the nucleon in lattice QCD with $N_f=2+1+1$ twisted-mass clover-improved fermions at the physical pion mass.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We present the scalar charges of the nucleon in lattice QCD with $N_f=2+1+1$ twisted-mass clover-improved fermions at the physical pion mass. We use four ensembles with lattice spacings between 0.080 and 0.049 fm and spatial extents of 5.1-5.5 fm to obtain the isovector, isoscalar light, strange and charm scalar charges, $g_S^{u-d}$, $g_S^{u+d}$, $g_S^{s}$ and $g_S^{c}$, respectively, evaluating both connected and disconnected contributions to the nucleon three-point functions. The excited state analysis and continuum limit is taken in one global fit of all four gauge ensembles. The scalar currents are renormalized nonperturbatively in the RI'-MOM scheme and converted to $\\overline{\\rm MS}$ at 2 GeV. We obtain $g_S^{u-d}=1.04(20)(3)$, $g_S^{u+d}=14.8(2.1)(0.7)$, $g_S^{s}=0.59(17)(3)$ and $g_S^{c}=0.057(75)(21)$, where the first error is statistical and the second systematic. We also extract the strangeness content $y\\equiv 2g_S^{s}/g_S^{u+d}=0.080(24)$ and the strong contribution to the neutron-proton mass difference, $(m_n-m_p)_{\\rm QCD}=2.7(5)$ MeV.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.49394",
-   "title": "Collider Searches for Physics Beyond the Standard Model",
-   "url": "https://arxiv.org/abs/2612.49394",
-   "authors": [
-    "Alexander Belyaev"
-   ],
-   "label": "arXiv:2612.49394v1",
-   "primary_category": "hep-ph",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "The discovery of the Higgs boson at the CERN Large Hadron Collider (LHC) completed the particle content of the Standard Model (SM).",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "The discovery of the Higgs boson at the CERN Large Hadron Collider (LHC) completed the particle content of the Standard Model (SM). Yet the nature of dark matter, the origin of neutrino masses and the matter--antimatter asymmetry of the Universe remain unexplained. This contribution reviews the experimental and theoretical motivations for physics beyond the SM, the collider phenomenology of representative models and the strategies employed in the search for new particles and interactions. We discuss the limits and anomalies from the LHC Run~2 searches, what they imply for these models, and the discovery potential of the High-Luminosity LHC and future hadron, electron--positron and muon colliders. Particular attention is paid to the inverse problem of identifying the underlying theory from experimental data. Since quite different theories can give rise to very similar signatures, a signal in a single channel is not sufficient to identify its origin. We present a strategy for decoding the underlying theory, in which the correlated predictions of competing models in different channels are confronted with collider data, precision measurements, astrophysics and cosmology. The strategy combines a common database of models and signatures with the recasting of experimental searches, global likelihoods and machine learning.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50169",
    "title": "High-energy xenon recoils from thermal Majorana dark matter in the muon portal",
    "url": "https://arxiv.org/abs/2612.50169",

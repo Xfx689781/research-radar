@@ -3,56 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49887",
-   "title": "Flat optics-enabled miniaturized direct laser writing for sub-200 nm nanofabrication",
-   "url": "https://arxiv.org/abs/2612.49887",
-   "authors": [
-    "Shubham Meena",
-    "U Abinash Patro",
-    "Sanshrey Keshri",
-    "Santanu Mandal",
-    "Aravind Yelashetty",
-    "Junyeob Song",
-    "Wenqi Zhu",
-    "Amit Agrawal",
-    "Tapajyoti Das Gupta"
-   ],
-   "label": "arXiv:2612.49887v1",
-   "primary_category": "physics.optics",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Direct laser writing (DLW) typically relies on bulky refractive optics and complex laser architectures for sub-wavelength patterning, limiting the miniaturization and portability of high-resolution nanofabrication systems.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Direct laser writing (DLW) typically relies on bulky refractive optics and complex laser architectures for sub-wavelength patterning, limiting the miniaturization and portability of high-resolution nanofabrication systems. Alternatively, planar flat optics offer compact, aberration-corrected wavefront control and have the potential to fundamentally replace these complex optical assemblies while preserving high-resolution nanofabrication. Thus far, however, existing flat-optics-enabled laser writing approaches have largely relied on bulky femtosecond laser sources, metalens arrays, or have been restricted to microscale writing fields, limiting their simplicity, scalability, and practical applicability. Here, we demonstrate a metalens-enabled single-photon-based miniaturized DLW platform in which a dielectric metalens (NA 0.707) paired with a 405 nm laser diode yields a compact lithography platform with a total optical footprint of only 9 x 9 cm2, while delivering subwavelength-dimension patterning with feature sizes down to 185 nm and a minimum gap of 192 nm between written structures. The platform also enables the fabrication of high-aspect-ratio structures with aspect ratios up to 1:9, while maintaining uniform patterning over millimeter-scale areas. To demonstrate its versatility, the platform is used to fabricate a diverse range of polymer micro- and nanostructures, including metasurfaces, diffraction gratings, diffractive optical elements, high-aspect-ratio structures, and micro-ring resonator structures with sub-200 nm coupling gaps. Beyond enabling system miniaturization, this work establishes flat optics as a practical optical architecture for subwavelength single-photon laser nanomanufacturing, providing a pathway towards a compact, programmable, and portable fabrication tool for rapid prototyping of micro- and nano-photonic, microfluidic, biosensing, and other structures.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.49437",
-   "title": "The Abbe limit and optical super-resolution",
-   "url": "https://arxiv.org/abs/2612.49437",
-   "authors": [
-    "Aleksei Zheltikov"
-   ],
-   "label": "arXiv:2612.49437v1",
-   "primary_category": "physics.optics",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "The celebrated Abbe limit constrains the spatial-frequency passband of diffraction-limited imaging systems, but does not by itself set a universal lower bound on spatial resolution.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "The celebrated Abbe limit constrains the spatial-frequency passband of diffraction-limited imaging systems, but does not by itself set a universal lower bound on spatial resolution. Here, we show that, for a broad class of imaging settings, the lower bound on spatial resolution can be expressed in a physically insightful form as a product of the Abbe length and an inverse-sine function of a dimensionless scaling parameter that depends on the spatial distribution and individual brightness of imaged objects, imaging protocols and resources, statistics of noise, and desired imaging confidence. This solution provides means to quantify super-resolution and identify resources needed for super-resolving imaging and establishes the role of the Abbe limit as an important, yet not the only factor behind spatial resolution, offering a quantitative framework for assessing the extent to which the Abbe limit can be surpassed in a given imaging setting.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50473",
    "title": "Time-resolved core-resonant self-diffraction spectroscopy: a perspective",
    "url": "https://arxiv.org/abs/2612.50473",

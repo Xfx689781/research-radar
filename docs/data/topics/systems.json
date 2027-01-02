@@ -3,56 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.50573",
-   "title": "RTA-EP: Harnessing Ray Tracing Accelerators for Expert Prefetching in MoE Inference",
-   "url": "https://arxiv.org/abs/2612.50573",
-   "authors": [
-    "Xinjin Gao",
-    "Wei Chen",
-    "Sen Yang",
-    "Mingxin Tang",
-    "Xia Zhao"
-   ],
-   "label": "arXiv:2612.50573v1",
-   "primary_category": "cs.AR",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Small-batch Mixture-of-Experts (MoE) decoding is often limited by transfers of GPU-resident expert weights, which see little reuse across tokens.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Small-batch Mixture-of-Experts (MoE) decoding is often limited by transfers of GPU-resident expert weights, which see little reuse across tokens. The preceding attention phase can leave DRAM bandwidth and L2 capacity available for staging expert weights, with the opportunity varying across batch sizes and context lengths. However, routing identifies the required experts only after attention, and speculative transfers can delay attention through memory contention. We propose RTA-EP, a hardware-software co-design that repurposes otherwise idle ray tracing accelerators (RTAs) as autonomous expert-weight prefetchers. Software supplies predicted expert identifiers and fixed weight layouts before attention. RTAs reuse existing state and request-handling resources to generate requests and stage weight tiles in shared L2 independently of streaming multiprocessor (SM) instruction issue, limiting hardware additions. A configurable L2 protection budget, demand-priority arbitration, and queue-occupancy feedback limit interference. Routing feedback and expert consumption guide cancellation of speculative work and release of cache protection. We evaluate RTA-EP with all expert weights resident in GPU device memory. Across five MoE model configurations, RTA-EP achieves 1.07-1.26x per-layer speedup over no prefetching (geometric mean: 1.14x), with minor hardware overhead.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50757",
-   "title": "Beyond Transmission Latency: Toward Low-Latency AI-Native ISAC with Efficient Inference",
-   "url": "https://arxiv.org/abs/2612.50757",
-   "authors": [
-    "Qiyang Guo",
-    "Ruikang Zhong",
-    "Weile Zhang",
-    "Xidong Mu",
-    "Hyundong Shin"
-   ],
-   "label": "arXiv:2612.50757v1",
-   "primary_category": "cs.NI",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Although artificial intelligence (AI) models have become an important enabler for the integrated sensing and communications (ISAC) system, the application of AI-enabled signal processing and decision-making introduces considerable additional inference latency, challenging the real-time processing ca…",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Although artificial intelligence (AI) models have become an important enabler for the integrated sensing and communications (ISAC) system, the application of AI-enabled signal processing and decision-making introduces considerable additional inference latency, challenging the real-time processing capability of AI-native ISAC systems. In this article, we first characterize the latency model of an AI-native ISAC system from an end-to-end perspective. Based on the proposed latency model, several representative low-latency design strategies are discussed. We then investigate efficient sequence-modeling architectures for low-latency channel state information (CSI) sensing. A CSI-based sensing framework is developed to analyze the impact of neural network architectures on inference efficiency and sensing performance. Extensive experiments on CSI-based localization tasks demonstrate that, compared with the conventional Transformer architecture, Mamba-based efficient sequence-modeling methods can effectively reduce inference latency while maintaining high localization accuracy across different CSI input dimensions, thereby achieving a more favorable accuracy-latency tradeoff. The results highlight the importance of low-latency model design for enabling efficient and real-time AI-native ISAC systems in future 6G networks.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50512",
    "title": "Paper In, Proof Out: Near-Automatic Verification of Distributed Systems Proofs",
    "url": "https://arxiv.org/abs/2612.50512",

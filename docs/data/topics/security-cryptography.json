@@ -3,49 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.51060",
-   "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
-   "url": "https://arxiv.org/abs/2612.51060",
-   "authors": [
-    "Ey\\\"upcan \\c{C}elik",
-    "Mehmet Kemal G\\\"ull\\\"u"
-   ],
-   "label": "arXiv:2612.51060v1",
-   "primary_category": "cs.LG",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is extensively evaluated against state-of-the-art adversarial training methods across multiple datasets (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100), various deep learning architectures, diverse aggregation algorithms (FedAvg, FedProx), and varying client densities under both IID and non-IID settings. The experimental results demonstrate that ARM-FAT systematically outperforms or remains highly competitive with existing defense baselines against a wide spectrum of adversarial attacks. Ultimately, ARM-FAT presents a highly scalable and robust defense framework, ensuring the reliability of FL systems in real-world scenarios. The official implementation of ARM-FAT is available at https://github.com/Skyress1/ARM-FAT.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50863",
-   "title": "What Counts as One Fix? Shared Upgrade Work and What a Patching Budget Covers",
-   "url": "https://arxiv.org/abs/2612.50863",
-   "authors": [
-    "Artur Zi\\k{e}ba-Kozarzewski"
-   ],
-   "label": "arXiv:2612.50863v1",
-   "primary_category": "cs.SE",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Teams that cannot fix every known vulnerability use models to choose what to patch within a budget of working hours.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Teams that cannot fix every known vulnerability use models to choose what to patch within a budget of working hours. Several prioritization models, including recent ones, charge the effort to each vulnerability, whereas tools for dependency remediation count upgrades, one of which can close several vulnerabilities. We conduct an exploratory sensitivity analysis of this choice on the vulnerabilities of 12 software systems, each confirmed for the installed version, with labour estimates from the literature. A budget is measured by the share of the total priority score that it removes. The result depends mainly on the marginal effort, the work that each additional vulnerability adds to an upgrade. Without marginal effort, 40 hours of patching cover 59% of the total priority; when each additional vulnerability costs as much as a full upgrade, they cover 12%. This holds with other priority scores, and the gap grows with the concentration of vulnerabilities in components. The same assumption also changes how worthwhile it appears to disable vulnerable features until they are patched. This effect is smaller and depends on two further conditions: whether the marginal effort is also charged to disabling, and whether the systems include applications that are vulnerable by design. The realistic marginal effort remains unknown. Models should state what one fix is and how its cost grows, and teams should record how long upgrades take together with the number of vulnerabilities they close.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.49781",
    "title": "Cryptographic Engineering Last Exam (CELE): Benchmarking Cryptographic Reasoning and Agentic Execution in Foundation Models",
    "url": "https://arxiv.org/abs/2612.49781",

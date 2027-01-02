@@ -3,53 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.50411",
-   "title": "Stellar Spectral Libraries for Stellar Population Studies",
-   "url": "https://arxiv.org/abs/2612.50411",
-   "authors": [
-    "Paula R. T. Coelho"
-   ],
-   "label": "arXiv:2612.50411v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "This talk presents a systematic review of stellar spectral libraries (SSLs) and their evolution in astronomical research, with a focus on their role in stellar population studies.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "This talk presents a systematic review of stellar spectral libraries (SSLs) and their evolution in astronomical research, with a focus on their role in stellar population studies. Through a literature search covering publications from 1899 to 2024, we trace the development of SSLs from early photographic surveys to modern high-resolution digital collections. We examine the current state-of-the-art in both observational and synthetic libraries, discussing their relative strengths and impacts on the field. The review highlights how technological advances expand the capabilities of libraries, and it discusses future perspectives with upcoming facilities and the challenges of managing increasingly large datasets.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50031",
-   "title": "Mass transfer from red giants makes old $\\alpha$-rich stars appear young",
-   "url": "https://arxiv.org/abs/2612.50031",
-   "authors": [
-    "Jiadong Li",
-    "Han-Yuan Zhang",
-    "Hans-Walter Rix",
-    "Yuan-Sen Ting",
-    "Yu-Ting Wang",
-    "Na'ama Hallakoun"
-   ],
-   "label": "arXiv:2612.50031v1",
-   "primary_category": "astro-ph.SR",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "The Milky Way's old thick disc contains $\\alpha$-rich stars whose present-day masses imply ages of only a few billion years.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "The Milky Way's old thick disc contains $\\alpha$-rich stars whose present-day masses imply ages of only a few billion years. These apparently young stars may be old but have gained mass from red giants through stable transfer, which could leave the donor star's core as a white dwarf in a wide orbit. We test this prediction with Gaia DR4 astrometric orbits for a LAMOST sample of apparently young $\\alpha$-rich turn-off stars and subgiants with precise age estimates. After correcting for missed orbits, we find companions with periods of 316-1,778 days around 22 per cent of these stars, compared to 4 per cent of older $\\alpha$-rich stars. The mass distribution of these unseen companions peaks sharply at $\\sim 0.5 M_\\odot$. Their masses suggest that they are white dwarfs, left after giants lost their envelopes near the red giant branch tip. The age of the thick disc and the apparent ages of the mass gainers together constrain the initial masses of the donors. For a 12 Gyr thick disc, these two clocks point to red giants born with about $1 M_\\odot$. In the LAMOST sample, the excess is concentrated in low-eccentricity orbits of 500-1,000 days. The wide orbits and the mass gained both indicate stable transfer from an initially heavier star, which recent models allow but classical stability criteria do not. In our sample, one in six apparently young $\\alpha$-rich stars has a long-period companion in excess of the normal binary population, presumably the white-dwarf remnant of a red giant. This identifies stable mass transfer as an important channel for making old stars appear young.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50148",
    "title": "Large Solar Flare Prediction Using Multimodal Fusion Models with High-energy-density Parameters and Nonpotentiality-parameter Maps",
    "url": "https://arxiv.org/abs/2612.50148",

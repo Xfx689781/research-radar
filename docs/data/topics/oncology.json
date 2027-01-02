@@ -3,32 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "medrxiv:10.64898/2026.12.29.26371692",
-   "title": "Prognostic performance of Stratipath Breast: A re-analysis with time to distant recurrence as endpoint",
-   "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371692v1",
-   "authors": [
-    "Sharma, A.",
-    "Wang, Y.",
-    "Boissin, C.",
-    "Robertson, S.",
-    "Hartman, J.",
-    "Rantalainen, M."
-   ],
-   "label": "medRxiv doi:10.64898/2026.12.29.26371692 v1",
-   "primary_category": "oncology",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Risk stratification of oestrogen receptor positive (ER+)/human epidermal growth factor receptor 2 negative (HER2-) breast cancer patients is central in clinical decision-making relating to adjuvant chemotherapy.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Risk stratification of oestrogen receptor positive (ER+)/human epidermal growth factor receptor 2 negative (HER2-) breast cancer patients is central in clinical decision-making relating to adjuvant chemotherapy. To determine the prognostic performance of the artificial intelligence (AI)-based medical device Stratipath Breast with respect to time to distant recurrence, a re-analysis of a previously described retrospective population-representative study was performed. Time to distant recurrence is a critical endpoint related with breast cancer mortality risk. A total of 2719 breast cancer patients with haematoxylin and eosin stained whole slide images analysed with Stratipath Breast analyses that were included in a multi-site Swedish populationrepresentative validation study, were re-analysed with respect to a different endpoint; distant recurrence-free interval (DRFI), and updated time-to-event data. Survival analyses using the Kaplan- Meier estimator as well as multivariable analyses using the Cox Proportional Hazards model were performed. The Stratipath Breast risk category (high risk vs. low risk) was associated with DRFI in multivariable analysis in the population of all patients (hazard ratio (HR)=2.22, 95% confidence interval (CI)=1.44-3.42, p<0.001), in the ER+/HER2- subgroup (HR=2.10, 95% CI=1.34-3.30, p=0.001), in the LN0/ER+/HER2- subgroup (HR=2.88, 95% CI=1.43-5.79, p=0.003), and in the ER+/HER2-/NHG2 subgroup (HR=2.18, 95% CI=1.27-3.75, p=0.005). This re-analysis of the retrospective validation study of Stratipath Breast confirmed significant independent prognostic value of the Stratipath risk categories with respect to DRFI in both the full population representative cohort and the clinically relevant subgroups considered.",
-   "source": "medrxiv"
-  },
-  {
    "uid": "medrxiv:10.64898/2026.12.27.26371343",
    "title": "Prognostic validation of the AI-based Stratipath Breast medical device in a North American case series",
    "url": "https://www.medrxiv.org/content/10.64898/2026.12.27.26371343v1",

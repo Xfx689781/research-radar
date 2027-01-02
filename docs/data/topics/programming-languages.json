@@ -3,51 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49411",
-   "title": "Toward Personalized Software Engineering: Discovering Operational Programming Styles through Latent Geometry",
-   "url": "https://arxiv.org/abs/2612.49411",
-   "authors": [
-    "Giuliano Lorenzoni",
-    "Ivens da Silva Portugal",
-    "Paulo Alencar",
-    "Donald Cowan"
-   ],
-   "label": "arXiv:2612.49411v1",
-   "primary_category": "cs.SE",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Developer-adaptive AI systems require explicit representations of programming behavior rather than isolated coding conventions.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Developer-adaptive AI systems require explicit representations of programming behavior rather than isolated coding conventions. Existing notions of programming style primarily capture formatting rules and superficial stylistic attributes, providing limited support for behavioral personalization. We introduce the Operational Programming Style Representation (OPSR) framework, which constructs hierarchical behavioral representations from programming implementations through behavioral feature extraction, programming microstyle discovery, latent representation learning, operational style construction, and prototype-based representation. Using 3,200 accepted Python implementations from the APPS benchmark, OPSR discovers 53 recurring programming microstyles and organizes them into 14 operational programming styles through a continuous latent behavioral representation. The resulting representations exhibit interpretable structure, compositionality, prototype stability, and out-of-sample attribution within the learned representation. Our findings establish measurable properties of the learned operational representations, including compositional structure, prototype differentiation, and out-of-sample attribution consistency, supporting their investigation in future developer-adaptive systems.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50531",
-   "title": "An LLM Agent Pipeline for Porting Desktop Software to HarmonyOS PC",
-   "url": "https://arxiv.org/abs/2612.50531",
-   "authors": [
-    "Ergun Bi\\c{c}ici"
-   ],
-   "label": "arXiv:2612.50531v1",
-   "primary_category": "cs.SE",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Moving a desktop program to HarmonyOS PC takes more than recompiling, because the target might lack the capabilities the program assumes.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Moving a desktop program to HarmonyOS PC takes more than recompiling, because the target might lack the capabilities the program assumes. A build can succeed but still leave the program unable to run, and ports stall on replacing the missing capabilities. We extend and evaluate a porting plugin from Huawei headquarters that carries out the construction as a pipeline of large language model (LLM) agents. Two things decide what a port must do: how the software is delivered, and the platform capabilities it needs. Because the plugin keeps them apart, a new delivery form or a new capability can be added without changing the other. Across twelve ports of Java, Go and C/C++ software, five reached a complete adaptation and eight of the ten checked on a device passed. The plugin's knowledge base answered 41 of the ports' 85 capability decisions (\\pct{48.2}). Every stage instruction but one stayed under 120 lines, with what differs between programs held in 4,396 documents loaded as needed. We scored three sets of ports with a weighted verification score, which counts a blocker closed only when a resolved issue or an applied patch records its fix. The \\emph{manual fixes} read the knowledge base, and the team fixed them by hand over several rounds. Twelve of the thirteen manual fixes received an overall pipeline accuracy of 80.2 on average. The \\emph{clean builds} ported eleven programs again from their original source, without the knowledge from earlier ports. The device check passed nine of the ten clean builds it ran on, and ten clean builds received an accuracy of 78.3 on average. The \\emph{latest builds} ported eight programs once and without human input, on the plugin's integration branch with 41 of the team's open pull requests merged. The latest builds received an accuracy of 73.2 on average and used 22 times fewer LLM tokens than the manual fixes.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.49242",
    "title": "My Code vs. Our Code: The Many Facets of Code Quality Across Individual and Team Contexts",
    "url": "https://arxiv.org/abs/2612.49242",

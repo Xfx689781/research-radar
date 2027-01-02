@@ -3,51 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49297",
-   "title": "Double Affine Hecke Algebras from Lie Superalgebras",
-   "url": "https://arxiv.org/abs/2612.49297",
-   "authors": [
-    "Semeon Arthamonov",
-    "Anton Khoroshkin",
-    "Ievgen Makedonskyi",
-    "Daniil Sarafannikov"
-   ],
-   "label": "arXiv:2612.49297v1",
-   "primary_category": "math.RT",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "The goal of this paper is to provide a unified framework in which affine and double affine Hecke algebras, as well as spherical subalgebras, arise via decategorification from the representation theory of Lie superalgebras.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "The goal of this paper is to provide a unified framework in which affine and double affine Hecke algebras, as well as spherical subalgebras, arise via decategorification from the representation theory of Lie superalgebras. Restricting finite-dimensional modules to a subalgebra defines a functor with two derived adjoints: induction and coinduction. For ordinary Lie algebras, these adjoints differ by a twist, which comes from Serre duality on flag varieties. The main novelty of this paper is that the odd part of a Lie superalgebra can compensate for this twist. We introduce a class of parabolic embeddings for which this occurs, called \\emph{balanced embeddings}, defined by a combinatorial condition on weights. Every suitable collection of minimal balanced embeddings produces a Hecke-type algebra together with its polynomial representation. The generators come from autoequivalences of a derived category and satisfy the quadratic Hecke relations; the parameters record the grading of the odd part; and the self-adjointness and unitarity properties follow from the adjunctions between the functors. On the other hand, a suitable collection of subalgebras with balanced intersections yields the spherical subalgebra of a double affine Hecke algebra. In this way, we recover the affine and double affine Hecke algebras of reduced root systems with equal parameters, the double affine Hecke algebras of type $C^\\vee C_n$ with all their parameters, and the genus-two generalization of the spherical double affine Hecke algebra. A further example comes from a degeneration of the affine Lie superalgebra $\\widehat{\\mathfrak{sl}(n|n)}$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.51131",
-   "title": "On modular data of Lie type",
-   "url": "https://arxiv.org/abs/2612.51131",
-   "authors": [
-    "Andrew Schopieray"
-   ],
-   "label": "arXiv:2612.51131v1",
-   "primary_category": "math.QA",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We introduce deformations of the characters of finite groups of Lie type via Deligne-Lusztig theory specialized at units in real number fields, and name the resulting character tables modular data of Lie type.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We introduce deformations of the characters of finite groups of Lie type via Deligne-Lusztig theory specialized at units in real number fields, and name the resulting character tables modular data of Lie type. Explicit modular data in relative rank one, that is $\\mathrm{SL}_2$, $\\mathrm{SU}_3$, and the Suzuki and Ree groups, is presented as a hands-on introduction to a new, yet familiar, world of representation-theoretic tools for studying fusion and modular fusion categories",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50767",
    "title": "Zhu's algebra and $C_2$-cofiniteness of vertex operator algebras",
    "url": "https://arxiv.org/abs/2612.50767",

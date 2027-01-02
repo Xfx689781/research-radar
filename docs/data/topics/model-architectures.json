@@ -3,54 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49969",
-   "title": "LDIS: Efficient Long-Context Training Data Synthesis via Interleaved Study",
-   "url": "https://arxiv.org/abs/2612.49969",
-   "authors": [
-    "Miao Lu",
-    "Zhiding Yu",
-    "Jose Blanchet",
-    "Oreste Villa",
-    "Yaosheng Fu"
-   ],
-   "label": "arXiv:2612.49969v1",
-   "primary_category": "cs.LG",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Long-context modeling enables large language models to process complete documents, code repositories, and extended interaction histories.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Long-context modeling enables large language models to process complete documents, code repositories, and extended interaction histories. However, natural text provides sparse supervision for long-range dependencies, while recent hybrid models further face additional constraints from finite memory capacity. We propose Long-context training Data synthesis via Interleaved Study (LDIS): A teacher generates question--answer (QA) pairs from growing document prefixes, which we then interleave with source text at the corresponding positions. This adds answer targets across the sequence that depend on earlier content, encouraging the recurrent layers to retain and use earlier information. We normalize document and answer losses separately to prevent document tokens from diluting answer supervision. Under matched student training token budgets, LDIS improves long-context performance across model sizes and teacher sources on two tasks: (i) adapting full attention to sliding-window attention, (ii) long context extension, while it largely maintains general capability. Ablations support interleaving and the loss design. We also demonstrate a self-improvement loop without external teacher, using a model trained on unaugmented text to supervise a new student initialized from the same base checkpoint.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.49633",
-   "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
-   "url": "https://arxiv.org/abs/2612.49633",
-   "authors": [
-    "Hyunwoong Bae",
-    "Jihwan Kwak",
-    "Taesup Moon"
-   ],
-   "label": "arXiv:2612.49633v1",
-   "primary_category": "cs.AI",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchical byte-level models avoid this issue by operating on raw bytes while grouping them into patches for global processing. However, they typically place patch boundaries either from learned parser based on hidden states or heuristic rules based on whitespace. The former requires a neural forward pass to determine boundaries, whereas the latter is brittle under perturbation and undefined without word delimiters. As an alternative, we introduce BPEByte, a byte-level language model that repurposes a pretrained BPE vocabulary solely as a statistical prior for patch boundaries. Its parser, OnlineBPE, walks a byte trie built from this vocabulary and commits boundaries causally with O(1) CPU work per byte. At the 1B-parameter scale, BPEByte exhibits the smallest degradation under diverse byte-level perturbations among its matched counterparts while matching a subword Transformer on standard downstream and retrieval benchmarks. It also applies to Chinese and genomic sequences without handcrafted segmentation rules.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50841",
    "title": "From Calendar Dates to Holiday Phases: A Transformer With Hierarchical Event Memory for Multi-Store Sales Forecasting",
    "url": "https://arxiv.org/abs/2612.50841",

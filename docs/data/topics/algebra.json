@@ -3,48 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49833",
-   "title": "Optimal colourings of Cayley tables of finite groups",
-   "url": "https://arxiv.org/abs/2612.49833",
-   "authors": [
-    "Mulin Tang"
-   ],
-   "label": "arXiv:2612.49833v1",
-   "primary_category": "math.GR",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "Let $\\chi(L)$ denote the least number of partial transversals required to partition a Latin square $L$ of order $N$.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "Let $\\chi(L)$ denote the least number of partial transversals required to partition a Latin square $L$ of order $N$. It is conjectured that $\\chi(L)\\leq N+2$ for every Latin square of order $N$. We consider this problem for the Cayley table $L_G$ of a finite group $G$. Let $G$ be a finite group of order $N$ and let $P$ be a Sylow $2$-subgroup of $G$. When $P$ is nontrivial and cyclic, we prove that $\\chi(L_G)=N+2$ and construct a colouring with $N$ colour classes of size $N-1$ and two of size $N/2$. Otherwise, the Hall--Paige theorem gives $\\chi(L_G)=N$.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50201",
-   "title": "Wilde's conjecture and applications",
-   "url": "https://arxiv.org/abs/2612.50201",
-   "authors": [
-    "Lee Tae Young"
-   ],
-   "label": "arXiv:2612.50201v1",
-   "primary_category": "math.GR",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "We prove Wilde's conjecture on zeros of characters, order of elements and character ratios of finite groups.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "We prove Wilde's conjecture on zeros of characters, order of elements and character ratios of finite groups. The proof is elementary and does not depend on the classification of finite simple groups. We also present several consequences of the conjecture, including several results related to open conjectures in character theory, an improvement of divisibility problem of number of solutions of equations in finite groups. We also give a solution of an open question concerning Hurwitz numbers, and give an extension using Wilde's conjecture.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.50612",
    "title": "Matching, interchangeable and totally compatible products on Lie algebras",
    "url": "https://arxiv.org/abs/2612.50612",

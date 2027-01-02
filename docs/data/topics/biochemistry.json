@@ -31,29 +31,32 @@
    "source": "biorxiv"
   },
   {
-   "uid": "biorxiv:10.64898/2026.12.19.775498",
-   "title": "Key Interaction Networks for Structural and Hydration Influences in Proteins (KINSHIP): A Unified Graph-Theory Analysis Framework",
-   "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775498v1",
+   "uid": "biorxiv:10.64898/2026.12.28.776507",
+   "title": "Selective modulation of G protein coupled receptor signaling through the third intracellular loop",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.28.776507v1",
    "authors": [
-    "Brownless, A.-L. R.",
-    "Yehorova, D.",
-    "Raj, S. A.",
-    "Pinto, R.",
-    "Kasson, P. M.",
-    "Kamerlin, S. C. L."
+    "Sadler, F.",
+    "Safdari, M.",
+    "Benz, M. A.",
+    "Kestler, G.",
+    "Ma, N.",
+    "RODIN, A. S.",
+    "Branciamore, S.",
+    "Vaidehi, N.",
+    "Sivaramakrishnan, S."
    ],
-   "label": "bioRxiv doi:10.64898/2026.12.19.775498 v1",
+   "label": "bioRxiv doi:10.64898/2026.12.28.776507 v1",
    "primary_category": "biochemistry",
    "date": "2027-01-02",
    "summary": {
-    "one_liner": "Protein function is regulated by complex networks of molecular interactions, providing the structure and flexibility necessary for correct folding, motion, and in the case of enzymes, catalysis.",
+    "one_liner": "Despite the structure-to-function relationship of the core GPCR fold being well understood, the disordered termini and loop regions that span the seven alpha helices of the GPCR fold are broadly uncharacterized.",
     "plain": "",
     "why": "",
     "background": "",
     "difficulty": "",
     "ai": false
    },
-   "abstract": "Protein function is regulated by complex networks of molecular interactions, providing the structure and flexibility necessary for correct folding, motion, and in the case of enzymes, catalysis. Understanding and quantifying these interactions, for instance through the creation of residue interaction networks (RINs) or solvent interaction networks, has become extremely popular. However, there remain few tools for unified complete network analysis in proteins and other macromolecules. We present here a new tool, KINSHIP (Key Interactions Networks for Structural and Hydration Influences in Proteins), unifying the Key Interactions Finder (KIF), Key Interactions Networks (KIN), and WatCon methods for comprehensive network analysis. KINSHIP further includes a new method, ProteinPathNetwork, which classifies allosteric impact of residues distal to a region of interest. To demonstrate the usage of KINSHIP, we identify interactions vital to DNA binding in the MarA and Rob transcription factors, identify residues of importance in allosteric regulation of the PDZ3 domain, and pinpoint differences in water solvation networks differentiating oxidation potential in the PTP1B and ShufPTP phosphatases. In doing so, we showcase KINSHIP as an effective tool for comprehensive network analysis across a variety of macromolecular systems. KINSHIP is open-source software licensed under a GPL3.0 license and available at https://github.com/kamerlinlab/KINSHIP.",
+   "abstract": "Despite the structure-to-function relationship of the core GPCR fold being well understood, the disordered termini and loop regions that span the seven alpha helices of the GPCR fold are broadly uncharacterized. One such disordered region is the third intracellular loop (ICL3) that allosterically regulates both the strength and specificity of the receptor signaling response. The unique sequence composition of ICL3 differentiates individual receptor subtypes, making it an attractive feature to consider for drug discovery. However, the lack of protein structure in ICL3 makes this premise challenging. We devise a strategy to stabilize the ICL3 in isolation, while retaining its native structural topology and conformational ensemble. We use this strategy to discover single domain antibodies (Vhh) that bind ICL3s of the beta-adrenergic receptor ({beta}-AR) subfamily of GPCRs and act as positive allosteric modulators (PAMs). Two PAM-Vhh, one a specific modulator of {beta}2AR and the other a specific modulator of {beta}3AR, act through similar mechanisms of action, mediated by proximity of the Vhh binding site to the cytoplasmic exposed ends of the transmembrane helices neighboring the ICL3 region. We find that {beta}-AR Vhh differentially modulate signaling downstream of their target receptors, with the {beta}3AR targeted Vhh enhancing signaling through multiple pathways that, in turn, can promote metabolic activation of human adipocytes. We illustrate the general utility of this approach by discovering selective PAM and negative allosteric modulator (NAM) Vhh for GPCRs with disparate signaling properties. Our results demonstrate that ICL3 is a highly specific site for GPCR allosteric modulation, with the potential to be transformative for use cases that demand a low side effect burden.",
    "source": "biorxiv"
   },
   {

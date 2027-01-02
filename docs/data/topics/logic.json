@@ -3,48 +3,6 @@
  "updated": "2027-01-02",
  "papers": [
   {
-   "uid": "arxiv:2612.49686",
-   "title": "One Incorrect Guess: Hat-Guessing Games on Arbitrary Linear Orders",
-   "url": "https://arxiv.org/abs/2612.49686",
-   "authors": [
-    "D\\'aniel Heged\\H{u}s"
-   ],
-   "label": "arXiv:2612.49686v1",
-   "primary_category": "math.CO",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "A prisoner stands at each point of a nonempty linearly ordered set.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "A prisoner stands at each point of a nonempty linearly ordered set. Each prisoner sees the hats to the right and hears the guesses to the left. Even on $[0,1]$, a fixed strategy can admit several compatible guess sequences for the same hats. We prove that, for any set of at least two colours, the prisoners can choose their rules so that every hat assignment admits a unique compatible guess sequence and at most one guess is incorrect. This settles a conjecture of Heged\\H{u}s and Kov\\'acs for subsets of the real line. If there is a first prisoner, every strategy attaining this bound makes all later prisoners guess correctly. If there is no first prisoner, we can arrange that exactly one guess is incorrect on every assignment and that its possible positions form any prescribed coinitial set. The main ingredient is a linear extension of finite summation whose values on the initial segments of a sequence determine the sequence.",
-   "source": "arxiv"
-  },
-  {
-   "uid": "arxiv:2612.50980",
-   "title": "The exponential connection and Schanuel's conjecture for power series",
-   "url": "https://arxiv.org/abs/2612.50980",
-   "authors": [
-    "Piotr Kowalski"
-   ],
-   "label": "arXiv:2612.50980v1",
-   "primary_category": "math.AG",
-   "date": "2027-01-02",
-   "summary": {
-    "one_liner": "In this expository paper, we give two proofs of Schanuel's conjecture for power series, first proved by Ax in 1971.",
-    "plain": "",
-    "why": "",
-    "background": "",
-    "difficulty": "",
-    "ai": false
-   },
-   "abstract": "In this expository paper, we give two proofs of Schanuel's conjecture for power series, first proved by Ax in 1971. Our starting point is the observation that the graph of the exponential function is a horizontal leaf for two different principal connections on $\\mathbb{A}^1\\times\\mathbb{G}_m$. Interchanging the projections changes the structure group from $\\mathbb{G}_m$ to $\\mathbb{G}_a$ while preserving the horizontal leaves. We show that the Ax--Schanuel theorem of Bl\\'azquez-Sanz, Casale, Freitag and Nagloo, even when restricted to trivial principal bundles with vector structure groups, yields both a proof of Schanuel's conjecture for power series and a proof of Ax's analytic intersection theorem. We also announce the two main results of a forthcoming joint paper with Jakub Gogolok, the Displacement Theorem and the Formal Orbit Theorem. Both hold in arbitrary characteristic. A consequence of the latter describes the local image of an algebraic variety in horizontal coordinates and yields our first proof of Ax's theorem for power series.",
-   "source": "arxiv"
-  },
-  {
    "uid": "arxiv:2612.49287",
    "title": "True Second-order Arithmetic in the Real-Algebraic Structure of Models of Intuitionistic Elementary Analysis (version 2)",
    "url": "https://arxiv.org/abs/2612.49287",
